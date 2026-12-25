@@ -26,7 +26,7 @@ The front page shows the tests that carry the result. This list has all of them,
 | G1 | Do visible kaons and Lambda tell the invisible content? | Kaons yes, only just. **Neutrons no** |
 | S1 | Do too many kaons explain light jets? | Most of it ([case 4](cases/4_kaon_rates/RESULT.md)) |
 | B1, B2 | Does the b-baryon rate matter? What do both programs give at LEP? | Yes, +0.47 ± 0.02% ([case 3](cases/3_b_baryons/RESULT.md)). One of its own checks was **not met** in top pairs (response of baryon jets differs between the programs by 3.4 errors). A second test, in multijet events, did not see the mismatch. At LEP: gluons that split into strange pairs as the full cause of the extra strange mesons: **REJECTED** (about a third of the excess). Order of settings changes the coupling ([case 7](cases/7_cold_read/RESULT.md)) |
-| D1 | Which program has the right kaon rate in collision data? | By the rule **NEITHER, provisional**. It speaks against Herwig. Pythia stays open, because the tracking is not corrected ([case 5](cases/5_collision_data/RESULT.md)) |
+| D1 | Which program has the right kaon rate in collision data? | By the rule **NEITHER, provisional**. A first look: fewer kaons than in both programs, Herwig further off. The tracking is not corrected, so it does not choose between them ([case 5](cases/5_collision_data/RESULT.md)) |
 | R1 | Does the pileup subtraction make the rest in b jets? | **NO** |
 | R2 | Does the packing of particles in the jet make it? | **NO** |
 | R3 | An agent with 31 tests on the same rest | Main prediction **FAILED**, a real detector effect found ([case 12](cases/12_open_question/RESULT.md)) |

@@ -113,6 +113,14 @@ def untouched(swap, jets="gluon"):
     return d.mean(), d.std() / np.sqrt(len(d))
 
 
+def average(swap, jets="gluon"):
+    """Mean change in percent: predicted, measured, measured minus predicted, error of that difference (events drawn with replacement). Every jet counts the same here; in factor() jets with a large share count more"""
+    p, d, _ = columns(swap, jets=jets)
+    w, where = drawn(table("swap")[jets][:, 0], 4000, 7)
+    n, s = np.bincount(where), np.bincount(where, d - p)
+    return 100 * p.mean(), 100 * d.mean(), 100 * (d - p).mean(), 100 * ((w @ s) / (w @ n)).std()
+
+
 def steps(swap, jets="gluon", edges=(0, .01, .06, .12, .18, .25, .35, 1)):
     """For the graph: mean share, predicted and measured mean change in percent, its error, jets"""
     p, d, x = columns(swap, jets=jets)
@@ -128,7 +136,7 @@ def verdict(a, e):
 
 
 def value(a):
-    """For the claims: ['K'], ['K', 'high'], ['K', 'all', 'gl'], ['free' | 'zero' | 'slopes' | 'from' | 'to' | 'untouched' | 'ordinary' | 'both', 'K'], ['jets']; 'quark' in front for quark jets"""
+    """For the claims: ['K'], ['K', 'high'], ['K', 'all', 'gl'], ['free' | 'zero' | 'slopes' | 'from' | 'to' | 'untouched' | 'ordinary' | 'both' | 'average', 'K'], ['jets']; 'quark' in front for quark jets"""
     jets = "quark" if a[0] == "quark" else "gluon"
     a = a[1:] if jets == "quark" else a
     if a[0] in SWAPS:
@@ -139,7 +147,7 @@ def value(a):
         return free(a[1], jets)[a[0] == "zero"]
     if a[0] in ("from", "to"):
         return interval(a[1], jets)[a[0] == "to"], 0.0
-    return {"slopes": lambda s: (from_slopes(s, jets), 0.0), "untouched": lambda s: untouched(s, jets), "ordinary": ordinary, "both": lambda s: both(s)[:2]}[a[0]](a[1])
+    return {"slopes": lambda s: (from_slopes(s, jets), 0.0), "untouched": lambda s: untouched(s, jets), "ordinary": ordinary, "both": lambda s: both(s)[:2], "average": lambda s: average(s, jets)[2:]}[a[0]](a[1])
 
 
 def main():
@@ -159,6 +167,7 @@ def main():
                 print("     %s: %.2f +- %.2f" % (text, *result(swap, share, jets=jets)))
             print("     with the slopes of multijet events: %.2f +- %.2f" % result(swap, "all", "gl", jets))
             print("     jets without them (share below 1%%): change %+.2f +- %.2f%%" % untouched(swap, jets))
+            print("     mean change: predicted %+.2f%%, measured %+.2f%%, difference %+.2f +- %.2f%%" % average(swap, jets))
             for x, p, d, e, n in steps(swap, jets):
                 print(f"     share {x:5.1f}%   predicted {p:+6.2f}%   measured {d:+6.2f} +- {e:.2f}%   {n} jets")
         print()

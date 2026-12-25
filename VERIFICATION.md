@@ -41,7 +41,7 @@ The parts of the table come from a fit: jets with more kaons have a lower respon
 | Quark jets, line that need not go through zero | 1.08 ± 0.14 | 0.81 ± 0.16 | no rule |
 | Gluon jets, weighted back to ordinary ones | 0.85 ± 0.10 | 1.03 ± 0.08 | no rule |
 
-1 means that the table is right, 0 that the fit has nothing to do with these particles. **Agreement is not accuracy:** a second question, whether the 95% interval lies within 25% of 1, is not met by the quark jets alone (0.81 to 1.27 and 0.59 to 1.15). Where the exchanged particles carry less than 1% of the jet, nothing should change. Measured: +0.53 ± 0.93% and +1.34 ± 0.83% in gluon jets, −1.74 ± 0.88% and −0.27 ± 0.73% in quark jets. Nearly all of the information comes from jets with a share above 15%, also in ordinary jets.
+1 means that the table is right, 0 that the fit has nothing to do with these particles. **Agreement is not accuracy:** a second question, whether the 95% interval lies within 25% of 1, is not met by the quark jets alone (0.81 to 1.27 and 0.59 to 1.15). Where the exchanged particles carry less than 1% of the jet, nothing should change. Measured: +0.53 ± 0.93% and +1.34 ± 0.83% in gluon jets, −1.74 ± 0.88% and −0.27 ± 0.73% in quark jets. Nearly all of the information comes from jets with a share above 15%, also in ordinary jets. The plain average over all quark jets, where every jet counts the same, agrees too: measured minus predicted −0.21 ± 0.56% and +0.17 ± 0.57%.
 
 **Not tested:** other content (+0.41% in the gluon row), b and c jets, Herwig jets, pileup, and whether Geant4 itself treats these particles as nature does. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)
 

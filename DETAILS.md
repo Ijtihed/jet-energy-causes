@@ -46,7 +46,7 @@ The tests that carry the result. **All of them, with those that failed or stayed
 | [15 The thesis question](cases/15_thesis_question/RESULT.md) | Does the fault make the open rise? | Kaons alone: **part of it**. All copies: about 85% |
 | [3 b baryons](cases/3_b_baryons/RESULT.md) | Does their number matter? | Yes, it changes the difference by +0.47 ± 0.02% |
 | [4 Kaon rates](cases/4_kaon_rates/RESULT.md) | Do too many kaons explain light jets? | −0.46 ± 0.03% becomes +0.04 ± 0.03%, but +0.33% if hyperons, protons and neutrons are changed too |
-| [5 Collision data](cases/5_collision_data/RESULT.md) | Which program has the right kaon rate at the LHC? | By the rule **neither, provisional.** It speaks against Herwig. Pythia stays open, because the tracking is not corrected |
+| [5 Collision data](cases/5_collision_data/RESULT.md) | Which program has the right kaon rate at the LHC? | By the rule **neither, provisional.** A first look: fewer kaons than in both programs, Herwig further off. The tracking is not corrected, so it does not choose between them |
 | [12 Open question](cases/12_open_question/RESULT.md) | Why is a small rest left in b jets? | 31 tests by an agent. Its main prediction **failed** |
 | [13 Label repair](cases/13_label_repair/RESULT.md) | Which jets are gluon jets? | 27% of the events restored, 0.2% wrong in the test |
 | [20 Other files](cases/20_other_files/RESULT.md) | Is there a mistake between the public files and my sums? | No sign of one. Another format, another program: eleven of eleven numbers agree |

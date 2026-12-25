@@ -42,6 +42,22 @@ The two tests agree with each other (chi-square 1.2 and 1.0 for one degree of fr
 - **The value at zero share.** In H4 it was above zero for both exchanges (+0.78 and +1.36%). Here one is below and one above zero, both within one error. So the shift in H4 does not come back.
 - **Which slopes.** With the lower slopes of multijet events the kaon part gives 1.26 ± 0.14, 1.9 errors above 1. The rule named the slopes of top pairs beforehand, because the table is made for top pairs. I had expected trouble in the other direction (A near 0.85).
 
+## Added after a reader had recalculated the result (25 December 2026, late evening)
+The reader took the stored numbers of the quark jets, wrote a separate calculation and got the same values (1.041 ± 0.114 and 0.858 ± 0.140). It proposed one more check. A gives jets with a large share more weight. For the calibration the plain average counts, where every jet has the same weight. No rule, the result was known.
+
+| Mean change of the response | Predicted | Measured | Measured minus predicted |
+|---|---|---|---|
+| Quark jets, K | +2.71% | +2.50% | -0.21 ± 0.56% |
+| Quark jets, N | +2.00% | +2.17% | +0.17 ± 0.57% |
+| Gluon jets of H4, K | +4.07% | +3.99% | -0.08 ± 0.50% |
+| Gluon jets of H4, N | +4.90% | +5.66% | +0.76 ± 0.48% |
+
+All four averages agree with the prediction within 1.6 errors. The errors, about half a percent, are as large as the parts of the gluon row themselves, but these jets were changed much more than Herwig and Pythia differ: here all of these particles were exchanged.
+
+Two limits that the reader named and that stay:
+- The narrow interval of gluon and quark jets together says nothing about each kind of jet alone.
+- Below a share of 15% both values of the quark jets lie well above 1 (1.72 ± 0.46 and 1.81 ± 0.59), one value of the gluon jets well below. None is a clear disagreement. A response that depends on the rest of the jet is not excluded.
+
 ## What it means
 The two parts of the table that carry the kaon question were tested with really exchanged particles in both kinds of jets that the gluon row compares, and four of four tests are consistent with the predicted size. In quark jets this holds for jets that nobody chose by content.
 

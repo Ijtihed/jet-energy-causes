@@ -36,7 +36,7 @@ One number is large because of a fault. In the other, by this decomposition, sev
 |---|---|---|
 | b jets: number of b baryons | 0.47% | 0.03%, from Z decays |
 | Gluon jets: neutral kaons | 0.50% | 0.07% with the precision of LEP. **LEP does not decide it:** with Herwig corrected both programs agree with LEP, and still differ in jets of 100 to 200 GeV |
-| Gluon jets: neutrons and hyperons | 0.51% | 0.09%, if known as well as protons. Neutrons were never measured in jets, as far as I know |
+| Gluon jets: neutrons and hyperons | 0.51% | 0.09%, if known as well as protons. I found no measurement of neutrons in jets |
 
 **These are estimates, not reductions.** Half a percent would become about 0.1% where three things hold: the rate is measured, it is the same in LHC jets, and the detector responds as simulated. How far they hold is the research question. For kaons I rehearsed a first measurement in simulation, and the rehearsal [changed the plan twice](cases/21_kaon_rehearsal/RESULT.md): my first idea would have shown nothing, and for hard kaons, which matter most for gluon jets, I have no method yet that passes. ATLAS explained its own difference by baryons, and its flavour uncertainty became negligible (arXiv:2407.15627).
 
@@ -53,7 +53,7 @@ The first eight weeks are useful even if the rest fails. [All steps, what could 
 | **The same events simulated again, one kind of particle exchanged** | gluon jets rich in them: 0.88 ± 0.09 (neutral kaons) and 1.01 ± 0.07 (neutrons and hyperons) of the predicted change. Ordinary quark jets: 1.04 ± 0.11 and 0.86 ± 0.14. All four agree with the table ([case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)) |
 | A second program for the table, no shared code, same sums | the same 280 values |
 | Model of the faulty code against real CMSSW | 360 of 360 cases, and proved in Lean 4 |
-| Everything recomputed from stored tables | 470 claims, 434 recalculated, 0 wrong. 51 tests pass, also in a clean container without network |
+| Everything recomputed from stored tables | 474 claims, 438 recalculated, 0 wrong. 51 tests pass, also in a clean container without network |
 | Changes hidden in 12 pairs of real samples by a random generator | an AI agent found 13 of 13, a program 11, one AI reading 6. Too few to rank them |
 
 Tests had a rule before the result. Some rules were amended, each with a note of what was known. The table itself and a few first looks had none, and are marked so. [What failed is listed too](EXPERIMENTS.md).

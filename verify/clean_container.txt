@@ -1,4 +1,4 @@
-The checks of this repository in a clean container, 2026-12-25 22:38 EET
+The checks of this repository in a clean container, 2026-12-25 23:23 EET
 Image: library/python:3.13-slim, linux/amd64, sha256:493c6c74ffc9a9c235ac232846b1fef2820e08dcdf3ac3218b31a9ca074ff66d
 Started with bubblewrap in place of Docker: own file system, no network, numpy from a wheel file. Last lines of each output.
 
@@ -6,23 +6,23 @@ Python 3.13.18, Debian GNU/Linux 13 (trixie), network: off
 numpy 2.5.5
 
 $ python -m jetscope check
-  ok   SWAPQ_JETS             stated +548.000 +- 0.000   recomputed +548.000 +- 0.000   u, d, s quark jets of 100 to 200 GeV with a partner in all three simulations
+  ok   SWAPQ_N_AVERAGE        stated +0.174 +- 0.571   recomputed +0.174 +- 0.571   same events, neutrons and hyperons handed to the detector simulation as charged pions, u, d, s quark jets of 100 to 200 GeV: mean change of the response, me
   ok   table of causes: 28 rows recomputed and compared with the page and with products/table_of_causes.csv, 0 wrong
   ok   README.md: 15 numbers of the form a ± b, 0 that are not a number of this project
   ok   PROPOSAL.md: 16 numbers of the form a ± b, 0 that are not a number of this project
   ok   PLAN.md: 4 numbers of the form a ± b, 0 that are not a number of this project
-  ok   VERIFICATION.md: 19 numbers of the form a ± b, 0 that are not a number of this project
+  ok   VERIFICATION.md: 21 numbers of the form a ± b, 0 that are not a number of this project
   ok   DETAILS.md: 38 numbers of the form a ± b, 0 that are not a number of this project
   ok   COMPARISONS.md: 11 numbers of the form a ± b, 0 that are not a number of this project
-  ok   HOW_IT_WAS_CHECKED.md: 14 numbers of the form a ± b, 0 that are not a number of this project
+  ok   HOW_IT_WAS_CHECKED.md: 16 numbers of the form a ± b, 0 that are not a number of this project
   ok   page/index.html: 4 numbers of the form a ± b, 0 that are not a number of this project
-  ok   evidence for PROPOSAL.md: 75 entries for 142 sentences and table cells, 40 numbers compared with the claims, 0 problems
+  ok   evidence for PROPOSAL.md: 75 entries for 141 sentences and table cells, 40 numbers compared with the claims, 0 problems
 
-470 claims, 434 recomputed, 0 wrong
+474 claims, 438 recomputed, 0 wrong
 exit status 0
 
 $ python -m unittest discover tests
-Ran 51 tests in 64.125s
+Ran 51 tests in 85.639s
 
 OK
 361 decay trees: transcription, model and theorems disagree in 0
@@ -86,10 +86,9 @@ $ python -m jetscope.comparisons
 exit status 0
 
 $ python -m jetscope.swap
-     share below 15%: 1.72 +- 0.46
-     share above 15%: 1.00 +- 0.12
      with the slopes of multijet events: 1.26 +- 0.14
      jets without them (share below 1%): change -1.74 +- 0.88%
+     mean change: predicted +2.71%, measured +2.50%, difference -0.21 +- 0.56%
      share   0.0%   predicted  +0.01%   measured  -1.74 +- 0.88%   253 jets
      share   3.2%   predicted  +0.86%   measured  +2.76 +- 1.40%   86 jets
      share   8.9%   predicted  +2.37%   measured  +5.12 +- 1.73%   56 jets
@@ -105,6 +104,7 @@ $ python -m jetscope.swap
      share above 15%: 0.83 +- 0.14
      with the slopes of multijet events: 1.07 +- 0.17
      jets without them (share below 1%): change -0.27 +- 0.73%
+     mean change: predicted +2.00%, measured +2.17%, difference +0.17 +- 0.57%
      share   0.0%   predicted  +0.01%   measured  -0.27 +- 0.73%   356 jets
      share   3.0%   predicted  +0.84%   measured  +2.08 +- 1.50%   59 jets
      share   8.9%   predicted  +2.71%   measured  +5.26 +- 2.01%   35 jets
