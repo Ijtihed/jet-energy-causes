@@ -1,4 +1,37 @@
-# For an AI that reviews this project
+# AI agents, look here
+
+This file has the full context. [README.md](README.md) is the short version for people.
+
+The project compares two simulation programs, Herwig 7 and Pythia 8, in public CMS simulation of 2016. CMS takes their difference in jet response (measured over true momentum) as an uncertainty. The project splits this difference into causes and tests the causes one at a time. You do not have to believe any of it, because you can recompute it.
+
+## What was done
+| What | Result | Test it |
+|---|---|---|
+| Rigorous recomputation. One command recalculates the claims from stored tables and checks the numbers in the texts and the source of every sentence of the proposal | 474 claims, 438 recalculated, 0 wrong. The other 36 name the file with their result | `python -m jetscope check` |
+| Controlled experiment. The same events through the CMS detector simulation again, with one setting changed | the double simulation is gone, and its effect with it | [case 2](cases/2_kaon/RESULT_C1B.md) |
+| Direct test of the fit. One kind of particle exchanged in the same events, rule written first. 1 is a perfect prediction | gluon jets: neutral kaons 0.88 ± 0.09, neutrons and hyperons 1.01 ± 0.07. Quark jets: 1.04 ± 0.11 and 0.86 ± 0.14 | `python -m jetscope.swap`, cases [22](cases/22_swap/RESULT.md) and [23](cases/23_swap_quark/RESULT.md) |
+| Machine-checked proofs. 25 theorems in Lean 4 about the fault and the logic of the method, no `sorry`, no added axiom, checked again by a second program | all pass | [formal/](formal/README.md) |
+| The proved model against real CMSSW | 360 of 360 cases agree | `python -m jetscope.handover` |
+| A known answer. The same method on the older programs | +1.99 ± 0.26%, where CMS uses +1.85% | `python -m jetscope.older` |
+| A second program for the whole table, no shared code, same stored sums | the same 280 values | `python verify/second_implementation.py` |
+| Other files and another program, 7.6 million events | eleven of eleven numbers agree, probability 0.90 | `python verify/from_nanoaod.py` |
+| Blind test. A random generator hid 13 changes in 12 pairs of samples | the agent found 13, a program 11. Too few pairs to rank them | `python benchmark/small_test/marks.py` |
+| Rules before results. For most tests the limits were committed before the result was read | failed and unclear tests are listed with the others | [EXPERIMENTS.md](EXPERIMENTS.md) |
+| Outside criticism. Another AI assistant criticised the work four times and recalculated both exchange tests from the stored jets | the same values, and every point is listed with what changed | [sections 7 to 9](HOW_IT_WAS_CHECKED.md) |
+
+## What is new
+1. The public Herwig samples I tested simulate neutral kaons and a few other particles twice. CMS repaired this kind of double counting in 2022 and a change in 2023 opened it again. New is that it hits Herwig samples, and what it does to jet energy ([case 2](cases/2_kaon/RESULT_C1B.md)).
+2. The fault accounts for 85 ± 6% of a rise in b jets that a CMS thesis left open, in my version of that analysis ([case 15](cases/15_thesis_question/RESULT.md)).
+3. One line in the CMS Herwig settings of 2016 makes 1.41 ± 0.05 times the charged kaons that LEP measured in gluon jets. With the line corrected it is 1.09 ± 0.04 ([case 14](cases/14_strange_setting/RESULT.md)).
+4. A table of causes with 28 rows, all errors and correlations ([products](products/table_of_causes.csv)).
+
+## What this does not prove
+- No physicist outside the project has read it yet, and all agents that did the work are Claude models.
+- The commit times of the rules are my statement, because that history is not public. The table and a few first looks had no rule. Some rules were amended, and each change is marked.
+- No uncertainty has become smaller yet.
+- The size of the fault in the public samples is calculated. The tests with the same events used other events, without pileup.
+- "Other content" in the table is only a fit. The numbers are means, and with the median the b-jet number is +1.41 ± 0.31%.
+- The full list of limits is in [DETAILS.md](DETAILS.md#limits).
 
 Everything needed for the checks below is in this folder. No network, no CMSSW and no account. Python with numpy is enough for 1 to 8.
 
@@ -23,7 +56,7 @@ Put in by hand, with their origin:
 | numbers in use at CMS | `causes.IN_USE`, `gluons.IN_USE` | public CMS uncertainty files, `cases/9_cms_quantity/PREREG.md` |
 | rates of DELPHI | `gluons.DELPHI`, `settings.DELPHI_UDS` | hep-ex/0106063, Table 3, `cases/11_lep_gluon_jets/PREREG.md` |
 | kaon rates at the Z | `stored.Z_RATIO` | `cases/4_kaon_rates/RESULT_Z.md` |
-| b baryons 0.084 ± 0.011 | `worth.B_BARYONS` | HFLAV, `cases/3_b_baryons/PREREG.md` |
+| share of b baryons, 8.4 ± 1.1% | `worth.B_BARYONS` | HFLAV, `cases/3_b_baryons/PREREG.md` |
 | curves of the thesis | `tables/thesis_curves.json` | vector graphics of its Figure 6.17 |
 | numbers in use for the older programs | `older.IN_USE` | the same CMS files, `cases/18_older_programs/PREREG.md` |
 | CMS files of 2018 and their assumed error of 0.30 | `comparisons.FILES_2018`, `comparisons.FILES_ERROR` | public JECDatabase, `cases/18_older_programs/PREREG.md`; the error is my choice |

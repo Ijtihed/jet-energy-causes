@@ -5,7 +5,7 @@ One folder per question. `PREREG*.md` is the rule, written before the result. `R
 The files are copied from the working project without polishing. So they name folders that are not here (`experiments/`, `agents_raw/`, `results/`) and use short names for the tests (K5, R6, ...).
 
 ## When was the rule written, when the result?
-Taken from the commit history of the working project, 24 and 25 December 2026, with the short hash of each commit. That history is not public. **So from here you cannot verify these times;** take them as my statement. "Changed" lists later changes of the file with the rule. Each file says what was changed and what was known then; some changes only corrected clock times.
+Taken from the commit history of the working project, 24 and 25 December 2026, with the short hash of each commit. That history is not public. So from here you cannot verify these times; take them as my statement. "Changed" lists later changes of the file with the rule. Each file says what was changed and what was known then; some changes only corrected clock times.
 
 | Test | Rule, day and time | Result | Case |
 |---|---|---|---|

@@ -131,7 +131,7 @@ def value(path):
     raise SystemExit("unknown path " + path)
 
 
-TEXTS = ("README.md", "PROPOSAL.md", "PLAN.md", "VERIFICATION.md", "DETAILS.md", "COMPARISONS.md", "HOW_IT_WAS_CHECKED.md", "page/index.html")
+TEXTS = ("README.md", "AGENTS.md", "PROPOSAL.md", "PLAN.md", "VERIFICATION.md", "DETAILS.md", "COMPARISONS.md", "HOW_IT_WAS_CHECKED.md", "page/index.html")
 
 
 def known_pairs():

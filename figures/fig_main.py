@@ -1,4 +1,4 @@
-"""python figures/fig_main.py [OUT] [strip | three]      the main figure, the same four panels in one row, or the first three of them. Every point is calculated from tables/, nothing is typed in (needs matplotlib)"""
+"""python figures/fig_main.py [OUT] [strip]      the main figure of DETAILS.md, or the same four panels in one row. Every point is calculated from tables/, nothing is typed in (needs matplotlib)"""
 import json
 import os
 import sys
@@ -12,19 +12,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 from jetscope import causes, settings, stored
 
-THREE = "three" in sys.argv[1:]
-STRIP = THREE or "strip" in sys.argv[1:]
-args = [x for x in sys.argv[1:] if x not in ("strip", "three")]
-OUT = args[0] if args else os.path.join(HERE, "fig_three" if THREE else "fig_strip" if STRIP else "fig_main")
+STRIP = "strip" in sys.argv[1:]
+args = [x for x in sys.argv[1:] if x != "strip"]
+OUT = args[0] if args else os.path.join(HERE, "fig_strip" if STRIP else "fig_main")
 INK, GREY, BLUE, ORANGE, NEUTRAL, AXIS = "#191919", "#666666", "#257de0", "#f47230", "#9a9a95", "#a8a8a4"
-SIZE, DOT, EDGE = (7.4, 3.6, .9) if THREE else (6.6, 3.2, .9) if STRIP else (8.5, 5, 1.2)
+SIZE, DOT, EDGE = (6.6, 3.2, .9) if STRIP else (8.5, 5, 1.2)
 plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": SIZE, "text.color": INK, "axes.labelcolor": GREY, "xtick.color": GREY, "ytick.color": INK, "axes.edgecolor": "#c8c8c4", "axes.linewidth": .8, "pdf.fonttype": 42, "axes.titlesize": SIZE + .5, "axes.titlelocation": "left"})
 minus = lambda t: t.replace("-", "\u2212")
 column = causes.COLUMNS.index
-if THREE:
-    figure, (a, b, c) = plt.subplots(1, 3, figsize=(7.0, 2.15), gridspec_kw={"width_ratios": [1.1, .95, 1.1]})
-    d = plt.figure().add_subplot()          # drawn, not saved
-elif STRIP:
+if STRIP:
     figure, (a, b, c, d) = plt.subplots(1, 4, figsize=(7.4, 1.95), gridspec_kw={"width_ratios": [1.1, .9, .95, .9]})
 else:
     figure, ((a, b), (c, d)) = plt.subplots(2, 2, figsize=(7.0, 5.1), gridspec_kw={"width_ratios": [1.12, 1]})
@@ -115,6 +111,6 @@ else:
     for at, marker, col, fill, text in ((.645, "s", ORANGE, ORANGE, "Herwig, CMS"), (.945, "s", INK, "white", "one line changed"), (1.355, "o", BLUE, BLUE, "Pythia")):
         d.plot(at, 4.08, marker, ms=DOT, color=col, mfc=fill, mew=EDGE)
         d.text(at + .03, 4.08, text, va="center", fontsize=7.2, bbox=dict(fc="white", ec="none", pad=.4))
-d.set_title("d  Particle rates at LEP" if STRIP else "d  Which program has the right rates at LEP?")
+d.set_title("d  Particle rates at LEP" if STRIP else "d  Particle rates against LEP")
 figure.tight_layout(w_pad=.7 if STRIP else 1.6, h_pad=1.4, pad=.3 if STRIP else 1.08)
 figure.savefig(OUT + ".pdf"), figure.savefig(OUT + ".png", dpi=300 if STRIP else 200)

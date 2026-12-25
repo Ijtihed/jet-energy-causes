@@ -19,6 +19,10 @@ Herwig 7 minus Pythia 8, mean response, relative to the jet opposite a Z boson, 
 - **One wrong line.** The Herwig settings of CMS from 2016 make 1.4 times the kaons that LEP measured. One line does it. With the line corrected, kaons agree with LEP. It lowers gluon and quark jets alike, so it is not the −0.50 of the gluon row. The multijet settings of 2024 no longer contain it ([case 14](cases/14_strange_setting/RESULT.md)).
 - **The fault is not only history.** In hand-made events it is back in CMSSW 13_0, 14_0 and 15_0, among them the release of the 2024 Herwig multijet sample of the CMS jet group (200 of 200 cases as predicted). In 300 events made with the published settings of that sample 4 of 4 far kaons arrive twice. The file that does it is the same to the byte in 17_0 and in the development version of 25 December 2026 ([case 2](cases/2_kaon/RESULT_C1C.md)).
 
+![b jets, the test of the fault and the gluon jets in one picture](figures/fig_main.png)
+
+*b jets in top pairs and in multijet events, with and without the particles that are simulated twice, the test with one setting changed, the parts of the gluon row, and particle rates in jets compared with LEP. The picture on the front page shows the multijet events only.*
+
 ## What a known cause is worth
 | Cause | The programs differ by | Error of the measurement, as jet energy |
 |---|---|---|

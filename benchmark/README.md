@@ -9,9 +9,9 @@ Real pairs: Herwig 7 against Pythia 8, which differ by themselves and also by th
 |---|---|---|---|
 | Program that knows the list of faults | 11 | 1 | 10 |
 | AI reads the printouts once | 6 | 0 | 7 |
-| **AI agent with tools, not told the list** | **13** | 0 | 12 |
+| AI agent with tools, not told the list | 13 | 0 | 12 |
 
-By the rules: the agent is usable on real pairs, one reading is not reliable enough yet, and no difference is shown between agent and program (2 pairs to 0, p = 0.50). The agent compared the pairs with each other, which real work would hardly allow. **[Result with rules, answers, truth and limits](small_test/RESULT.md).** `python benchmark/small_test/marks.py` gives the marks again.
+By the rules: the agent is usable on real pairs, one reading is not reliable enough yet, and no difference is shown between agent and program (2 pairs to 0, p = 0.50). The agent compared the pairs with each other, which real work would hardly allow. [Result with rules, answers, truth and limits](small_test/RESULT.md). `python benchmark/small_test/marks.py` gives the marks again.
 
 ## 2. The older tests, and why they were too easy
 Eight causes planted by a separate agent, four untouched pairs, both sides random halves of the same Pythia sample. The answers were shuffled and marked by a judge that did not know who wrote them.
@@ -27,7 +27,7 @@ Eight causes planted by a separate agent, four untouched pairs, both sides rando
 
 Causes of known kinds, 32 pairs in two sets: script 25 fully right, one-shot AI 12, agent 30. In the second set the agent was "better" by my rule (3 pairs more). An exact sign test gives p = 0.25 there and 0.06 for both sets together, so this shows nothing yet.
 
-**What an audit found wrong with them:**
+What an audit found wrong with them:
 - The faults were loud and came one at a time, between two halves of one sample. In all eight pairs the first printed line of the general comparison already names the right column. With Herwig on one side and Pythia on the other this holds in only 3 of 8.
 - The general comparison was written after the planted causes were known. That can only help it.
 - Seven against eight means nothing with eight pairs.
@@ -36,6 +36,6 @@ Causes of known kinds, 32 pairs in two sets: script 25 fully right, one-shot AI 
 - Two agents of the real cases ([6](../cases/6_blind_case/RESULT.md), [7](../cases/7_cold_read/RESULT.md)) had one line about kaons in their context, and said so.
 - Designer, solvers and judges were Claude models.
 
-The small test repairs most of this. What stays: one AI model, and faults of kinds that I chose. **A set made by a physicist is the test that is missing.** To make one, change one thing in a table ([try_it](../try_it/README.md) shows how), give an agent the two folders and the text in [PROMPT.md](PROMPT.md), and compare.
+The small test repairs most of this. What stays: one AI model, and faults of kinds that I chose. A set made by a physicist is the test that is missing. To make one, change one thing in a table ([try_it](../try_it/README.md) shows how), give an agent the two folders and the text in [PROMPT.md](PROMPT.md), and compare.
 
 Results of the older tests: [first round](unlisted/RESULT.md), [second round](unlisted/RESULT_2_GENERAL.md), [known kinds](RESULT_KNOWN_KINDS.md). Rules: [PREREG.md](PREREG.md).

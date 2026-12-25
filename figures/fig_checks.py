@@ -1,38 +1,29 @@
-"""python figures/fig_checks.py [method] [causes] [files] [plan] [question] [swap]      the graphs of VERIFICATION.md and PLAN.md
+"""python figures/fig_checks.py [method] [causes] [files] [question] [swap]      the graphs of VERIFICATION.md, and one of PLAN.md
 
-Every point is calculated from tables/ and from the stored answers of the blind test, nothing is typed in (needs matplotlib). The plan is a drawing."""
+Every point is calculated from tables/ and from the stored answers of the blind test, nothing is typed in (needs matplotlib)."""
 import json
 import os
 import sys
 
 import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-sys.path[:0] = [ROOT, os.path.join(ROOT, "verify"), os.path.join(ROOT, "benchmark", "small_test")]
+sys.path[:0] = [HERE, ROOT, os.path.join(ROOT, "verify"), os.path.join(ROOT, "benchmark", "small_test")]
+from style import AXIS, BLUE, GREY, INK, NEUTRAL, ORANGE, minus, plt, save, use  # noqa: E402
 from jetscope import causes, comparisons, handover, kaons, older, stored, swap  # noqa: E402
 
-INK, GREY, BLUE, ORANGE, NEUTRAL, AXIS = "#191919", "#666666", "#257de0", "#f47230", "#9a9a95", "#a8a8a4"
-plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 8.5, "text.color": INK, "axes.labelcolor": GREY, "xtick.color": GREY, "ytick.color": GREY, "axes.edgecolor": "#c8c8c4", "axes.linewidth": .8, "pdf.fonttype": 42, "axes.titlesize": 9, "axes.titlelocation": "left"})
-minus = lambda t: t.replace("-", "\u2212")
+use(9.2)
 column = causes.COLUMNS.index
 
 
-def panels(size=(7.0, 5.6), **more):
+def panels(size=(8.6, 6.8), **more):
     figure, axes = plt.subplots(2, 2, figsize=size, **more)
     for x in axes.flat:
         x.spines[["top", "right"]].set_visible(False)
         x.tick_params(length=0, pad=3.5)
     return figure, axes.flat
-
-
-def save(figure, name):
-    figure.savefig(os.path.join(HERE, name + ".png"), dpi=200)
-    figure.savefig(os.path.join(HERE, name + ".pdf"))
-    plt.close(figure)
 
 
 def method():
@@ -97,7 +88,7 @@ def method():
 
 def why():
     import marks
-    figure, (a, b, c, d) = panels((7.0, 6.0), gridspec_kw={"height_ratios": [1, 1.15]})
+    figure, (a, b, c, d) = panels((8.6, 7.4), gridspec_kw={"height_ratios": [1, 1.15]})
 
     # a: the same events, response against the momentum share of far kaons
     off, on = (json.load(open(os.path.join(stored.TABLES, f"same_events_{s}.json"))) for s in ("off", "on"))
@@ -131,7 +122,7 @@ def why():
     for i, k in zip(*np.nonzero(wrong)):
         b.text(k, i, "x", ha="center", va="center")
     short = lambda v: v.replace(", one line changed", ", one line").replace("_patch", "_p")
-    b.set_yticks(range(len(versions)), [short(v) for v in versions], fontsize=7.2), b.tick_params(axis="y", labelcolor=INK)
+    b.set_yticks(range(len(versions)), [short(v) for v in versions], fontsize=8), b.tick_params(axis="y", labelcolor=INK)
     b.set_xticks([]), b.spines[:].set_visible(False)
     b.set_xlabel(f"40 hand-made decays. Orange: the kaon arrives twice.\nThe proved model is wrong in {wrong.sum()} of {wrong.size}")
     b.set_title("b  Real CMSSW and the proved model\n    agree in every case")
@@ -163,7 +154,7 @@ def why():
         for x, (_, _, state) in enumerate(rows):
             d.plot(x, y, "s", ms=8.5, color=colour[state], mec=BLUE if state == "found" else NEUTRAL, mew=1)
         d.text(13, y, f"{sum(s == 'found' for *_, s in rows)} of {len(rows)}", va="center")
-        d.text(13, y - .32, f"{len(false)} false" + (" claim" if len(false) == 1 else " claims"), va="center", color=GREY, fontsize=7.2)
+        d.text(13, y - .32, f"{len(false)} false" + (" claim" if len(false) == 1 else " claims"), va="center", color=GREY, fontsize=8)
     d.set_yticks([2, 1, 0], [n for _, n in solvers]), d.tick_params(axis="y", labelcolor=INK)
     d.set_xticks([]), d.set_xlim(-.7, 16), d.set_ylim(-.8, 2.7), d.spines[:].set_visible(False)
     d.set_xlabel("13 hidden changes, one square each. Filled: found.\n12 pairs are too few to rank agent and program")
@@ -172,25 +163,10 @@ def why():
     save(figure, "fig_causes")
 
 
-def plan():
-    figure, a = plt.subplots(figsize=(7.0, 2.15))
-    a.spines[["top", "right", "left"]].set_visible(False), a.tick_params(length=0, pad=3.5)
-    rows = (("Your blind test, first table on your samples", 0, 3, BLUE), ("Run 3: which samples have the fault?", 1, 3, BLUE), ("Full table with correlations, package", 3, 8, BLUE),
-            ("Kaons in LHC jets, b baryons", 8, 12, ORANGE), ("Against flavour response from data, handover", 11.5, 13, BLUE))
-    for y, (name, lo, hi, colour) in zip(range(len(rows))[::-1], rows):
-        a.barh(y, hi - lo, left=lo, height=.5, color=colour, lw=0)
-        a.text(*((hi + .15, y) if hi < 9 else (lo - .15, y)), name, va="center", ha="left" if hi < 9 else "right", bbox=dict(fc="white", ec="none", pad=1), zorder=1)
-    a.axvline(8, color=INK, lw=1, ls=(0, (4, 3)), zorder=0)
-    a.text(8.12, len(rows) - .42, "week 8: decision with you", va="center")
-    a.set_xlim(0, 13), a.set_ylim(-.6, len(rows) - .1), a.set_yticks([]), a.set_xticks(np.arange(0, 14)), a.set_xlabel("Week, June to August 2027. Orange: the part that can fail; published rates are the way out")
-    figure.tight_layout()
-    save(figure, "fig_plan")
-
-
 def files():
     m = comparisons.nanoaod()
     rows, chi, p, worst = m.result(show=False)
-    figure, a = plt.subplots(figsize=(7.0, 3.1))
+    figure, a = plt.subplots(figsize=(8.6, 4.0))
     a.spines[["top", "right", "left"]].set_visible(False), a.tick_params(length=0, pad=3.5)
     for i, ((sample, kind, lo, hi), (v, e, w, d, _)) in enumerate(zip(m.COMPARED, rows)):
         y = len(rows) - 1 - i
@@ -205,7 +181,7 @@ def files():
 
 
 def question():
-    figure, (a, b) = plt.subplots(1, 2, figsize=(7.0, 2.5), sharey=True)
+    figure, (a, b) = plt.subplots(1, 2, figsize=(8.6, 3.0), sharey=True)
     rows = (("Pythia 8", "P", BLUE), ("Herwig, CMS 2016", "T", ORANGE), ("Herwig, CMS 2024", "N", ORANGE), ("Herwig, kaons right at LEP", "S", ORANGE))
     soft, hard = kaons.rehearsal("soft"), kaons.rehearsal("hard")
     for y, (name, s, colour) in zip(range(len(rows))[::-1], rows):
@@ -215,7 +191,7 @@ def question():
     for x, at, width, text in ((a, 3.4, soft["total_G"][0], "expected error\nof a measurement"), (b, .85, hard["events_ratio"][0], f"error of {kaons.JETS:,} jets\nalone, method not tested")):
         x.spines[["top", "right", "left"]].set_visible(False), x.tick_params(length=0, pad=3.5)
         x.plot([at * (1 - width), at * (1 + width)], [-1, -1], color=INK, lw=2.2, solid_capstyle="butt")
-        x.text(at * (1 + width) + (.08 if x is a else .015), -1, text, va="center", color=GREY, fontsize=7.6)
+        x.text(at * (1 + width) + (.08 if x is a else .015), -1, text, va="center", color=GREY, fontsize=8.2)
         x.set_ylim(-1.6, len(rows) - .5)
     a.set_yticks(range(len(rows))[::-1], [n for n, *_ in rows]), a.tick_params(axis="y", labelcolor=INK)
     a.set_xlim(2.2, 5.6), a.set_xticks([2.5, 3, 3.5, 4, 4.5]), b.set_xlim(.65, 1.38), b.set_xticks([.7, .8, .9, 1, 1.1])
@@ -227,7 +203,7 @@ def question():
 
 def exchanged():
     kinds = [k for k in swap.PARTON if k in stored.table("swap")]
-    figure, axes = plt.subplots(len(kinds), 2, figsize=(7.0, .3 + 2.4 * len(kinds)), sharey=True, sharex=True, squeeze=False)
+    figure, axes = plt.subplots(len(kinds), 2, figsize=(8.6, .4 + 2.8 * len(kinds)), sharey=True, sharex=True, squeeze=False)
     for x, (jets, (s, (name, _, _))), letter in zip(axes.flat, [(k, w) for k in kinds for w in swap.SWAPS.items()], "abcd"):
         x.spines[["top", "right"]].set_visible(False), x.tick_params(length=0, pad=3.5)
         share, p, d, e, _ = np.array(swap.steps(s, jets)).T
@@ -245,5 +221,5 @@ def exchanged():
 
 
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ("method", "causes", "files", "plan", "question", "swap"):
-        {"method": method, "causes": why, "files": files, "plan": plan, "question": question, "swap": exchanged}[name]()
+    for name in sys.argv[1:] or ("method", "causes", "files", "question", "swap"):
+        {"method": method, "causes": why, "files": files, "question": question, "swap": exchanged}[name]()
