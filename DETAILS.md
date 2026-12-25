@@ -15,20 +15,20 @@ Herwig 7 minus Pythia 8, mean response, relative to the jet opposite a Z boson, 
 
 - **All rows together:** the part that nobody has explained is compatible with zero (probability 0.84, all correlations included). In single rows its error is 0.2 to 0.7%, so a cause of that size could still hide there.
 - **With the old programs the method gives the old number:** gluon minus light-quark jets of 50 to 100 GeV, +1.99 ± 0.26% with public samples of Herwig++ and Pythia 6, +1.85% in use ([case 18](cases/18_older_programs/RESULT.md)).
-- **An open question of a CMS thesis, about 85% answered.** A. Potrebko (Riga 2025, private work) renewed the uncertainty with these two programs and saw that the response of b jets in Herwig 7 rises with the distance the b hadron flies, for reasons that "are not yet known". Particles simulated twice make 85 ± 6% of the extra rise, and 84 ± 5% in a second set of jets ([case 15](cases/15_thesis_question/RESULT.md)). With the median, which the thesis uses, 24 of 28 numbers here lie within 2 errors of its curves, three more within 2.4, and one is 4 errors off ([case 19](cases/19_table_of_causes/RESULT.md)).
+- **An open rise in a CMS thesis, about 85% accounted for in my version of that analysis.** A. Potrebko (Riga 2025, private work) renewed the uncertainty with these two programs and saw that the response of b jets in Herwig 7 rises with the distance the b hadron flies, for reasons that "are not yet known". Particles simulated twice make 85 ± 6% of the extra rise, and 84 ± 5% in a second set of jets ([case 15](cases/15_thesis_question/RESULT.md)). With the median, which the thesis uses, 24 of 28 numbers here lie within 2 errors of its curves, three more within 2.4, and one is 4 errors off ([case 19](cases/19_table_of_causes/RESULT.md)).
 - **One wrong line.** The Herwig settings of CMS from 2016 make 1.4 times the kaons that LEP measured. One line does it. With the line corrected, kaons agree with LEP. It lowers gluon and quark jets alike, so it is not the −0.50 of the gluon row. The multijet settings of 2024 no longer contain it ([case 14](cases/14_strange_setting/RESULT.md)).
 - **The fault is not only history.** In hand-made events it is back in CMSSW 13_0, 14_0 and 15_0, among them the release of the 2024 Herwig multijet sample of the CMS jet group (200 of 200 cases as predicted). In 300 events made with the published settings of that sample 4 of 4 far kaons arrive twice. The file that does it is the same to the byte in 17_0 and in the development version of 25 December 2026 ([case 2](cases/2_kaon/RESULT_C1C.md)).
 
 ## What a known cause is worth
 | Cause | The programs differ by | Error of the measurement, as jet energy |
 |---|---|---|
-| b jets: number of b baryons. Herwig 20.7%, Pythia 4.9%, measured in Z decays 8.4 ± 1.1% | 0.47 ± 0.02% | 0.03%. If the share at the LHC were 12%: 0.11% |
+| b jets: number of b baryons. Herwig 20.7%, Pythia 4.9%, measured in Z decays 8.4 ± 1.1% | 0.47 ± 0.02% | 0.03%. If the share at the LHC were 12%, the number would move by 0.11% |
 | Gluon jets: neutral kaons. LEP measured charged kaons in gluon jets | 0.50 ± 0.08% | 0.07%, **but see below** |
 | Gluon jets: neutrons and hyperons. LEP measured protons and Λ, never neutrons | 0.51 ± 0.10% | 0.09%, if they were known as well as protons |
 
-`python -m jetscope.worth` calculates it. **So a cause of half a percent can shrink to about 0.1%, if rates measured at LEP hold in jets at the LHC.** That is known only in part: LHCb measured b baryons at different momenta (arXiv:1405.6842), ATLAS neutral kaons and Λ in jets of top pairs (arXiv:1907.10862).
+`python -m jetscope.worth` calculates it. **These are estimates, not reductions.** A cause of half a percent would shrink to about 0.1% if the rate measured at LEP holds in jets at the LHC, if the detector responds as simulated, and if the causes can be treated one by one. The first is known only in part: LHCb measured b baryons at different momenta (arXiv:1405.6842), ATLAS neutral kaons and Λ in jets of top pairs (arXiv:1907.10862).
 
-**For kaons in gluon jets LEP is not enough.** With one Herwig line corrected, both programs agree with LEP on kaons. The kaon part of the gluon row, calculated with jets made from scratch, still stays: −0.45 ± 0.12% before the correction, −0.56 ± 0.13% after it. The programs agree at 24 GeV and differ at 150 GeV. What differs is how hard kaons are shared between gluon and quark jets. A rehearsal in simulation shows what LHC data can say about it: the amount of kaons in jets to about 17% in a summer; the sharing only with about twelve times more quark-rich jets than the public Z → μμ events of 2016 hold ([case 21](cases/21_kaon_rehearsal/RESULT.md), [plan](PLAN.md)).
+**For kaons in gluon jets LEP is not enough.** With one Herwig line corrected, both programs agree with LEP on kaons. The kaon part of the gluon row, calculated with jets made from scratch, still stays: −0.45 ± 0.12% before the correction, −0.56 ± 0.13% after it. The programs agree at 24 GeV and differ at 150 GeV. What differs is how hard kaons are shared between gluon and quark jets. A rehearsal in simulation shows what LHC data can say about it: the amount of kaons in jets to about 17% in a summer, with assumed tracking errors. That tests the LEP rate and does not separate the corrected Herwig from Pythia (13 to 16% apart). For the sharing I have no method yet that gives the truth back in simulation ([case 21](cases/21_kaon_rehearsal/RESULT.md), [plan](PLAN.md)).
 
 ## What was tested
 The tests that carry the result. **All of them, with those that failed or stayed unclear: [EXPERIMENTS.md](EXPERIMENTS.md).**
@@ -50,7 +50,8 @@ The tests that carry the result. **All of them, with those that failed or stayed
 | [12 Open question](cases/12_open_question/RESULT.md) | Why is a small rest left in b jets? | 31 tests by an agent. Its main prediction **failed** |
 | [13 Label repair](cases/13_label_repair/RESULT.md) | Which jets are gluon jets? | 27% of the events restored, 0.2% wrong in the test |
 | [20 Other files](cases/20_other_files/RESULT.md) | Is there a mistake between the public files and my sums? | No sign of one. Another format, another program: eleven of eleven numbers agree |
-| [21 Rehearsal](cases/21_kaon_rehearsal/RESULT.md) | Can LHC data decide the kaon question? | **Not with my first plan.** Four designs tried; the amount of kaons can be measured, the sharing needs more events |
+| [21 Rehearsal](cases/21_kaon_rehearsal/RESULT.md) | Can LHC data decide the kaon question? | **Not with my first plan.** Four designs tried. The amount of kaons should be measurable; for the sharing the method itself is not shown to work |
+| [22 Particles exchanged](cases/22_swap/RESULT.md) | Are the parts "neutral kaons" and "neutrons and hyperons" real, or only a fit? | Real, in gluon jets from Pythia: 0.88 ± 0.09 and 1.01 ± 0.07 of the predicted change when the same events are simulated with these particles as pions. Other content was not tested |
 | [19 Table of causes](cases/19_table_of_causes/RESULT.md) | All of it together | 28 rows, seven columns, one covariance |
 
 The others: [1 first budget](cases/1_budget/RESULT.md) (replaced), [6 a real difference without names](cases/6_blind_case/RESULT.md), [7 two settings files](cases/7_cold_read/RESULT.md), [8 b against light jets](cases/8_b_minus_light/RESULT.md).
@@ -76,7 +77,7 @@ The kaons that are simulated twice were found by a fixed program that compares t
 2. Multiply by the difference in particle content. Parts are named by what takes the place of what: neutral kaons for charged pions, and so on. A part without its partner has no meaning ([proof](formal/README.md)).
 3. A free curve (boosted trees) says what the straight lines miss.
 4. Look for a property on which the two programs respond differently for the *same* content. The kaons that are simulated twice were found this way.
-5. What is left is an open question. Until somebody answers it, it has to count as an uncertainty.
+5. What is left is an open question. The table shows its size. How to turn it into an uncertainty is not solved here.
 
 ## Your own samples
 ```
@@ -97,15 +98,17 @@ python -m jetscope.compare OUT/A OUT/B           # the split
 - A first test of the kaon case was unclear (0.70 ± 0.14 against 0.51 ± 0.11 where nothing was expected).
 - The collision-data test missed one of its own checks by a little (probability 0.047, limit 0.05). It counts as provisional.
 - **The kaon ratio of gluon to quark jets as the measurement for the summer.** The rehearsal shows that both programs give the same ratio where a tracker finds kaons. I had also predicted that the efficiency cancels in it. It does not (22 to 31%). Replaced (case 21).
+- **"About 810,000 quark-rich jets are enough for hard kaons."** This left out the error of the method itself, 69% in the rehearsal, and took the distance between the programs from pure jets (18%) instead of real mixtures (14%). A reader from outside found it. Withdrawn.
 
 ## Limits
-- Public simulation of 2016, one tune per program, |eta| < 1.3. The fault is taken out by calculation in these samples; the same-events test used other events (b and c jets of 100 to 740 GeV, no pileup).
+- Public simulation of 2016, one tune per program, |eta| < 1.3. The fault is taken out by calculation in these samples; the same-events tests used other events (the fault: b and c jets of 100 to 740 GeV; the exchange of particles: gluon jets of 100 to 200 GeV; both without pileup).
+- "Other content" is a sum of small terms from a fit. No direct test covers it.
 - Mean response, as in the CMS formula. With the median, as in the thesis, the b-jet number is about half as large: +1.41 ± 0.31% instead of +2.80 ± 0.38%.
 - The multijet samples of Herwig run with a strong coupling of 0.1244, top pairs and Z + jet with 0.118. In a separate generation the higher value lowers gluon jets by 0.14 ± 0.07% and light jets by 0.18 ± 0.04%, and leaves b jets as they are ([test](cases/10_gluon_jets/RESULT_COUPLING.md)). This is not corrected in the multijet rows.
 - In multijet events the b jets include gluons that split into two b quarks. The number in use counts those as gluon jets; the definition CMS uses since Run 2, and the thesis, count them as b jets. Top pairs do not have this problem.
 - LEP gluon jets have about 24 GeV. Using their rates at 100 to 200 GeV is an assumption.
 - The corrected Herwig line is a cause, not a new tune: heavier strange particles then become too rare at LEP. Its effect on jets is calculated, not simulated.
-- **Other CMS files give a larger gluon number than mine.** Correction files of 2018 for 2016 data give about +1.5% at 100 GeV and do not say which Herwig they used. Tables of 2018 in public code of the CMS jet group carry the name Herwig 7 and are larger than mine too. The files fit Herwig++ (chi-square 4.6 for five numbers) and not Herwig 7 (75.5), and the documents point to Herwig++ too ([all comparisons](COMPARISONS.md)). Only the group can confirm it. The verdict by the rule of case 18 stays unclear. This is my second question to the group; the first is what CMS knows about the double counting.
+- **Other CMS files give a larger gluon number than mine.** Correction files of 2018 for 2016 data give about +1.5% at 100 GeV and do not say which Herwig they used. Tables of 2018 in public code of the CMS jet group carry the name Herwig 7 and are larger than mine too. The files are closer to Herwig++ (chi-square 4.6 for five numbers) than to Herwig 7 (75.5, or 41 with gluon jets of multijet events) if their error is 0.3%, which is my assumption. With 1% both fit. The documents point to Herwig++ ([all comparisons](COMPARISONS.md)). Only the group can confirm it. The verdict by the rule of case 18 stays unclear. This is my second question to the group; the first is what CMS knows about the double counting.
 - Some of this may be known inside CMS. I can only see what is public.
 
 ## What was known

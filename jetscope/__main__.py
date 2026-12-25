@@ -9,7 +9,7 @@ import sys
 
 import numpy as np
 
-from . import causes, causes_v1, comparisons, evidence, flavours, gluons, kaons, older, settings, stored, thesis, worth
+from . import causes, causes_v1, comparisons, evidence, flavours, gluons, kaons, older, settings, stored, swap, thesis, worth
 
 
 def value(path):
@@ -90,6 +90,8 @@ def value(path):
             i = ("b", "light", "difference", "far").index(a[2])
         return v[i], e[i]
     if name == "kaons":                  # 'kaons soft apart_G', 'kaons pure S G hard'
+        if a[0] in ("modern", "expected"):      # 'kaons modern S'
+            return getattr(kaons, a[0])(a[1]), 0.0
         return kaons.pure(*a[1:]) if a[0] == "pure" else kaons.rehearsal(a[0])[a[1]]
     if name == "nanoaod":                # 'nanoaod top_pairs b 50 100', 'nanoaod chi2', 'nanoaod z gluon 100 200'
         m = comparisons.nanoaod()
@@ -99,7 +101,13 @@ def value(path):
         zero, e_zero = flavours.reference() if a[0] == "z" else (0.0, 0.0)
         return v - zero, float(np.hypot(e, e_zero))
     if name == "files2018":              # 'files2018 herwig7' the chi-square, 'files2018 herwig7 0' the first of its five numbers
+        if a[1:2] == ["error"]:          # 'files2018 herwig7 error 1.0': the chi-square with another assumed error of the files
+            return comparisons.chi2(a[0], float(a[2]))[0], 0.0
         return comparisons.pairs()[a[0]][int(a[1])] if a[1:] else (comparisons.chi2(a[0])[0], 0.0)
+    if name == "swap":                   # 'swap K', 'swap K high', 'swap N all gl', 'swap untouched K', 'swap jets'
+        if a[0] == "jets":
+            return len(stored.table("swap")["jets"]), 0.0
+        return swap.untouched(a[1]) if a[0] == "untouched" else swap.result(*a)
     if name == "slope":
         return stored.far_kaon_slope(a[0])
     if name == "b_baryons":

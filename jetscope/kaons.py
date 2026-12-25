@@ -72,6 +72,8 @@ def rehearsal(kaons="soft"):
         mean = mixture() @ (s / n)
         out[f"spread_{p}"] = np.sqrt(mixture() @ (s2 / n) - mean ** 2) / mean, 0.0
         out[f"found_{p}"] = own[:len(own) // 2].sum(), 0.0
+        own = get("count_", "tt", p).sum(0)
+        out[f"found_quark_{p}"] = own[:len(own) // 2].sum(), 0.0
     track = np.sqrt(shift[1] ** 2 + np.maximum(shift[2], shift[3]) ** 2 + shift[4] ** 2)
     spread = max(out[f"spread_{p}"][0] for p in PROGRAMS)
     events = spread / np.sqrt(JETS)
@@ -83,7 +85,7 @@ def rehearsal(kaons="soft"):
         elif kaons == "hard" and i == 2:
             parts = max(max(abs(v), e) for v, e in back), track[i], events
             far = min(expected(k) / expected("P") - 1 for k in "SN")
-            out["jets_needed"] = spread ** 2 / ((far / 3) ** 2 - track[i] ** 2), 0.0
+            out["jets_needed"] = spread ** 2 / ((far / 3) ** 2 - track[i] ** 2), 0.0      # only if the method has no error of its own; the rehearsal could not show that
         else:
             continue
         total = np.sqrt(np.square(parts).sum())
@@ -101,10 +103,24 @@ def pure(setting, jets, kaons="soft"):
     return float(v[0]), float(e[0])
 
 
-def expected(setting):
-    """G over Q for hard kaons, from the pure values and the shares of gluons in both mixtures"""
+def from_pure(setting):
+    """G over Q for kaons above 20 GeV, from jets made from scratch and the share of gluon jets in both mixtures. Quarks are not told apart. The rule of design 4 used this"""
     g, q, z = pure(setting, "G", "hard")[0], pure(setting, "U", "hard")[0], mixture()[0]
     return (GLUONS_IN_G * g + (1 - GLUONS_IN_G) * q) / (z * g + (1 - z) * q)
+
+
+@functools.lru_cache(None)
+def expected(setting):
+    """G over Q for kaons of 20 to 60 GeV. Pythia and the Herwig of 2016: true shares in the public samples, gluon, u or d, s and c jets apart. Other settings: the Herwig of 2016 times what the setting changes in jets made from scratch"""
+    t, p = table("kaon_rehearsal"), "pythia" if setting == "P" else "herwig"
+    ratio = true(t[f"hard_mj_{p}"].sum(0), t[f"hard_tt_{p}"].sum(0))[2]
+    return ratio if setting in "PT" else ratio * from_pure(setting) / from_pure("T")
+
+
+def modern(setting):
+    """A Herwig setting that agrees with LEP over Pythia, minus 1: amount of kaons of 1 to 20 GeV in multijet jets, from jets made from scratch"""
+    amount = lambda s: GLUONS_IN_G * pure(s, "G")[0] + (1 - GLUONS_IN_G) * pure(s, "U")[0]
+    return amount(setting) / amount("P") - 1
 
 
 def main():
@@ -116,8 +132,11 @@ def main():
         for n in ("G", "Q", "ratio"):
             if f"total_{n}" in r:
                 print(f"  {n}: programs {100 * r[f'apart_{n}'][0]:.0f}% apart; rehearsal {100 * r[f'rehearsal_{n}'][0]:.1f}%, tracking {100 * r[f'tracking_{n}'][0]:.1f}%, events {100 * r[f'events_{n}'][0]:.1f}%, together {100 * r[f'total_{n}'][0]:.1f}%: {r[f'errors_{n}'][0]:.1f} errors")
-        if "jets_needed" in r:
-            print(f"  quark-rich jets needed for 3 errors: {r['jets_needed'][0]:,.0f}, there are about {JETS:,}")
+        if kaons == "soft":
+            print("  Herwig settings that agree with LEP, over Pythia: " + ", ".join(f"{SETTINGS[s]} {100 * modern(s):+.0f}%, {modern(s) / r['total_G'][0]:.1f} errors" for s in "SN"))
+        else:
+            print("  expected ratio: " + ", ".join(f"{SETTINGS[s]} {expected(s):.2f}" for s in SETTINGS))
+            print(f"  The method is not tested: the simulated quark-rich jets hold only {r['found_quark_herwig'][0]:.0f} (Herwig) and {r['found_quark_pythia'][0]:.0f} (Pythia) found hard kaons. If it had no error of its own, 3 errors would need {r['jets_needed'][0]:,.0f} quark-rich jets, there are about {JETS:,}")
     print("\njets made from scratch: share in gluon jets, in quark jets, ratio")
     for s, name in SETTINGS.items():
         print(f"  {name:27s}" + " | ".join(f"{k} " + ", ".join("{:.2f} +- {:.2f}".format(*pure(s, j, k)) for j in ("G", "U", "ratio")) for k in ("soft", "hard")))

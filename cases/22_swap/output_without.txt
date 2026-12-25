@@ -1,0 +1,4 @@
+K, all: 605 jets, A = 0.881 +- 0.089   CONFIRMED
+K, without the two events: 603 jets, A = 0.879 +- 0.086   CONFIRMED
+N, all: 605 jets, A = 1.014 +- 0.075   CONFIRMED
+N, without the two events: 603 jets, A = 1.014 +- 0.074   CONFIRMED

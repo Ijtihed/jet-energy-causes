@@ -1,0 +1,14 @@
+plain  20 events, primary neutral kaons 442, neutrons and hyperons 351, charged pions 3338; generator, central and above 0.3 GeV: 159 and 123
+base   120 events, primary neutral kaons 2875, neutrons and hyperons 2226, charged pions 21646; generator, central and above 0.3 GeV: 1027 and 816
+K      120 events, primary neutral kaons 0, neutrons and hyperons 2226, charged pions 24521; generator, central and above 0.3 GeV: 1027 and 816
+N      120 events, primary neutral kaons 2875, neutrons and hyperons 0, charged pions 23872; generator, central and above 0.3 GeV: 1027 and 816
+unchanged program against base: 20 of 20 events with exactly the same energy in all three calorimeters
+base   120 events, primary neutral kaons 2865, neutrons and hyperons 2180, charged pions 21451; generator, central and above 0.3 GeV: 1108 and 810
+K      120 events, primary neutral kaons 2, neutrons and hyperons 2180, charged pions 24314; generator, central and above 0.3 GeV: 1108 and 810
+N      120 events, primary neutral kaons 2865, neutrons and hyperons 0, charged pions 23631; generator, central and above 0.3 GeV: 1108 and 810
+base   120 events, primary neutral kaons 2997, neutrons and hyperons 2385, charged pions 22557; generator, central and above 0.3 GeV: 1154 and 865
+K      120 events, primary neutral kaons 0, neutrons and hyperons 2385, charged pions 25554; generator, central and above 0.3 GeV: 1154 and 865
+N      120 events, primary neutral kaons 2997, neutrons and hyperons 0, charged pions 24942; generator, central and above 0.3 GeV: 1154 and 865
+base   120 events, primary neutral kaons 2745, neutrons and hyperons 2168, charged pions 20926; generator, central and above 0.3 GeV: 1022 and 806
+K      120 events, primary neutral kaons 0, neutrons and hyperons 2168, charged pions 23671; generator, central and above 0.3 GeV: 1022 and 806
+N      120 events, primary neutral kaons 2745, neutrons and hyperons 0, charged pions 23094; generator, central and above 0.3 GeV: 1022 and 806

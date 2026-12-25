@@ -43,3 +43,4 @@ Taken from the commit history of the working project, 24 and 25 December 2026, w
 | small_test | 25, 10:01 (cc0fecb) | 25, 11:44 (f6c3883) | [small_test](../benchmark/small_test/RESULT.md) |
 | H1_from_nanoaod | 25, 15:31 (560da35), changed 15:44 | 25, 16:09 (0fd4dfa) | [20_other_files](20_other_files/RESULT.md) |
 | H2_kaon_design | 25, 15:31 (560da35), changed 15:47, 15:52, 15:53 | 25, 16:09 (0fd4dfa) | [21_kaon_rehearsal](21_kaon_rehearsal/RESULT.md) |
+| H4_swap | 25, 17:03 (bd94d2a) | 25, 19:31 (cb1b3c4) | [22_swap](22_swap/RESULT.md) |

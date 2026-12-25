@@ -27,6 +27,20 @@ A new program read 7.6 million events from files in another CMS format, NanoAOD.
 | **c** | Is something missing in the table? | In all 28 rows together the unexplained part is compatible with zero (probability 0.84). In a single row a cause of 0.2 to 0.7% could still hide | `python -m jetscope.causes` |
 | **d** | Can AI find a cause that it was not told about? | In a small test with a random generator, yes: 13 of 13 hidden changes. Too few to say that the agent is better than a program | `python benchmark/small_test/marks.py` |
 
+## Are the parts right?
+![Particles exchanged in the same events](figures/fig_swap.png)
+
+The parts of the table come from a fit: jets with more kaons have a lower response. A fit shows what goes together, not what causes what. So the same 480 events went through the CMS detector simulation three times: unchanged, with neutral kaons handed over as charged pions, and with neutrons and hyperons handed over as charged pions. The rule was written before the events existed.
+
+| Exchanged | Measured change over predicted change | Verdict |
+|---|---|---|
+| Neutral kaons | 0.88 ± 0.09 | confirmed |
+| Neutrons and hyperons | 1.01 ± 0.07 | confirmed |
+
+1 means that the table is right, 0 that the fit has nothing to do with these particles. Where the exchanged particles carry less than 1% of the jet, nothing changes: +0.53 ± 0.93% and +1.34 ± 0.83%. Most of the information comes from jets with a large share. Jets with a small share of kaons alone would not show it (0.30 ± 0.36).
+
+**Not tested:** other content (+0.41% in the gluon row), quark jets, Herwig jets, pileup, and whether Geant4 itself treats these particles as nature does. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md)
+
 ## What is proved
 25 theorems in Lean 4 with Mathlib. The computer checks every step, none is left open (no `sorry`), and no axiom was added. A second checker, `leanchecker`, went through the compiled proofs again.
 
@@ -51,7 +65,8 @@ python -m jetscope.handover
 python benchmark/small_test/marks.py
 python verify/from_nanoaod.py            # other files, another program
 python -m jetscope.kaons                 # the rehearsal for weeks 8 to 12
-python -m jetscope.comparisons           # old and new programs
+python -m jetscope.comparisons           # old and new programs, and how much hangs on the assumed error
+python -m jetscope.swap                  # particles exchanged in the same events
 cd formal && lake exe cache get && lake build JetFormal JetFormal.Axioms
 ```
 [.github/workflows/check.yml](.github/workflows/check.yml) runs the same on every change.
@@ -62,6 +77,6 @@ docker run --rm -v "$PWD":/repo:ro python:3.13-slim sh -c "cp -r /repo /tmp/r &&
 ```
 
 ## What these checks cannot show
-- The step from the public files to the stored sums has a second program for the totals and for the kaon result, not for the other parts.
+- The step from the public files to the stored sums has a second program for the totals and for the kaon result, not for the other parts. Two parts, neutral kaons, and neutrons with hyperons, have a direct test. Other content has none.
 - Both programs use the same model of the calorimeter. An error in it does not show here.
 - No physicist outside the project has looked at it. All AI agents are Claude models started from one account.

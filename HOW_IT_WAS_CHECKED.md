@@ -22,6 +22,7 @@ For every test the question, the measure and the limits were written down and co
 | Gluon and light-quark jets with true labels | 25, 08:51, one amendment | 25, 09:13 | repaired label confirmed |
 | Small AI test | 25, 10:01 | 25, 11:44 | agent usable, one reading **not yet**; **no difference shown** between agent and program |
 | The same numbers from other files, with another program | 25, 15:31, one amendment before any response was read | 25, 16:09 | **agrees,** eleven of eleven |
+| Particles exchanged in the same events: are two parts of the table real? | 25, 17:03, a note on two particles that were not exchanged 19:27 | 25, 19:31 | **confirmed,** both |
 | Can LHC data decide the kaon question? Four designs | 25, 15:31, then 15:47, 15:52 and 15:53, each after the result of the one before | 25, 16:09 | **does not decide,** with none of the four. My plan was changed |
 
 The table of causes itself had no rule. It puts these results together, and its parts are marked "explored" in `claims.json`. An earlier plan had a kaon ratio that I had found by looking. The rehearsal showed that it could not have been measured as planned ([case 21](cases/21_kaon_rehearsal/RESULT.md)). The rules are in the case folders (`PREREG.md`), all verdicts in [EXPERIMENTS.md](EXPERIMENTS.md).
@@ -29,15 +30,15 @@ The table of causes itself had no rule. It puts these results together, and its 
 ## 2. The arithmetic
 | Check | Outcome |
 |---|---|
-| `python -m jetscope check`: recomputes the claims, compares the page and the CSV files with the tables, and looks up every "a ± b" in the texts | 413 claims, 377 recomputed, 0 wrong. The other 36 name the file with their result |
-| The evidence list of the proposal ([EVIDENCE.md](EVIDENCE.md)), part of the same command | every sentence of the proposal has an entry, 33 numbers compared with their claims |
+| `python -m jetscope check`: recomputes the claims, compares the page and the CSV files with the tables, and looks up every "a ± b" in the texts | 447 claims, 411 recomputed, 0 wrong. The other 36 name the file with their result |
+| The evidence list of the proposal ([EVIDENCE.md](EVIDENCE.md)), part of the same command | every sentence of the proposal has an entry, 38 numbers compared with their claims |
 | A second program for the whole table, written from the definitions, no shared code (`verify/second_implementation.py`) | 280 values, largest difference 0.00005%. Same sums as the first program |
 | A third program for the step before the sums: other files (NanoAOD), 7.6 million events (`verify/from_nanoaod.py`) | eleven of eleven numbers agree, chi-square 5.5, probability 0.90 |
 | Error bars: one program against itself, 240 random splits (`verify/calibration.py`) | value over error scatters with width 0.96 to 1.04, 4.3% beyond two errors (5% expected) |
 | The method on the older programs, against the number in use | +1.99 ± 0.26% against +1.85% |
 | The medians, against the curves of the thesis | 24 of 28 within 2 errors, three more within 2.4, one 4 errors away (light-quark jets of 50 to 100 GeV in multijet events) |
 | Event weights | equal in multijet and Z + jet events; about 0.5% negative in the top pairs of both programs, effect below 0.01% |
-| Unit tests with made-up jets and known answers | 42 tests, all pass |
+| Unit tests with made-up jets and known answers | 49 tests, all pass |
 | All of this in a clean container: the official image `python:3.13-slim`, numpy 2.5.5, no network, nothing of my computer visible | all passed ([output](verify/clean_container.txt)). The Lean build was not repeated there |
 
 ## 3. The logic, proved in Lean 4
@@ -100,15 +101,28 @@ After the two checks another AI assistant, which had no part in the project, rea
 
 | Weak point | What was done | What came out |
 |---|---|---|
-| Why is my gluon number so far from the one of CMS? | All comparisons side by side: programs, settings, definitions, labels, samples ([COMPARISONS.md](COMPARISONS.md)) | The CMS files of 2018 fit Herwig++ (probability 0.47) and not Herwig 7. Only the group can confirm it |
+| Why is my gluon number so far from the one of CMS? | All comparisons side by side: programs, settings, definitions, labels, samples ([COMPARISONS.md](COMPARISONS.md)) | The CMS files of 2018 are closer to Herwig++ than to Herwig 7. Only the group can confirm it. (My first wording was too strong, see section 8) |
 | The kaon measurement had no convincing design | Four designs played through in simulation, with impure samples, tracking errors and the number of events ([case 21](cases/21_kaon_rehearsal/RESULT.md)) | **My plan would have failed.** Weeks 8 to 12 are new, and the harder question moved to the ambitious plan |
 | Both programs start from the same sums, and a fresh folder is not a clean computer | Other files read with another program ([case 20](cases/20_other_files/RESULT.md)), and a clean container | Agrees. The gluon number becomes +0.33 ± 0.14% |
 
 I also took over its advice to promise causes that can be tested, not a full replacement of the uncertainty.
 
-## 8. What nobody has checked
+## 8. A second reading from outside, and what it changed
+The same AI assistant then read the repository, the text of the PDF and the logs of the automatic checks. It did not run the code. It wrote: keep the project, but separate what is estimated from what is shown. It was right in every point that I could check.
+
+| What it found | What I did |
+|---|---|
+| **"About 810,000 quark-rich jets are needed" left out the 69% error of the method itself.** My own output said so, my text did not | Withdrawn in all texts. I went back to the stored sums: the simulated samples hold only 60 and 111 hard kaons that a tracker finds, so the method was never really tested. The distance between the programs was also too large, 14% in real mixtures and not 18%. The plan now asks for a method that gives the truth back first, and a count of events last ([case 21](cases/21_kaon_rehearsal/RESULT.md)) |
+| **The parts of the table come from a fit. The independent checks cover only the totals** | A direct test, with the rule written first: the same events simulated again with neutral kaons, or neutrons and hyperons, handed over as charged pions. The response changes by 0.88 ± 0.09 and 1.01 ± 0.07 times what the table predicts. **Both confirmed.** Other content (+0.41% in the gluon row) was not tested ([case 22](cases/22_swap/RESULT.md)) |
+| The comparison with CMS left out my own multijet value and the verdict UNCLEAR, and one chi-square depended on an assumed error | Both are in the table now, with the chi-square for five assumed errors ([COMPARISONS.md](COMPARISONS.md)) |
+| The known lifetime of the kaon tests how the loss grows with the distance, not a loss that is the same everywhere | Corrected. A public CMS page on exactly this is cited now |
+| Today's programs are only 13 to 16% apart in the amount of kaons, about one error of the planned measurement | Said openly: it tests the rate of LEP, it does not choose between today's programs |
+| Published measurements of strange particles in jets were missing (ATLAS, ALICE) | Named in the plan as the first comparison. Not used yet |
+| Sentences in the proposal were too strong: "still does it", "shrinks to 0.1%", "gets the error of its measurement", "answers", "can be measured to 17%" | Rewritten. The gain is called an estimate now, and the first goal is an attribution that can be trusted |
+
+## 9. What nobody has checked
 - No physicist outside the project has looked at it. All agents are Claude models started from one account, so their agreement is not independent.
-- The step from the public files to the sums has a second program for the totals (section 2) and for the kaon result, repeated by an agent that did not know the answer (0.96 ± 0.03 against 0.93 ± 0.02). **Not for the other parts,** such as neutrons.
+- The step from the public files to the sums has a second program for the totals (section 2) and for the kaon result, repeated by an agent that did not know the answer (0.96 ± 0.03 against 0.93 ± 0.02). **Not for the other parts,** such as neutrons. For neutral kaons, and for neutrons with hyperons, the slopes have a direct test in gluon jets ([case 22](cases/22_swap/RESULT.md)). Other content, quark jets and Herwig jets have none.
 - The particle rates that decide between the two programs were measured at LEP, not in jets at the LHC.
-- The numbers and texts written after the second check, among them cases 20 and 21 and the final proposal: only by the programs above and by reading them again. The assumed tracking errors of the rehearsal are my choice.
+- The numbers and texts written after the second check, among them cases 20 to 22 and the final proposal: only by the programs above and by reading them again. The assumed tracking errors of the rehearsal are my choice.
 - What CMS knows internally.

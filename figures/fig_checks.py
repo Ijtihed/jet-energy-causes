@@ -1,4 +1,4 @@
-"""python figures/fig_checks.py [method] [causes] [files] [plan] [question]      the graphs of VERIFICATION.md and PLAN.md
+"""python figures/fig_checks.py [method] [causes] [files] [plan] [question] [swap]      the graphs of VERIFICATION.md and PLAN.md
 
 Every point is calculated from tables/ and from the stored answers of the blind test, nothing is typed in (needs matplotlib). The plan is a drawing."""
 import json
@@ -13,7 +13,7 @@ import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path[:0] = [ROOT, os.path.join(ROOT, "verify"), os.path.join(ROOT, "benchmark", "small_test")]
-from jetscope import causes, comparisons, handover, kaons, older, stored  # noqa: E402
+from jetscope import causes, comparisons, handover, kaons, older, stored, swap  # noqa: E402
 
 INK, GREY, BLUE, ORANGE, NEUTRAL, AXIS = "#191919", "#666666", "#257de0", "#f47230", "#9a9a95", "#a8a8a4"
 plt.rcParams.update({"font.family": ["Liberation Sans", "DejaVu Sans"], "font.size": 8.5, "text.color": INK, "axes.labelcolor": GREY, "xtick.color": GREY, "ytick.color": GREY, "axes.edgecolor": "#c8c8c4", "axes.linewidth": .8, "pdf.fonttype": 42, "axes.titlesize": 9, "axes.titlelocation": "left"})
@@ -212,19 +212,33 @@ def question():
         for x, (v, e) in ((a, kaons.pure(s, "G", "soft")), (b, (kaons.expected(s), None))):
             x.errorbar(v, y, xerr=e, fmt="o", ms=6, color=colour, mew=1.2, lw=1.2)
             x.text(v + (e + .08 if x is a else .025), y, f"{v:.1f}%" if x is a else f"{v:.2f}", va="center")
-    for x, at, width, text in ((a, 3.4, soft["total_G"][0], "expected error\nof a measurement"), (b, .79, hard["events_ratio"][0], f"error with the {kaons.JETS:,}\njets there are")):
+    for x, at, width, text in ((a, 3.4, soft["total_G"][0], "expected error\nof a measurement"), (b, .85, hard["events_ratio"][0], f"error of {kaons.JETS:,} jets\nalone, method not tested")):
         x.spines[["top", "right", "left"]].set_visible(False), x.tick_params(length=0, pad=3.5)
         x.plot([at * (1 - width), at * (1 + width)], [-1, -1], color=INK, lw=2.2, solid_capstyle="butt")
         x.text(at * (1 + width) + (.08 if x is a else .015), -1, text, va="center", color=GREY, fontsize=7.6)
         x.set_ylim(-1.6, len(rows) - .5)
     a.set_yticks(range(len(rows))[::-1], [n for n, *_ in rows]), a.tick_params(axis="y", labelcolor=INK)
-    a.set_xlim(2.2, 5.6), a.set_xticks([2.5, 3, 3.5, 4, 4.5]), b.set_xlim(.6, 1.22), b.set_xticks([.6, .7, .8, .9, 1])
+    a.set_xlim(2.2, 5.6), a.set_xticks([2.5, 3, 3.5, 4, 4.5]), b.set_xlim(.65, 1.38), b.set_xticks([.7, .8, .9, 1, 1.1])
     a.set_xlabel("Share of the jet momentum (%)"), b.set_xlabel("Multijet jets over jets opposite a Z boson")
     a.set_title("a  Kaons of 1 to 20 GeV, gluon jets"), b.set_title("b  Kaons above 20 GeV")
     figure.tight_layout(w_pad=1.5)
     save(figure, "fig_question")
 
 
+def exchanged():
+    figure, axes = plt.subplots(1, 2, figsize=(7.0, 2.7), sharey=True)
+    for x, (s, (name, _, _)), letter in zip(axes, swap.SWAPS.items(), "ab"):
+        x.spines[["top", "right"]].set_visible(False), x.tick_params(length=0, pad=3.5)
+        share, p, d, e, _ = np.array(swap.steps(s)).T
+        x.plot(share, p, color=ORANGE, lw=1.6, label="predicted by the table"), x.axhline(0, color=AXIS, lw=.8, zorder=0)
+        x.errorbar(share, d, yerr=e, fmt="o", ms=5, color=BLUE, lw=1.2, label="measured, same events")
+        x.set_title(f"{letter}  {name.capitalize()} as pions"), x.set_xlabel("Their share of the jet momentum (%)")
+        x.text(.03, .77, "measured / predicted\n%.2f ± %.2f" % swap.result(s), transform=x.transAxes, va="top")
+    axes[0].set_ylabel("Change of the response (%)"), axes[1].legend(loc="lower right", frameon=False)
+    figure.tight_layout(w_pad=1.5)
+    save(figure, "fig_swap")
+
+
 if __name__ == "__main__":
-    for name in sys.argv[1:] or ("method", "causes", "files", "plan", "question"):
-        {"method": method, "causes": why, "files": files, "plan": plan, "question": question}[name]()
+    for name in sys.argv[1:] or ("method", "causes", "files", "plan", "question", "swap"):
+        {"method": method, "causes": why, "files": files, "plan": plan, "question": question, "swap": exchanged}[name]()

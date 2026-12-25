@@ -30,6 +30,24 @@ class Kaons(unittest.TestCase):
     def test_cell_without_kaons_counts_nothing(self):
         self.assertEqual((1 / kaons.efficiency(np.array([0., 5, 10, 10])))[0], 0)
 
+    def test_expected_ratio_is_the_measured_one_where_there_is_one(self):
+        r = kaons.rehearsal("hard")
+        self.assertAlmostEqual(kaons.expected("P"), r["pythia_ratio"][0])
+        self.assertAlmostEqual(kaons.expected("T"), r["herwig_ratio"][0])
+        self.assertAlmostEqual(kaons.expected("S") / kaons.expected("T"), kaons.from_pure("S") / kaons.from_pure("T"))
+
+    def test_an_untested_method_never_decides(self):
+        r = kaons.rehearsal("hard")          # the error seen in the rehearsal is in the total, however many jets there are
+        self.assertGreater(r["total_ratio"][0], r["rehearsal_ratio"][0])
+        self.assertLess(r["errors_ratio"][0], 1)
+
+
+class OldAndNew(unittest.TestCase):
+    def test_chi_square_falls_with_the_assumed_error_of_the_files(self):
+        for name in comparisons.pairs():
+            self.assertGreater(comparisons.chi2(name, .1)[0], comparisons.chi2(name, .3)[0])
+            self.assertGreater(comparisons.chi2(name, .3)[0], comparisons.chi2(name, 1.)[0])
+
 
 class NanoAOD(unittest.TestCase):
     def test_difference_at_the_spectrum_of_the_first(self):
