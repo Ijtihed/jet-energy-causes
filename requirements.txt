@@ -1,0 +1,2 @@
+numpy>=1.24
+# only for reading the public files again: uproot, awkward, fsspec-xrootd

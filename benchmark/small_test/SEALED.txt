@@ -1,0 +1,5 @@
+Rules frozen in commit cc0fecb18dd725e9a04a759af9fc83c294e55856, seed cc0fecb1 (its first eight digits).
+Made 2026-12-25 with: python -m jetscope.exam make scope/68046 scope/67992 small_test key.json cc0fecb1
+sha256 of the truth (key.json): 400b56623507d04336e91c91d57fa8d71e26cb146aa9455fa87c8d51ec0059cf
+sha256 of the encrypted truth: 6598e92cb1b1bdb56cd4036ea437962f3aac387e44bfc909729f7369f6ab22f6
+This file was committed before the first solver started.

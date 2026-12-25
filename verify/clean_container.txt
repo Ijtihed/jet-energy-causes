@@ -1,0 +1,90 @@
+The checks of this repository in a clean container, 2026-12-25 16:17 EET
+Image: library/python:3.13-slim, linux/amd64, sha256:493c6c74ffc9a9c235ac232846b1fef2820e08dcdf3ac3218b31a9ca074ff66d
+Started with bubblewrap in place of Docker: own file system, no network, numpy from a wheel file. Last lines of each output.
+
+Python 3.13.18, Debian GNU/Linux 13 (trixie), network: off
+numpy 2.5.5
+
+$ python -m jetscope check
+  --   OLD_B_LIGHT_200_300    1.67   not recomputed here, see cases/18_older_programs/RESULT.md
+  ok   table of causes: 28 rows recomputed and compared with the page and with products/table_of_causes.csv, 0 wrong
+  ok   README.md: 11 numbers of the form a ± b, 0 that are not a number of this project
+  ok   PROPOSAL.md: 12 numbers of the form a ± b, 0 that are not a number of this project
+  ok   PLAN.md: 2 numbers of the form a ± b, 0 that are not a number of this project
+  ok   VERIFICATION.md: 3 numbers of the form a ± b, 0 that are not a number of this project
+  ok   DETAILS.md: 34 numbers of the form a ± b, 0 that are not a number of this project
+  ok   COMPARISONS.md: 7 numbers of the form a ± b, 0 that are not a number of this project
+  ok   HOW_IT_WAS_CHECKED.md: 4 numbers of the form a ± b, 0 that are not a number of this project
+  ok   page/index.html: 0 numbers of the form a ± b, 0 that are not a number of this project
+  ok   evidence for PROPOSAL.md: 79 entries for 145 sentences and table cells, 33 numbers compared with the claims, 0 problems
+
+413 claims, 377 recomputed, 0 wrong
+exit status 0
+
+$ python -m unittest discover tests
+Ran 42 tests in 69.315s
+
+OK
+361 decay trees: transcription, model and theorems disagree in 0
+360 outcomes of real CMSSW (9 versions of the code): model wrong in 0
+exit status 0
+
+$ python verify/second_implementation.py
+280 values of the table of causes calculated a second time, largest difference 0.00005%
+exit status 0
+
+$ python verify/calibration.py
+pythia  b jets in multijet events, 300 to 500 GeV      0.93     0.86     1.14     0.95     1.20     1.18     1.08
+all                                                    0.98     1.03     1.04     1.00     1.02     0.96     0.97
+beyond 2 errors: 4.3% (5% expected for a normal distribution)
+exit status 0
+
+$ python -m jetscope.handover
+522729 decay trees: transcription, model and theorems disagree in 0
+360 outcomes of real CMSSW (9 versions of the code): model wrong in 0
+exit status 0
+
+$ python benchmark/small_test/marks.py
+Program that knows the list  pairs fully right 10 of 12 (52 to 98%)   changes found 11 of 13 (55 to 98%)   right size  9   partly 1   false claims 1   untouched pairs clean 3 of 3
+AI, one reading              pairs fully right  7 of 12 (28 to 85%)   changes found  6 of 13 (19 to 75%)   right size  6   partly 3   false claims 0   untouched pairs clean 3 of 3
+AI agent with tools          pairs fully right 12 of 12 (74 to 100%)   changes found 13 of 13 (75 to 100%)   right size 13   partly 0   false claims 0   untouched pairs clean 3 of 3
+AI agent with tools against program that knows the list: 2 pairs to 0, p = 0.50
+AI agent with tools against AI, one reading: 5 pairs to 0, p = 0.06
+AI, one reading against program that knows the list: 0 pairs to 3, p = 0.25
+The truth is the file whose check sum was committed before the first solver started.
+exit status 0
+
+$ python verify/from_nanoaod.py
+Herwig 7 minus Pythia 8, percent of the response    MiniAOD, jetscope    NanoAOD, this file    difference in errors
+b     jets, top pairs   50 to  100 GeV        -0.12 +- 0.06        -0.18 +- 0.02        -1.0
+b     jets, top pairs  100 to  200 GeV        +0.27 +- 0.09        +0.26 +- 0.02        -0.0
+b     jets, top pairs  200 to  300 GeV        +1.23 +- 0.28        +1.50 +- 0.06        +0.9
+uds   jets, top pairs   50 to  100 GeV        -0.60 +- 0.08        -0.59 +- 0.02        +0.1
+uds   jets, top pairs  100 to  200 GeV        -0.51 +- 0.12        -0.55 +- 0.02        -0.3
+uds   jets, top pairs  200 to  300 GeV        -0.75 +- 0.30        -0.61 +- 0.09        +0.5
+gluon jets, top pairs   50 to  100 GeV        +0.04 +- 0.18        +0.03 +- 0.07        -0.1
+gluon jets, top pairs  100 to  200 GeV        -0.21 +- 0.17        +0.00 +- 0.06        +1.2
+gluon jets, top pairs  200 to  300 GeV        +0.27 +- 0.37        -0.14 +- 0.09        -1.1
+b     jets, multijet   300 to  500 GeV        +2.47 +- 0.36        +2.22 +- 0.09        -0.7
+b     jets, multijet   500 to 1000 GeV        +2.76 +- 0.53        +3.04 +- 0.12        +0.5
+chi-square 5.5 for 11 numbers, probability 0.90, largest difference 1.2 errors: AGREES
+exit status 0
+
+$ python -m jetscope.kaons
+jets made from scratch: share in gluon jets, in quark jets, ratio
+  Herwig, CMS 2016           soft 4.12 +- 0.04, 2.61 +- 0.04, 1.58 +- 0.03 | hard 1.89 +- 0.06, 2.96 +- 0.07, 0.64 +- 0.02
+  Herwig, one line corrected soft 3.25 +- 0.06, 1.82 +- 0.05, 1.79 +- 0.06 | hard 1.68 +- 0.07, 2.34 +- 0.12, 0.72 +- 0.05
+  Herwig, CMS 2024           soft 3.33 +- 0.05, 1.93 +- 0.03, 1.72 +- 0.03 | hard 1.61 +- 0.04, 2.35 +- 0.07, 0.68 +- 0.03
+  Pythia 8                   soft 2.83 +- 0.05, 1.73 +- 0.05, 1.64 +- 0.05 | hard 1.44 +- 0.06, 3.26 +- 0.12, 0.44 +- 0.02
+exit status 0
+
+$ python -m jetscope.comparisons
+minus light-quark jets, percent         gluon 50-100     gluon 100-200          b 50-100         b 100-200         b 200-300
+CMS files of 2018                              +2.50             +2.13             +0.06             +0.53             +1.11
+Herwig++ minus Pythia 8, 2015          +2.08 +- 0.24     +2.36 +- 0.71     -0.06 +- 0.06     +0.76 +- 0.08     +1.67 +- 0.17   chi-square against the files 4.6 for 5, probability 0.47
+Herwig 7 minus Pythia 8, 2016          +0.62 +- 0.07     +0.56 +- 0.07     +0.41 +- 0.03     +0.82 +- 0.03     +2.10 +- 0.11   chi-square against the files 75.5 for 5, probability 7.1e-15
+exit status 0
+
+$ python try_it/plant.py surprise
+Written: try_it/pair/a and try_it/pair/b. The answer is in try_it/answer.txt (python try_it/plant.py answer).
+exit status 0

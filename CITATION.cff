@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it as below, together with the CMS Open Data records in DATA.md."
+title: "Why do simulations disagree about jet energy? A table of causes"
+type: software
+authors:
+  - family-names: Kilani
+    given-names: Ijtihed
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/Ijtihed/jet-energy-causes"

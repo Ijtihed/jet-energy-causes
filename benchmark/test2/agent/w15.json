@@ -1,0 +1,31 @@
+{
+ "faults": [
+  {
+   "species": 421,
+   "final": false,
+   "beyond_cm": 1.0,
+   "size": 0.58,
+   "error": 0.03
+  },
+  {
+   "species": 3122,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": 0.46,
+   "error": 0.02
+  }
+ ],
+ "content": {
+  "size": -0.02,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": 0.05,
+  "error": 0.09
+ },
+ "cannot_tell": false,
+ "cost": 0,
+ "why": "Two faults: D0 made beyond 1.0 cm (sharp edge) and Lambda reaching the detector, both above 20 sigma, nothing left after them."
+}

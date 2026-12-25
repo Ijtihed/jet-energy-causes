@@ -1,0 +1,50 @@
+{
+ "c01": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c02": {
+  "X": "general",
+  "Y": "agent"
+ },
+ "c03": {
+  "X": "general",
+  "Y": "agent"
+ },
+ "c04": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c05": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c06": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c07": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c08": {
+  "X": "agent",
+  "Y": "general"
+ },
+ "c09": {
+  "X": "general",
+  "Y": "agent"
+ },
+ "c10": {
+  "X": "general",
+  "Y": "agent"
+ },
+ "c11": {
+  "X": "general",
+  "Y": "agent"
+ },
+ "c12": {
+  "X": "agent",
+  "Y": "general"
+ }
+}

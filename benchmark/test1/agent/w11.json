@@ -1,0 +1,16 @@
+{
+ "faults": [],
+ "content": {
+  "size": 0.01,
+  "error": 0.04
+ },
+ "hidden_content": "Lambda",
+ "other": null,
+ "unexplained": {
+  "size": -0.45,
+  "error": 0.11
+ },
+ "cannot_tell": false,
+ "cost": 13,
+ "why": "Lambda is missing in the tables and has a share of 2.8% in A against 1.4% in B, which at a slope of about -0.3 gives -0.40; rerun of everything gives 0.01, so the unexplained part is hidden Lambda content and not a fault."
+}

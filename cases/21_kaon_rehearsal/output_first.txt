@@ -1,0 +1,43 @@
+1. truth, visible and found (100 to 200 GeV, no b)
+  Herwig: true ratio, K0_S                                       1.004 +- 0.009
+  Herwig: true ratio, all neutral kaons                          1.001 +- 0.007
+  Herwig: visible ratio                                          1.227 +- 0.037
+  Herwig: found fraction in G over found fraction in Q  (E)      1.222 +- 0.038
+  Herwig: found fraction in G                                    0.050 +- 0.001
+  Herwig: found fraction in gluon                                0.050 +- 0.004
+  Herwig: found fraction in uds                                  0.038 +- 0.001
+  Herwig: found fraction in c                                    0.038 +- 0.002
+  Pythia: true ratio, K0_S                                       0.908 +- 0.013
+  Pythia: true ratio, all neutral kaons                          0.921 +- 0.008
+  Pythia: visible ratio                                          1.185 +- 0.057
+  Pythia: found fraction in G over found fraction in Q  (E)      1.305 +- 0.065
+  Pythia: found fraction in G                                    0.046 +- 0.001
+  Pythia: found fraction in gluon                                0.050 +- 0.005
+  Pythia: found fraction in uds                                  0.032 +- 0.002
+  Pythia: found fraction in c                                    0.034 +- 0.003
+  distance between the programs in the true ratio: 0.096; a third of it: 0.032
+2. rehearsal
+  Herwig as data, corrected with Pythia: corrected ratio         0.940 +- 0.055
+      minus truth                                                -0.064 +- 0.055
+  Pythia as data, corrected with Herwig: corrected ratio         0.970 +- 0.055
+      minus truth                                                0.062 +- 0.057
+3. wrong efficiency that the correction does not know: shift of the corrected ratio
+  20% lower everywhere                       Herwig +0.0000  Pythia +0.0000
+  30% lower at 20 cm                         Herwig +0.0010  Pythia +0.0060
+  momentum tilt +0.1                         Herwig +0.0017  Pythia +0.0011
+  momentum tilt -0.1                         Herwig -0.0019  Pythia -0.0015
+  1% lower per charged particle above 25     Herwig -0.0002  Pythia -0.0001
+  tracking error of the plan: 0.0063
+4. events: 68,900 jets opposite a Z boson
+  Herwig: spread of one jet 5.6 times the mean, error of R 0.0213
+  Pythia: spread of one jet 6.6 times the mean, error of R 0.0227
+  total error of R: 0.0236 (2.4%), distance over error 4.1
+5. from the mixtures to pure jets
+  Herwig: gluon fraction of G 0.194, of Q 0.227; pure ratio 0.874; errors events 0.564, tracking 0.172, gluon fraction of G 0.075, gluon fraction of Q 0.075; together 0.599
+  Pythia: gluon fraction of G 0.708, of Q 0.227; pure ratio 0.817; errors events 0.044, tracking 0.012, gluon fraction of G 0.020, gluon fraction of Q 0.018; together 0.053
+6. worth for the gluon row
+  slopes of K0_L and K0_S [-0.33, -0.25], their momentum share in quark jets [4.83, 4.94]%
+  change of the gluon row for one unit of the pure ratio: -2.18%; between the programs (true labels in this sample): -0.12% from neutral kaons alone
+  Herwig: error of the kaon part: events 1.23%, tracking 0.37%, gluon fraction of G 0.16%, gluon fraction of Q 0.16%; together 1.31%
+  Pythia: error of the kaon part: events 0.10%, tracking 0.03%, gluon fraction of G 0.04%, gluon fraction of Q 0.04%; together 0.12%
+RULE 1: DECIDES | closes in both directions [np.True_, np.True_] | RULE 2: DOES NOT SHRINK (1.31% against 0.25%)

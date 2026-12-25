@@ -1,0 +1,24 @@
+{
+ "faults": [
+  {
+   "species": 421,
+   "final": false,
+   "beyond_cm": 1.0,
+   "size": 0.44,
+   "error": 0.03
+  }
+ ],
+ "content": {
+  "size": -0.02,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": 0.1,
+  "error": 0.08
+ },
+ "cannot_tell": false,
+ "cost": 10,
+ "why": "Response per unit of D0 share differs only for D0 made beyond 1 cm (17 sigma), and the rerun of everything gives the same size (+0.42)."
+}

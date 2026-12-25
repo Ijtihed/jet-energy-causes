@@ -1,0 +1,16 @@
+{
+ "faults": [],
+ "content": {
+  "size": -0.05,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": -0.03,
+  "error": 0.08
+ },
+ "cannot_tell": true,
+ "cost": 30,
+ "why": "A has 0.23 points more Lambda share (6 sigma), a small content effect; rerun of everything is +0.10 +- 0.04, and reruns of K+-, Lambda and photons show nothing while pi0 made beyond 1 cm gives +0.09 +- 0.04: a small fault may exist but is not established."
+}

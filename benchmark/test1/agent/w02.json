@@ -1,0 +1,24 @@
+{
+ "faults": [
+  {
+   "species": 3122,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": -0.675,
+   "error": 0.03
+  }
+ ],
+ "content": {
+  "size": 0.01,
+  "error": 0.05
+ },
+ "hidden_content": "Lambda",
+ "other": null,
+ "unexplained": {
+  "size": 0.46,
+  "error": 0.09
+ },
+ "cannot_tell": false,
+ "cost": 18,
+ "why": "Lambda is missing in the tables of both samples (share 0.25% in A, 1.48% in B), and the Lambdas left in A lose energy: rerun of Lambda alone gives the whole simulation effect; the unexplained part is the hidden Lambda content, expected about +0.4."
+}

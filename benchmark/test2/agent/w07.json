@@ -1,0 +1,20 @@
+{
+ "faults": [],
+ "content": {
+  "size": 0.01,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": {
+  "what": "dependence on jet isolation: response about 1.1 percent higher for gen_isolation below about 1.0",
+  "size": 0.4,
+  "error": 0.05
+ },
+ "unexplained": {
+  "size": 0.03,
+  "error": 0.09
+ },
+ "cannot_tell": false,
+ "cost": 0,
+ "why": "Only jets with isolation below about 1.0 (another jet close by) respond higher in A, by about 1.1 percent; the rest agree."
+}

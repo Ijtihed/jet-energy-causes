@@ -1,0 +1,59 @@
+Output of the last build, 25 December 2026. Left out: a style warning of Mathlib about its module system, repeated for every file.
+leanchecker is a second pass: it reads the compiled proofs again and sends every declaration of the file through the kernel of Lean.
+
+$ lean --version
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+$ lake build JetFormal JetFormal.Axioms
+⚠ [18447/18461] Replayed JetFormal.Split
+⚠ [18449/18461] Replayed JetFormal.Decide
+⚠ [18451/18461] Replayed JetFormal.Errors
+⚠ [18453/18461] Replayed JetFormal.HandOver
+⚠ [18455/18461] Replayed JetFormal.Cases
+⚠ [18457/18461] Replayed JetFormal
+⚠ [18460/18461] Replayed JetFormal.Axioms
+info: JetFormal/Axioms.lean:4:0: 'JetFormal.response_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:5:0: 'JetFormal.same_predictions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:6:0: 'JetFormal.total_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:7:0: 'JetFormal.part_arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:8:0: 'JetFormal.group_identified_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:9:0: 'JetFormal.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:10:0: 'JetFormal.baseline_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:11:0: 'JetFormal.total_le_movement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:12:0: 'JetFormal.movement_min_at_baseline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:13:0: 'JetFormal.rest_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:14:0: 'JetFormal.open_part_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:15:0: 'JetFormal.open_part_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:16:0: 'JetFormal.open_part_shows_a_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:17:0: 'JetFormal.open_part_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:18:0: 'JetFormal.fault_or_hidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:19:0: 'JetFormal.same_events_decide' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:20:0: 'JetFormal.mean_without' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:21:0: 'JetFormal.jackknife_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:22:0: 'JetFormal.HandOver.Tree.made_le_given' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:23:0: 'JetFormal.HandOver.Tree.given_of_known' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:24:0: 'JetFormal.HandOver.Tree.given_of_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:25:0: 'JetFormal.HandOver.Tree.given_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:26:0: 'JetFormal.HandOver.given_far_unknown' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:27:0: 'JetFormal.HandOver.direct_far_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: JetFormal/Axioms.lean:28:0: 'JetFormal.HandOver.throughD_far_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (18461 jobs).
+exit status 0
+
+$ grep -rnw sorry JetFormal JetFormal.lean
+exit status 1 (1 = none found)
+
+$ lake env leanchecker JetFormal.Split
+exit status 0, 24 s
+
+$ lake env leanchecker JetFormal.Errors
+exit status 0, 4 s
+
+$ lake env leanchecker JetFormal.Decide
+exit status 0, 4 s
+
+$ lake env leanchecker JetFormal.HandOver
+exit status 0, 3 s
+
+$ lake env leanchecker JetFormal.Cases
+exit status 0, 4 s

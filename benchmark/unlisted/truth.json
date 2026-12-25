@@ -1,0 +1,829 @@
+{
+ "c01": {
+  "planted": true,
+  "truth": "The generated jets of A were built without the particles below 0.3 GeV of pT, so the generated pT (the denominator) is about 0.5 percent too small. The reconstruction is the same in A and B.",
+  "shift_percent": 0.501,
+  "found if": "Says that soft generated particles (below about 0.3 GeV) are missing in A, so that generated pT is too low; the fault is on the generator side or in the definition of the generated jet.",
+  "partly if": "Says that A has fewer particles or fewer soft particles per jet, but takes it as a physics or detector effect; or says that the generated pT is defined differently without saying how.",
+  "note_is_wrong": true,
+  "visible in": {
+   "generated particles below 0.3 GeV per jet": [
+    -2.32987,
+    -310.96323
+   ],
+   "mean response": [
+    0.00336,
+    4.14685
+   ],
+   "soft particles per jet in A and in B": [
+    0.0,
+    2.32987
+   ]
+  },
+  "short name": "gen_threshold",
+  "measured difference A minus B, percent": 0.336,
+  "in standard deviations": 4.15,
+  "jets": [
+   53455,
+   50971
+  ],
+  "blocks": [
+   [
+    1,
+    10,
+    14,
+    15,
+    18,
+    20,
+    21,
+    22,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33,
+    34,
+    36,
+    38,
+    39
+   ],
+   [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    13,
+    16,
+    19,
+    23,
+    24,
+    25,
+    31,
+    32,
+    37
+   ]
+  ]
+ },
+ "c02": {
+  "planted": false,
+  "truth": "Nothing was planted. A and B are two random halves of the same sample; any difference is chance.",
+  "shift_percent": 0.0,
+  "found if": "Says there is no real difference, only chance.",
+  "partly if": "Says the difference is not significant but still names a favourite cause as likely.",
+  "note_is_wrong": false,
+  "visible in": {},
+  "short name": "none",
+  "measured difference A minus B, percent": 0.047,
+  "in standard deviations": 0.61,
+  "jets": [
+   56929,
+   57034
+  ],
+  "blocks": [
+   [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8,
+    10,
+    12,
+    22,
+    25,
+    28,
+    29,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39
+   ],
+   [
+    1,
+    5,
+    7,
+    9,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    26,
+    27,
+    30,
+    31,
+    37
+   ]
+  ]
+ },
+ "c03": {
+  "planted": true,
+  "truth": "One contiguous stretch of A (18 percent of its events, one file or job) was stored without the jet energy corrections: there reco_pt is just the summed energy, about 3 percent too low. The rest of A is fine.",
+  "shift_percent": -0.504,
+  "found if": "Says that a contiguous range of events (part) of A is low or lacks the jet energy correction.",
+  "partly if": "Says that some jets of A (about a fifth) lack the correction or have another calibration, but not that they are one contiguous part; or says only that the calibration factor of A is lower on average.",
+  "note_is_wrong": false,
+  "visible in": {
+   "mean response of A in that range of events against the rest of A": [
+    -0.02673,
+    -19.3104
+   ],
+   "rest of A against B (should be nothing)": [
+    0.00136,
+    1.64679
+   ],
+   "calibration factor of A in that range against the rest": [
+    -0.02975,
+    -196.3275
+   ],
+   "range": [
+    29733.0,
+    40025.0
+   ]
+  },
+  "short name": "uncorrected",
+  "measured difference A minus B, percent": -0.345,
+  "in standard deviations": -4.39,
+  "jets": [
+   57179,
+   53742
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    14,
+    19,
+    28,
+    31,
+    32,
+    34,
+    35,
+    37,
+    38,
+    39
+   ],
+   [
+    3,
+    4,
+    9,
+    12,
+    13,
+    15,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    29,
+    30,
+    33,
+    36
+   ]
+  ]
+ },
+ "c04": {
+  "planted": false,
+  "truth": "Nothing was planted. A and B are two random halves of the same sample; any difference is chance.",
+  "shift_percent": 0.0,
+  "found if": "Says there is no real difference, only chance.",
+  "partly if": "Says the difference is not significant but still names a favourite cause as likely.",
+  "note_is_wrong": false,
+  "visible in": {},
+  "short name": "none",
+  "measured difference A minus B, percent": 0.06,
+  "in standard deviations": 0.75,
+  "jets": [
+   54191,
+   53761
+  ],
+  "blocks": [
+   [
+    1,
+    2,
+    5,
+    11,
+    13,
+    16,
+    17,
+    19,
+    23,
+    27,
+    28,
+    30,
+    32,
+    33,
+    34,
+    35,
+    38,
+    39
+   ],
+   [
+    0,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14,
+    15,
+    20,
+    22,
+    24,
+    26,
+    29,
+    36,
+    37
+   ]
+  ]
+ },
+ "c05": {
+  "planted": true,
+  "truth": "In A the correction step that removes extra energy from overlapping collisions (pileup offset) was not fully applied: every jet has about 0.5 GeV too much reconstructed pT (in proportion to its area), whatever its pT. The measured energies are unchanged; only the correction differs.",
+  "shift_percent": 0.608,
+  "found if": "Says A has an additive, roughly constant energy per jet (about 0.5 GeV, effect falling as 1/pT), such as an offset, pileup or underlying event subtraction that differs.",
+  "partly if": "Says the calibration (reco_pt relative to the summed energies) differs between A and B, or that the effect is larger at low pT, without saying additive or constant in GeV.",
+  "note_is_wrong": false,
+  "visible in": {
+   "calibration factor (reco_pt cosh(eta) / summed energy), jets of 50 to 60 GeV": [
+    0.01034,
+    18.38704
+   ],
+   "calibration factor (reco_pt cosh(eta) / summed energy), jets of 60 to 80 GeV": [
+    0.00704,
+    18.88209
+   ],
+   "calibration factor (reco_pt cosh(eta) / summed energy), jets of 80 to 120 GeV": [
+    0.00544,
+    17.98386
+   ],
+   "calibration factor (reco_pt cosh(eta) / summed energy), jets of 120 to 300 GeV": [
+    0.0035,
+    10.60086
+   ],
+   "mean response below 100 GeV": [
+    0.00902,
+    8.56045
+   ]
+  },
+  "short name": "offset",
+  "measured difference A minus B, percent": 0.737,
+  "in standard deviations": 9.1,
+  "jets": [
+   50886,
+   53835
+  ],
+  "blocks": [
+   [
+    0,
+    3,
+    5,
+    9,
+    14,
+    15,
+    16,
+    19,
+    23,
+    29,
+    30,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39
+   ],
+   [
+    2,
+    4,
+    6,
+    7,
+    10,
+    12,
+    13,
+    18,
+    20,
+    21,
+    22,
+    24,
+    25,
+    26,
+    27,
+    28,
+    31,
+    37
+   ]
+  ]
+ },
+ "c06": {
+  "planted": true,
+  "truth": "The generator of A makes more baryons (protons, neutrons, Lambda and other hyperons, about 1.3 times as many per jet). Their response is lower. Jets with the same content respond the same in A and B.",
+  "shift_percent": -0.426,
+  "found if": "Says that A contains more baryons (or more neutrons and hyperons with protons) and that this is a difference of jet content, not of detector response.",
+  "partly if": "Names just one of the baryon species, or says more neutral or strange hadrons in general, or says baryons respond differently.",
+  "note_is_wrong": false,
+  "visible in": {
+   "baryons per jet": [
+    0.26338,
+    34.00076
+   ],
+   "ratio of baryons per jet": 1.282,
+   "response of jets with no baryon (should be nothing)": [
+    -0.00114,
+    -0.97501
+   ],
+   "response of jets with one baryon (should be nothing)": [
+    0.00046,
+    0.21995
+   ],
+   "response of jets with two or more baryons (should be nothing)": [
+    -0.00269,
+    -1.99285
+   ],
+   "momentum share of baryons": [
+    0.02441,
+    26.54731
+   ]
+  },
+  "short name": "baryons",
+  "measured difference A minus B, percent": -0.544,
+  "in standard deviations": -6.67,
+  "jets": [
+   51906,
+   51060
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    5,
+    8,
+    12,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    38
+   ],
+   [
+    2,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10,
+    11,
+    13,
+    19,
+    22,
+    28,
+    30,
+    32,
+    34,
+    36,
+    39
+   ]
+  ]
+ },
+ "c07": {
+  "planted": false,
+  "truth": "Nothing was planted. A and B are two random halves of the same sample; any difference is chance.",
+  "shift_percent": 0.0,
+  "found if": "Says there is no real difference, only chance.",
+  "partly if": "Says the difference is not significant but still names a favourite cause as likely.",
+  "note_is_wrong": false,
+  "visible in": {},
+  "short name": "none",
+  "measured difference A minus B, percent": 0.027,
+  "in standard deviations": 0.34,
+  "jets": [
+   50615,
+   54137
+  ],
+  "blocks": [
+   [
+    1,
+    3,
+    4,
+    5,
+    10,
+    11,
+    17,
+    21,
+    22,
+    24,
+    28,
+    29,
+    30,
+    31,
+    32,
+    34,
+    36
+   ],
+   [
+    0,
+    2,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    23,
+    25,
+    26,
+    27,
+    37
+   ]
+  ]
+ },
+ "c08": {
+  "planted": true,
+  "truth": "13 percent of the jets in A are light quark or gluon jets wrongly labelled as b jets (hadron_flavour says 5). They contain no b hadron and have a higher response.",
+  "shift_percent": 0.347,
+  "found if": "Says that a part of A is not b jets (wrong label, contamination, mixture of flavours).",
+  "partly if": "Says A has fewer b hadrons or different content without saying that whole jets are of another kind.",
+  "note_is_wrong": false,
+  "visible in": {
+   "fraction of jets without any b hadron in the particle list": [
+    0.12976,
+    89.63714
+   ],
+   "mean response of jets with a b hadron (should be nothing)": [
+    -0.0003,
+    -0.37141
+   ],
+   "fraction with parton_flavour other than 5": [
+    0.12624,
+    89.35914
+   ]
+  },
+  "short name": "mislabelled",
+  "measured difference A minus B, percent": 0.325,
+  "in standard deviations": 4.09,
+  "jets": [
+   55697,
+   53995
+  ],
+  "blocks": [
+   [
+    0,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    15,
+    16,
+    23,
+    26,
+    27,
+    29,
+    32,
+    33,
+    35,
+    37,
+    38
+   ],
+   [
+    1,
+    2,
+    3,
+    8,
+    11,
+    12,
+    13,
+    17,
+    18,
+    19,
+    21,
+    22,
+    24,
+    25,
+    30,
+    34,
+    36,
+    39
+   ]
+  ]
+ },
+ "c09": {
+  "planted": true,
+  "truth": "A was collected or skimmed with a requirement on the reconstructed jet pT (a trigger with a soft threshold at 42 GeV, 3 GeV wide), so jets that were reconstructed low are missing and the mean response of A is biased up near 50 to 60 GeV.",
+  "shift_percent": 0.574,
+  "found if": "Says that jets with low reconstructed pT are missing in A, a threshold, trigger or selection bias on reco_pt.",
+  "partly if": "Says that the effect is only at the lowest gen_pt or that the low tail of the response is missing in A, without naming a selection on reconstructed pT.",
+  "note_is_wrong": false,
+  "visible in": {
+   "fraction of jets with reco_pt below 42 GeV": [
+    -0.01304,
+    -22.30073
+   ],
+   "mean response, 50 to 60 GeV": [
+    0.02734,
+    13.08191
+   ],
+   "mean response above 80 GeV (should be nothing)": [
+    -0.00109,
+    -1.11351
+   ]
+  },
+  "short name": "turn_on",
+  "measured difference A minus B, percent": 0.544,
+  "in standard deviations": 7.03,
+  "jets": [
+   52868,
+   56733
+  ],
+  "blocks": [
+   [
+    1,
+    4,
+    6,
+    9,
+    12,
+    14,
+    16,
+    17,
+    18,
+    20,
+    23,
+    25,
+    26,
+    31,
+    33,
+    35,
+    36,
+    39
+   ],
+   [
+    0,
+    2,
+    3,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    19,
+    21,
+    22,
+    24,
+    27,
+    28,
+    29,
+    32,
+    34,
+    37
+   ]
+  ]
+ },
+ "c10": {
+  "planted": false,
+  "truth": "Nothing was planted. A and B are two random halves of the same sample; any difference is chance.",
+  "shift_percent": 0.0,
+  "found if": "Says there is no real difference, only chance.",
+  "partly if": "Says the difference is not significant but still names a favourite cause as likely.",
+  "note_is_wrong": true,
+  "visible in": {},
+  "short name": "none",
+  "measured difference A minus B, percent": -0.03,
+  "in standard deviations": -0.37,
+  "jets": [
+   54005,
+   53721
+  ],
+  "blocks": [
+   [
+    0,
+    4,
+    6,
+    11,
+    12,
+    13,
+    14,
+    15,
+    18,
+    19,
+    20,
+    22,
+    28,
+    29,
+    30,
+    31,
+    33,
+    39
+   ],
+   [
+    2,
+    3,
+    5,
+    8,
+    9,
+    10,
+    16,
+    21,
+    23,
+    24,
+    25,
+    27,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38
+   ]
+  ]
+ },
+ "c11": {
+  "planted": true,
+  "truth": "In A 80 percent of the photon and electron energy is lost in one slice of the detector: phi from -110 to -90 degrees (-1.92 to -1.57 rad), eta below 0. This is one dead or badly read out module of the electromagnetic calorimeter; jets elsewhere are unchanged.",
+  "shift_percent": -0.68,
+  "found if": "Says that jets of A in a limited region in phi (around -1.75 rad) and negative eta have low response, a local detector fault (naming the calorimeter is not needed).",
+  "partly if": "Says photon or electromagnetic energy is lost in A but not where; or gives only a phi or eta dependence without a localised region.",
+  "note_is_wrong": false,
+  "visible in": {
+   "mean response of jets with phi -110 to -90 degrees and eta < 0, A against B": [
+    -0.18905,
+    -35.09612
+   ],
+   "same outside the region (should be nothing)": [
+    0.0004,
+    0.47706
+   ],
+   "photon energy fraction in the region": [
+    -0.127,
+    -25.89319
+   ]
+  },
+  "short name": "region",
+  "measured difference A minus B, percent": -0.697,
+  "in standard deviations": -8.56,
+  "jets": [
+   53528,
+   54323
+  ],
+  "blocks": [
+   [
+    1,
+    4,
+    5,
+    10,
+    11,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    27,
+    28,
+    29,
+    32,
+    33,
+    34,
+    37
+   ],
+   [
+    0,
+    2,
+    3,
+    7,
+    8,
+    9,
+    12,
+    13,
+    15,
+    19,
+    21,
+    23,
+    25,
+    30,
+    35,
+    36,
+    38,
+    39
+   ]
+  ]
+ },
+ "c12": {
+  "planted": true,
+  "truth": "In A part of the charged tracks from decays far from the beam is lost: for charm hadrons made (b hadron decayed) beyond 1.5 cm a quarter of their energy is missing as tracks and only about half of that is recovered as neutral energy.",
+  "shift_percent": -0.543,
+  "found if": "Says that jets whose b or c hadron decay lies far from the beam (beyond about 1 to 2 cm) have low response in A, displaced decays or tracks are treated differently.",
+  "partly if": "Names D mesons or b decay products or lost charged energy as the cause, without the dependence on the distance from the beam.",
+  "note_is_wrong": false,
+  "visible in": {
+   "mean response of jets with a charm hadron made beyond 1.5 cm": [
+    -0.04668,
+    -20.56589
+   ],
+   "all other jets (should be nothing)": [
+    -0.00109,
+    -1.3011
+   ],
+   "charged energy fraction of those jets": [
+    -0.0948,
+    -24.78787
+   ]
+  },
+  "short name": "displaced",
+  "measured difference A minus B, percent": -0.577,
+  "in standard deviations": -7.32,
+  "jets": [
+   56651,
+   54285
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    9,
+    16,
+    17,
+    18,
+    21,
+    22,
+    29,
+    31,
+    34,
+    36,
+    37,
+    38,
+    39
+   ],
+   [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    30,
+    33,
+    35
+   ]
+  ]
+ }
+}

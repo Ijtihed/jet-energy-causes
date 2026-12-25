@@ -1,0 +1,12 @@
+[{"pair": "q01", "causes": [{"object": "species", "where": {"column": "species", "species": "K*", "beyond_cm": 0}, "form": "per share", "size": -0.081, "error": 0.006}, {"object": "resolution", "where": {"column": "gen_eta", "from": 0.0, "to": 0.755}, "form": "smear", "size": 0.095, "error": 0.004}]},
+ {"pair": "q02", "causes": [{"object": "photon energy", "where": {"column": "small values", "from": 0, "to": 3.53}, "form": "set to zero", "size": 0, "error": 0.01}]},
+ {"pair": "q03", "causes": [{"object": "neutral energy", "where": {"column": "gen_eta", "from": 0.32, "to": 0.97}, "form": "factor", "size": 0.828, "error": 0.013}]},
+ {"pair": "q04", "causes": [{"object": "species", "where": {"column": "species", "species": "protons", "beyond_cm": 0}, "form": "per share", "size": -0.117, "error": 0.007}]},
+ {"pair": "q05", "causes": [{"object": "repeated jets", "where": {"column": "all"}, "form": "fraction", "size": 0.054, "error": 0.002}]},
+ {"pair": "q06", "causes": [{"object": "jet momentum", "where": {"column": "gen_isolation", "from": 0.4, "to": 0.874}, "form": "factor", "size": 0.9735, "error": 0.002}, {"object": "species", "where": {"column": "species", "species": "charm hadrons", "beyond_cm": 0.9}, "form": "per share", "size": -0.068, "error": 0.007}]},
+ {"pair": "q07", "causes": [{"object": "species", "where": {"column": "species", "species": "K*", "beyond_cm": 0}, "form": "per share", "size": -0.07, "error": 0.006}, {"object": "charged energy", "where": {"column": "gen_eta", "from": -1.05, "to": -0.46}, "form": "factor", "size": 1.04, "error": 0.004}]},
+ {"pair": "q08", "causes": []},
+ {"pair": "q09", "causes": []},
+ {"pair": "q10", "causes": [{"object": "jet momentum", "where": {"column": "gen_eta", "from": -0.27, "to": 0.335}, "form": "factor", "size": 0.979, "error": 0.003}, {"object": "species", "where": {"column": "species", "species": "K*", "beyond_cm": 0}, "form": "per share", "size": 0.063, "error": 0.006}]},
+ {"pair": "q11", "causes": [{"object": "photon energy", "where": {"column": "row", "from": 0.13, "to": 0.325}, "form": "factor", "size": 1.127, "error": 0.006}]},
+ {"pair": "q12", "causes": []}]

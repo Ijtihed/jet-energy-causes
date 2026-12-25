@@ -1,0 +1,15 @@
+{
+ "faults": [],
+ "content": {
+  "size": 0.0,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": -0.22,
+  "error": 0.08
+ },
+ "cannot_tell": true,
+ "cost": 0
+}

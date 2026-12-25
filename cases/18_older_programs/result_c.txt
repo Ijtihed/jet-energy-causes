@@ -1,0 +1,10 @@
+jets, Herwig++ and Pythia 8: {'b': (347722, 172504), 'c': (110173, 55157), 'light': (365054, 174480)}
+b      response per unit of momentum in K0 made beyond 2.94 cm: Herwig++ +0.981 +- 0.008, Pythia 8 -0.290 +- 2.170, difference +1.271 +- 2.170
+c      response per unit of momentum in K0 made beyond 2.94 cm: Herwig++ +0.985 +- 0.018, Pythia 8 +0.000 +- 0.000, difference +0.985 +- 0.018
+light  response per unit of momentum in K0 made beyond 2.94 cm: Herwig++ -0.001 +- 0.065, Pythia 8 +0.000 +- 0.000, difference -0.001 +- 0.065
+VERDICT C: UNCLEAR 
+
+b minus light   50-100 GeV: as simulated -0.06 +- 0.06, K0 copies +0.22 +- 0.38, without -0.29 +- 0.39 | share of K0 made beyond 2.94 cm: 0.174%, 0.000% | CMS files 2018, b minus quark +0.06
+b minus light  100-200 GeV: as simulated +0.76 +- 0.08, K0 copies +1.06 +- 1.81, without -0.30 +- 1.81 | share of K0 made beyond 2.94 cm: 0.832%, 0.000% | CMS files 2018, b minus quark +0.53
+b minus light  200-300 GeV: as simulated +1.67 +- 0.17, K0 copies +2.59 +- 4.42, without -0.92 +- 4.45 | share of K0 made beyond 2.94 cm: 2.035%, 0.000% | CMS files 2018, b minus quark +1.11
+b minus light   50-300 GeV: as simulated +0.21 +- 0.05, K0 copies +0.52 +- 0.89, without -0.31 +- 0.89 | share of K0 made beyond 2.94 cm: 0.411%, 0.000% | CMS files 2018, b minus quark +nan

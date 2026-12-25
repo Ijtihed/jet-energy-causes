@@ -1,0 +1,61 @@
+{
+ "faults": [
+  {
+   "species": 3122,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": 0.684,
+   "error": 0.042
+  }
+ ],
+ "hidden_content": "Lambda",
+ "other": null,
+ "cannot_tell": false,
+ "cost": 48,
+ "log": [
+  "suspect Lambda_b beyond 0.00 cm: rerun +0.03 +- 0.04",
+  "suspect Lambda_b beyond 0.00 cm: rerun +0.03 +- 0.04",
+  "suspect Lambda_b beyond 0.00 cm: rerun +0.03 +- 0.04",
+  "suspect Lambda_b beyond 0.00 cm: rerun +0.03 +- 0.04",
+  "suspect Lambda_b beyond 0.00 cm: rerun +0.03 +- 0.04",
+  "rest +1.00 +- 0.08: rerun of everything +0.69 +- 0.04",
+  "suspect K+- beyond 0.00 cm: rerun +0.01 +- 0.04",
+  "suspect Lambda beyond 0.00 cm: rerun +0.68 +- 0.04"
+ ],
+ "regions": [
+  0.30812978372613675,
+  "gen_isolation",
+  [
+   0.7409237384796142,
+   1.0068024158477784,
+   1.2798226833343505,
+   1.6265015125274658
+  ],
+  [
+   0.9344604931188716,
+   1.1434015273011244,
+   1.2632485021063733,
+   0.9912683145994805,
+   0.7483075211302648
+  ],
+  [
+   0.20874196427298308,
+   0.18666809259322614,
+   0.1627204773340872,
+   0.15425660801898386,
+   0.19092267914092512
+  ]
+ ],
+ "content": {
+  "size": 0.04060472851157485,
+  "error": 0.029854399021999305
+ },
+ "total": {
+  "size": 1.0445287683544093,
+  "error": 0.08403807495145893
+ },
+ "unexplained": {
+  "size": -2.220446049250313e-16,
+  "error": 0.08398549808312906
+ }
+}

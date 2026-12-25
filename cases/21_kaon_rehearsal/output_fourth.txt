@@ -1,0 +1,17 @@
+K0_S of 20 to 60 GeV. Expected ratio G over Q from pure jets: {'T': 0.825, 'S': 0.867, 'N': 0.847, 'P': 0.715}
+columns K(G) / K(Q), K(G), K(Q) (percent of the jet momentum)
+  herwig: true                                +0.884 +- 0.017  +2.067 +- 0.018  +2.337 +- 0.039
+  herwig: found, efficiency of pythia         +0.742 +- 0.148  +2.046 +- 0.176  +2.756 +- 0.524
+  herwig: efficiency [0.0324, 0.0156, 0.0322, 0.0164, 0.0159, 37037037.037], found kaons 471 in 201224 multijet jets, 111 in 41494 jets of top pairs
+  pythia: true                                +0.799 +- 0.019  +1.690 +- 0.011  +2.116 +- 0.048
+  pythia: found, efficiency of herwig         +1.348 +- 0.467  +1.638 +- 0.155  +1.215 +- 0.412
+  pythia: efficiency [0.0277, 0.0178, 0.0218, 0.0139, 0.0333, 71428571.4286], found kaons 444 in 266780 multijet jets, 60 in 34057 jets of top pairs
+  herwig as data: found over true ratio, minus 1-0.161 +- 0.167
+  pythia as data: found over true ratio, minus 1+0.688 +- 0.578
+  20% lower everywhere                       [0.0, -0.0]
+  30% lower at 40 cm                         [-0.0129, 0.0075]
+  momentum tilt +0.1                         [-0.0071, -0.0082]
+  momentum tilt -0.1                         [0.0072, 0.008]
+  1% lower per charged particle above 25     [0.0002, -0.0]
+RULE: rehearsal 68.8%, tracking 1.5%, events 20.4%, together 71.8%; distance 18%, a third 6.1%: DOES NOT DECIDE
+  spread of one jet 54 times the mean; without the error of the rehearsal 812,312 quark-rich jets are needed for 3 errors

@@ -1,0 +1,24 @@
+{
+ "faults": [
+  {
+   "species": 321,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": 0.545,
+   "error": 0.03
+  }
+ ],
+ "content": {
+  "size": -0.54,
+  "error": 0.06
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": 0.01,
+  "error": 0.12
+ },
+ "cannot_tell": false,
+ "cost": 15,
+ "why": "Neutron share 1.9 points higher in A (slope -0.32) lowers the response, and a K+- fault raises it: rerun of all particles +0.54, rerun of K+- alone +0.55; the two cancel."
+}

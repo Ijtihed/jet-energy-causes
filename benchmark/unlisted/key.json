@@ -1,0 +1,62 @@
+{
+ "c01": {
+  "X": "oneshot",
+  "Y": "script",
+  "Z": "agent"
+ },
+ "c02": {
+  "X": "script",
+  "Y": "agent",
+  "Z": "oneshot"
+ },
+ "c03": {
+  "X": "oneshot",
+  "Y": "script",
+  "Z": "agent"
+ },
+ "c04": {
+  "X": "agent",
+  "Y": "oneshot",
+  "Z": "script"
+ },
+ "c05": {
+  "X": "script",
+  "Y": "oneshot",
+  "Z": "agent"
+ },
+ "c06": {
+  "X": "script",
+  "Y": "agent",
+  "Z": "oneshot"
+ },
+ "c07": {
+  "X": "agent",
+  "Y": "script",
+  "Z": "oneshot"
+ },
+ "c08": {
+  "X": "script",
+  "Y": "oneshot",
+  "Z": "agent"
+ },
+ "c09": {
+  "X": "script",
+  "Y": "agent",
+  "Z": "oneshot"
+ },
+ "c10": {
+  "X": "oneshot",
+  "Y": "script",
+  "Z": "agent"
+ },
+ "c11": {
+  "X": "agent",
+  "Y": "script",
+  "Z": "oneshot"
+ },
+ "c12": {
+  "X": "script",
+  "Y": "agent",
+  "Z": "oneshot"
+ }
+}

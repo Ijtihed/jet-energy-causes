@@ -1,0 +1,20 @@
+{
+ "faults": [],
+ "content": {
+  "size": -0.06,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": {
+  "what": "dependence on jet |eta|: response about 1.4 percent lower for |eta| above about 0.65",
+  "size": -0.64,
+  "error": 0.05
+ },
+ "unexplained": {
+  "size": 0.01,
+  "error": 0.09
+ },
+ "cannot_tell": false,
+ "cost": 0,
+ "why": "Only jets with |eta| above about 0.65 respond lower in A, by about 1.4 percent; the central ones agree."
+}

@@ -1,0 +1,16 @@
+{
+ "faults": [],
+ "content": {
+  "size": 0.01,
+  "error": 0.03
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": 0.12,
+  "error": 0.08
+ },
+ "cannot_tell": false,
+ "cost": 10,
+ "why": "Nothing significant: same particles, same slopes, rerun of everything 0.08 +- 0.04."
+}

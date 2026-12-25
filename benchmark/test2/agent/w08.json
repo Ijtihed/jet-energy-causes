@@ -1,0 +1,24 @@
+{
+ "faults": [
+  {
+   "species": 321,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": 0.15,
+   "error": 0.03
+  }
+ ],
+ "content": {
+  "size": -0.11,
+  "error": 0.04
+ },
+ "hidden_content": null,
+ "other": null,
+ "unexplained": {
+  "size": 0.02,
+  "error": 0.1
+ },
+ "cannot_tell": false,
+ "cost": 25,
+ "why": "More Lambda in A lowers the response slightly; a rerun of everything gives a fault of +0.19, photon and K0_L reruns give none of it, the charged kaon rerun gives +0.14."
+}

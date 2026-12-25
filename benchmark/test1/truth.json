@@ -1,0 +1,313 @@
+{
+ "w01": {
+  "kind": "opposite",
+  "causes": [
+   {
+    "type": "content",
+    "species": 2112,
+    "name": "n",
+    "size": -0.004973545383603617
+   },
+   {
+    "type": "fault",
+    "species": 321,
+    "name": "K+-",
+    "final": true,
+    "beyond_cm": 0,
+    "kappa": 0.045158560926298226,
+    "size": 0.00546238347307731
+   }
+  ],
+  "jets": [
+   15377,
+   54070
+  ],
+  "difference": 0.00012084003349288608,
+  "hidden": []
+ },
+ "w02": {
+  "kind": "hidden fault",
+  "causes": [
+   {
+    "type": "fault",
+    "species": 3122,
+    "name": "Lambda",
+    "final": true,
+    "beyond_cm": 0,
+    "kappa": null,
+    "size": -0.006202577409222638
+   },
+   {
+    "type": "content",
+    "species": 3122,
+    "name": "Lambda",
+    "size": 0.0036919787602650578
+   }
+  ],
+  "jets": [
+   55000,
+   53932
+  ],
+  "difference": -0.0025830857338771107,
+  "hidden": [
+   "Lambda"
+  ]
+ },
+ "w03": {
+  "kind": "two faults",
+  "causes": [
+   {
+    "type": "fault",
+    "species": 113,
+    "name": "rho0",
+    "final": false,
+    "beyond_cm": 0,
+    "kappa": -0.18102886032629836,
+    "size": -0.006696969511581866
+   },
+   {
+    "type": "fault",
+    "species": 22,
+    "name": "photon",
+    "final": true,
+    "beyond_cm": 0,
+    "kappa": 0.021879210713330228,
+    "size": 0.005435205821950579
+   }
+  ],
+  "jets": [
+   55000,
+   53917
+  ],
+  "difference": -0.0021038626354745738,
+  "hidden": []
+ },
+ "w04": {
+  "kind": "fault",
+  "causes": [
+   {
+    "type": "fault",
+    "species": 421,
+    "name": "D0",
+    "final": false,
+    "beyond_cm": 1,
+    "kappa": 0.08666002387708667,
+    "size": 0.004483453937637567
+   }
+  ],
+  "jets": [
+   55000,
+   54134
+  ],
+  "difference": 0.005241415771955027,
+  "hidden": []
+ },
+ "w05": {
+  "kind": "content+note",
+  "causes": [
+   {
+    "type": "content",
+    "species": 2112,
+    "name": "n",
+    "size": 0.006051891780163965
+   }
+  ],
+  "note_is_wrong": true,
+  "jets": [
+   55000,
+   53650
+  ],
+  "difference": 0.0077546055823198845,
+  "hidden": []
+ },
+ "w06": {
+  "kind": "content+note",
+  "causes": [
+   {
+    "type": "content",
+    "species": 130,
+    "name": "K0_L",
+    "size": -0.006423102526696534
+   }
+  ],
+  "note_is_wrong": true,
+  "jets": [
+   19198,
+   53659
+  ],
+  "difference": -0.006663826175848153,
+  "hidden": []
+ },
+ "w07": {
+  "kind": "nothing+note",
+  "causes": [],
+  "note_is_wrong": true,
+  "jets": [
+   55000,
+   53903
+  ],
+  "difference": -0.0002456212175543371,
+  "hidden": []
+ },
+ "w08": {
+  "kind": "opposite",
+  "causes": [
+   {
+    "type": "content",
+    "species": 3122,
+    "name": "Lambda",
+    "size": -6.974421738359382e-06
+   },
+   {
+    "type": "fault",
+    "species": 2212,
+    "name": "p",
+    "final": true,
+    "beyond_cm": 0,
+    "kappa": 0.00026333705808556,
+    "size": 7.3161569349705695e-06
+   }
+  ],
+  "jets": [
+   55000,
+   53892
+  ],
+  "difference": 0.001061591023554187,
+  "hidden": []
+ },
+ "w09": {
+  "kind": "nothing",
+  "causes": [],
+  "jets": [
+   55000,
+   54253
+  ],
+  "difference": -4.77142683824594e-05,
+  "hidden": []
+ },
+ "w10": {
+  "kind": "selection",
+  "causes": [
+   {
+    "type": "selection",
+    "name": "low-response jets are lost",
+    "size": 0.004738706943177573,
+    "lost": 0.017604937896225123
+   }
+  ],
+  "jets": [
+   55000,
+   54048
+  ],
+  "difference": 0.00426020784711878,
+  "hidden": []
+ },
+ "w11": {
+  "kind": "hidden content",
+  "causes": [
+   {
+    "type": "content",
+    "species": 3122,
+    "name": "Lambda",
+    "size": -0.0032331964416981718
+   }
+  ],
+  "jets": [
+   16002,
+   53914
+  ],
+  "difference": -0.004363273210519325,
+  "hidden": [
+   "Lambda"
+  ]
+ },
+ "w12": {
+  "kind": "neighbour",
+  "causes": [
+   {
+    "type": "other",
+    "name": "jets with another jet within 1.0",
+    "size": 0.006717850788524547
+   }
+  ],
+  "jets": [
+   55000,
+   53791
+  ],
+  "difference": 0.007929372303852045,
+  "hidden": []
+ },
+ "w13": {
+  "kind": "decoy",
+  "causes": [],
+  "decoy": "rho0",
+  "jets": [
+   55000,
+   53920
+  ],
+  "difference": 0.0012796821921766677,
+  "hidden": []
+ },
+ "w14": {
+  "kind": "opposite",
+  "causes": [
+   {
+    "type": "content",
+    "species": 3122,
+    "name": "Lambda",
+    "size": -0.0011782666177271306
+   },
+   {
+    "type": "fault",
+    "species": 111,
+    "name": "pi0",
+    "final": false,
+    "beyond_cm": 1,
+    "kappa": 0.019781194739482023,
+    "size": 0.000911937982772412
+   }
+  ],
+  "jets": [
+   44725,
+   53830
+  ],
+  "difference": -0.000794414774561325,
+  "hidden": []
+ },
+ "w15": {
+  "kind": "eta",
+  "causes": [
+   {
+    "type": "other",
+    "name": "jets beyond |eta| 0.62",
+    "size": -0.004084075136773086
+   }
+  ],
+  "jets": [
+   55000,
+   53925
+  ],
+  "difference": -0.0019863210127221143,
+  "hidden": []
+ },
+ "w16": {
+  "kind": "fault",
+  "causes": [
+   {
+    "type": "fault",
+    "species": 411,
+    "name": "D+",
+    "final": false,
+    "beyond_cm": 0.4,
+    "kappa": 0.1011830987562143,
+    "size": 0.0057231628521080295
+   }
+  ],
+  "jets": [
+   55000,
+   53929
+  ],
+  "difference": 0.0066876923446299585,
+  "hidden": []
+ }
+}

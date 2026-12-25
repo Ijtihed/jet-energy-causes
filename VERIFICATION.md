@@ -1,0 +1,67 @@
+# Verification in pictures
+
+Each picture answers one question, and each can be drawn again from the stored tables: `python figures/fig_checks.py`. How the work was organised, with rules before results and all failures, is in [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md). The proof behind each sentence of the proposal is in [EVIDENCE.md](EVIDENCE.md).
+
+## Is the method right?
+![Four tests of the method](figures/fig_method.png)
+
+| | Question | Answer | Do it yourself |
+|---|---|---|---|
+| **a** | Does it give a number that is already known? | Yes. With the two older programs it gives +1.99 ± 0.26% where +1.85% is in use at CMS. The second step in momentum has a large error | `python -m jetscope.older` |
+| **b** | Does it agree with somebody else's work? | Mostly. 24 of 28 numbers lie within 2 errors of the curves in a CMS thesis (A. Potrebko, Riga 2025), three more within 2.4. **One is 4 errors off and not understood:** light-quark jets of 50 to 100 GeV in multijet events | [case 19](cases/19_table_of_causes/RESULT.md) |
+| **c** | Are the error bars honest? | Yes. One program against itself has to give zero. Over 240 random splits and 1680 numbers, value divided by error scatters with width 1.00 | `python verify/calibration.py` |
+| **d** | Is there a mistake in the program? | A second program, written from the definitions without shared code, gives the same 280 values. Both start from the same stored sums. The step before the sums is checked below | `python verify/second_implementation.py` |
+
+## Is there a mistake before the sums?
+![Eleven numbers from other files](figures/fig_files.png)
+
+A new program read 7.6 million events from files in another CMS format, NanoAOD. It shares no code with the first one, and nearly all events are new. Eleven numbers were chosen before any response was read. **All eleven agree:** chi-square 5.5, probability 0.90, largest difference 1.2 errors. With so many events the gluon number at 100 to 200 GeV becomes +0.33 ± 0.14%, where the table has +0.12 ± 0.21 and CMS uses +1.11. This checks the totals. The parts (kaons, neutrons) need the particles inside the jet, which these files do not have. `python verify/from_nanoaod.py`, [case 20](cases/20_other_files/RESULT.md)
+
+## Are the causes right?
+![Four tests of the causes](figures/fig_causes.png)
+
+| | Question | Answer | Do it yourself |
+|---|---|---|---|
+| **a** | Is the double simulation real? | Yes. The same events were simulated twice, with one CMSSW setting changed. The effect is gone. Each point is a group of jets | [case 2](cases/2_kaon/RESULT_C1B.md) |
+| **b** | Do I understand the code that does it? | A model of it, with a proof, agrees with real CMSSW in all 360 cases: 40 hand-made decays in nine versions. The last four rows are releases of Run 3 | `python -m jetscope.handover` |
+| **c** | Is something missing in the table? | In all 28 rows together the unexplained part is compatible with zero (probability 0.84). In a single row a cause of 0.2 to 0.7% could still hide | `python -m jetscope.causes` |
+| **d** | Can AI find a cause that it was not told about? | In a small test with a random generator, yes: 13 of 13 hidden changes. Too few to say that the agent is better than a program | `python benchmark/small_test/marks.py` |
+
+## What is proved
+25 theorems in Lean 4 with Mathlib. The computer checks every step, none is left open (no `sorry`), and no axiom was added. A second checker, `leanchecker`, went through the compiled proofs again.
+
+| Theorem | In words | What follows for the work |
+|---|---|---|
+| [`fault_or_hidden`](formal/JetFormal/Decide.lean) | From tables alone, a fault of the detector and a property that nobody wrote down can never be told apart | No result counts because a program or an AI says so. Something new has to be simulated or measured |
+| [`same_events_decide`](formal/JetFormal/Decide.lean) | If the same events are simulated twice with one setting changed, and the means differ, the setting did it | This is the test in picture a |
+| [`part_arbitrary`](formal/JetFormal/Split.lean) | "Kaons make −0.5%" has no meaning on its own. It can be given any value without changing a prediction | Each part is named with the particles it replaces. My first version had this wrong |
+| [`Tree.given_eq`](formal/JetFormal/HandOver.lean) | Exactly which particles arrive twice, and how much momentum they bring, for decays of any size | Why more than kaons are affected, and why the repair has no side effect in the model |
+| [`jackknife_eq`](formal/JetFormal/Errors.lean) | The error formula is the textbook one for means | For everything else there is picture c of the method |
+
+**The proofs say nothing about real detectors.** They are about logic and about a model of one piece of code. What ties the model to CMSSW is picture b. [All theorems, their assumptions and what they do not show](formal/README.md), [output of the build](formal/BUILD.txt).
+
+## Run everything
+```
+pip install -r requirements.txt
+python -m jetscope check                 # numbers, page, texts, evidence list
+python -m unittest discover tests
+python verify/second_implementation.py
+python verify/calibration.py
+python -m jetscope.handover
+python benchmark/small_test/marks.py
+python verify/from_nanoaod.py            # other files, another program
+python -m jetscope.kaons                 # the rehearsal for weeks 8 to 12
+python -m jetscope.comparisons           # old and new programs
+cd formal && lake exe cache get && lake build JetFormal JetFormal.Axioms
+```
+[.github/workflows/check.yml](.github/workflows/check.yml) runs the same on every change.
+
+**In a clean container.** All commands except the Lean build also ran in the official image `python:3.13-slim` (Debian 13, sha256 493c6c74), with numpy 2.5.5, no network, and nothing of my computer visible. All passed ([output](verify/clean_container.txt)). With Docker or Podman:
+```
+docker run --rm -v "$PWD":/repo:ro python:3.13-slim sh -c "cp -r /repo /tmp/r && cd /tmp/r && pip install -q -r requirements.txt && python -m jetscope check && python -m unittest discover tests"
+```
+
+## What these checks cannot show
+- The step from the public files to the stored sums has a second program for the totals and for the kaon result, not for the other parts.
+- Both programs use the same model of the calorimeter. An error in it does not show here.
+- No physicist outside the project has looked at it. All AI agents are Claude models started from one account.

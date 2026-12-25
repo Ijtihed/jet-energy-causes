@@ -1,0 +1,495 @@
+== ALEPH_1995_I382179 chi2/n: Td 407.3/9  Xd 291.9/9  Md 500.4/9  Dd 233.5/9  Pd 978.2/9
+== ALEPH_1996_S3486095 chi2/n: Td 9509.2/593  Xd 7439.3/593  Md 6306.4/593  Dd 3220.9/593  Pd 25021.7/592
+== DELPHI_1996_S3430090 chi2/n: Td 10797.0/686  Xd 8750.4/685  Md 3023.3/684  Dd 2016.0/686  Pd 28723.6/685
+== DELPHI_2011_I890503 chi2/n: Td 120.4/10  Xd 110.7/10  Md 77.0/10  Dd 68.3/10  Pd 296.5/10
+== OPAL_1997_S3396100 chi2/n: Td 754.8/47  Xd 750.8/45  Md 827.7/46  Dd 861.4/46  Pd 265.6/44
+Mean $\pi^+$ multiplicity                      measured 17.0200 +- 0.1900 | Td 16.3285 (0.96)  Xd 16.5000 (0.97)  Md 16.4000 (0.96)  Dd 17.4163 (1.02)  Pd 15.4735 (0.91)
+Mean $\pi^0$ multiplicity                      measured 9.4200 +- 0.3200 | Td 9.1851 (0.98)  Xd 9.3160 (0.99)  Md 9.2200 (0.98)  Dd 9.7914 (1.04)  Pd 8.8798 (0.94)
+Mean $K^+$ multiplicity                        measured 2.2280 +- 0.0590 | Td 2.8428 (1.28)  Xd 2.6151 (1.17)  Md 2.8898 (1.30)  Dd 2.2673 (1.02)  Pd 2.1312 (0.96)
+Mean $K^0$ multiplicity                        measured 2.0490 +- 0.0260 | Td 2.7686 (1.35)  Xd 2.5383 (1.24)  Md 2.8153 (1.37)  Dd 2.2422 (1.09)  Pd 2.0955 (1.02)
+Mean $\eta$ multiplicity                       measured 1.0490 +- 0.0800 | Td 0.8756 (0.83)  Xd 0.8929 (0.85)  Md 0.8783 (0.84)  Dd 0.9231 (0.88)  Pd 0.9692 (0.92)
+Mean $\eta'(958)$ multiplicity                 measured 0.1520 +- 0.0200 | Td 0.1071 (0.70)  Xd 0.1027 (0.68)  Md 0.1072 (0.71)  Dd 0.0788 (0.52)  Pd 0.1477 (0.97)
+Mean $D^+$ multiplicity                        measured 0.1750 +- 0.0160 | Td 0.2096 (1.20)  Xd 0.2101 (1.20)  Md 0.2148 (1.23)  Dd 0.2336 (1.33)  Pd 0.2435 (1.39)
+Mean $D^0$ multiplicity                        measured 0.4540 +- 0.0300 | Td 0.4494 (0.99)  Xd 0.4507 (0.99)  Md 0.4532 (1.00)  Dd 0.4739 (1.04)  Pd 0.5004 (1.10)
+Mean $D^+s$ multiplicity                       measured 0.1310 +- 0.0210 | Td 0.1225 (0.93)  Xd 0.1206 (0.92)  Md 0.1263 (0.96)  Dd 0.0850 (0.65)  Pd 0.1281 (0.98)
+Mean $B^+, B^0_d$ multiplicity                 measured 0.3300 +- 0.0520 | Td 0.3198 (0.97)  Xd 0.3193 (0.97)  Md 0.3274 (0.99)  Dd 0.3447 (1.04)  Pd 0.3820 (1.16)
+Mean $B^+_u$ multiplicity                      measured 0.1780 +- 0.0060 | Td 0.1628 (0.91)  Xd 0.1607 (0.90)  Md 0.1619 (0.91)  Dd 0.1727 (0.97)  Pd 0.1932 (1.09)
+Mean $B^0_s$ multiplicity                      measured 0.0570 +- 0.0130 | Td 0.0311 (0.55)  Xd 0.0312 (0.55)  Md 0.0308 (0.54)  Dd 0.0157 (0.28)  Pd 0.0421 (0.74)
+Mean $f_0(980)$ multiplicity                   measured 0.1460 +- 0.0120 | Td 0.0718 (0.49)  Xd 0.0710 (0.49)  Md 0.0731 (0.50)  Dd 0.0724 (0.50)  Pd 0.0016 (0.01)
+Mean $a_0^+(980)$ multiplicity                 measured 0.2700 +- 0.1100 | Td 0.1669 (0.62)  Xd 0.1774 (0.66)  Md 0.1690 (0.63)  Dd 0.2116 (0.78)  Pd 0.0000 (0.00)
+Mean $\rho^0(770)$ multiplicity                measured 1.2310 +- 0.0980 | Td 1.1413 (0.93)  Xd 1.1932 (0.97)  Md 1.1430 (0.93)  Dd 1.3801 (1.12)  Pd 1.1397 (0.93)
+Mean $\rho^+(770)$ multiplicity                measured 2.4000 +- 0.4300 | Td 2.3622 (0.98)  Xd 2.4863 (1.04)  Md 2.3798 (0.99)  Dd 2.8109 (1.17)  Pd 2.1803 (0.91)
+Mean $\omega(782)$ multiplicity                measured 1.0160 +- 0.0650 | Td 0.9070 (0.89)  Xd 0.9715 (0.96)  Md 0.9145 (0.90)  Dd 1.1086 (1.09)  Pd 1.0867 (1.07)
+Mean $K^{*+}(892)$ multiplicity                measured 0.7150 +- 0.0590 | Td 0.9593 (1.34)  Xd 0.8842 (1.24)  Md 0.9790 (1.37)  Dd 0.8046 (1.13)  Pd 0.6567 (0.92)
+Mean $K^{*0}(892)$ multiplicity                measured 0.7380 +- 0.0240 | Td 0.9463 (1.28)  Xd 0.8661 (1.17)  Md 0.9574 (1.30)  Dd 0.7919 (1.07)  Pd 0.6755 (0.92)
+Mean $\phi(1020)$ multiplicity                 measured 0.0963 +- 0.0032 | Td 0.1241 (1.29)  Xd 0.1157 (1.20)  Md 0.1312 (1.36)  Dd 0.0641 (0.67)  Pd 0.1094 (1.14)
+Mean $D^{*+}(2010)$ multiplicity               measured 0.1937 +- 0.0057 | Td 0.1676 (0.87)  Xd 0.1742 (0.90)  Md 0.1745 (0.90)  Dd 0.1655 (0.85)  Pd 0.1908 (0.98)
+Mean $D^{*+}_s(2112)$ multiplicity             measured 0.1010 +- 0.0480 | Td 0.0681 (0.67)  Xd 0.0662 (0.66)  Md 0.0705 (0.70)  Dd 0.0459 (0.45)  Pd 0.0702 (0.70)
+Mean $B^*$ multiplicity                        measured 0.2880 +- 0.0260 | Td 0.2387 (0.83)  Xd 0.2404 (0.83)  Md 0.2462 (0.85)  Dd 0.2488 (0.86)  Pd 0.2887 (1.00)
+Mean $J/\psi(1S)$ multiplicity                 measured 0.0052 +- 0.0004 | Td 0.0041 (0.78)  Xd 0.0034 (0.65)  Md 0.0040 (0.77)  Dd 0.0036 (0.70)  Pd 0.0052 (0.99)
+Mean $\psi(2S)$ multiplicity                   measured 0.0023 +- 0.0004 | Td 0.0012 (0.52)  Xd 0.0015 (0.63)  Md 0.0016 (0.70)  Dd 0.0014 (0.63)  Pd 0.0012 (0.50)
+Mean $f_1(1285)$ multiplicity                  measured 0.1650 +- 0.0510 | Td 0.0626 (0.38)  Xd 0.0705 (0.43)  Md 0.0639 (0.39)  Dd 0.0896 (0.54)  Pd 0.0000 (0.00)
+Mean $f_1(1420)$ multiplicity                  measured 0.0560 +- 0.0120 | Td 0.0167 (0.30)  Xd 0.0149 (0.27)  Md 0.0180 (0.32)  Dd 0.0072 (0.13)
+Mean $\chi_{c1}(3510)$ multiplicity            measured 0.0041 +- 0.0011 | Td 0.0012 (0.30)  Xd 0.0012 (0.28)  Md 0.0011 (0.27)  Dd 0.0011 (0.26)  Pd 0.0003 (0.07)
+Mean $f_2(1270)$ multiplicity                  measured 0.1660 +- 0.0200 | Td 0.1977 (1.19)  Xd 0.2043 (1.23)  Md 0.1959 (1.18)  Dd 0.2580 (1.55)  Pd 0.0004 (0.00)
+Mean $f_2'(1525)$ multiplicity                 measured 0.0120 +- 0.0060 | Td 0.0197 (1.65)  Xd 0.0188 (1.57)  Md 0.0209 (1.74)  Dd 0.0103 (0.85)  Pd 0.0000 (0.00)
+Mean $K_2^{*0}(1430)$ multiplicity             measured 0.0840 +- 0.0220 | Td 0.1239 (1.48)  Xd 0.1125 (1.34)  Md 0.1214 (1.45)  Dd 0.1134 (1.35)  Pd 0.0020 (0.02)
+Mean $B^**$ multiplicity                       measured 0.1180 +- 0.0240 | Td 0.0727 (0.62)  Xd 0.0708 (0.60)  Md 0.0703 (0.60)  Dd 0.0787 (0.67)
+Mean $D_{s1}^+$ multiplicity                   measured 0.0052 +- 0.0011 | Td 0.0102 (1.95)  Xd 0.0098 (1.89)  Md 0.0099 (1.90)  Dd 0.0086 (1.66)  Pd 0.0067 (1.29)
+Mean $D_{s2}^+$ multiplicity                   measured 0.0083 +- 0.0031 | Td 0.0030 (0.36)  Xd 0.0029 (0.35)  Md 0.0024 (0.29)  Dd 0.0015 (0.18)  Pd 0.0009 (0.11)
+Mean $p$ multiplicity                          measured 1.0500 +- 0.0320 | Td 0.8807 (0.84)  Xd 0.8951 (0.85)  Md 0.8699 (0.83)  Dd 0.8239 (0.78)  Pd 0.9673 (0.92)
+Mean $\Lambda$ multiplicity                    measured 0.3915 +- 0.0065 | Td 0.4281 (1.09)  Xd 0.4024 (1.03)  Md 0.4257 (1.09)  Dd 0.2981 (0.76)  Pd 0.3349 (0.86)
+Mean $\Sigma^0$ multiplicity                   measured 0.0760 +- 0.0110 | Td 0.1251 (1.65)  Xd 0.1182 (1.55)  Md 0.1247 (1.64)  Dd 0.0933 (1.23)  Pd 0.0979 (1.29)
+Mean $\Sigma^-$ multiplicity                   measured 0.0810 +- 0.0100 | Td 0.1037 (1.28)  Xd 0.0981 (1.21)  Md 0.1045 (1.29)  Dd 0.0782 (0.97)  Pd 0.0860 (1.06)
+Mean $\Sigma^+$ multiplicity                   measured 0.1070 +- 0.0110 | Td 0.1181 (1.10)  Xd 0.1112 (1.04)  Md 0.1200 (1.12)  Dd 0.0938 (0.88)  Pd 0.0940 (0.88)
+Mean $\Sigma^\pm$ multiplicity                 measured 0.1740 +- 0.0090 | Td 0.2218 (1.27)  Xd 0.2093 (1.20)  Md 0.2245 (1.29)  Dd 0.1720 (0.99)  Pd 0.1800 (1.03)
+Mean $\Xi^-$ multiplicity                      measured 0.0258 +- 0.0010 | Td 0.0336 (1.30)  Xd 0.0338 (1.31)  Md 0.0355 (1.37)  Dd 0.0154 (0.60)  Pd 0.0277 (1.07)
+Mean $\Delta^{++}(1232)$ multiplicity          measured 0.0850 +- 0.0140 | Td 0.0621 (0.73)  Xd 0.0666 (0.78)  Md 0.0606 (0.71)  Dd 0.0756 (0.89)  Pd 0.1111 (1.31)
+Mean $\Sigma^-(1385)$ multiplicity             measured 0.0240 +- 0.0017 | Td 0.0254 (1.06)  Xd 0.0228 (0.95)  Md 0.0264 (1.10)  Dd 0.0192 (0.80)  Pd 0.0211 (0.88)
+Mean $\Sigma^+(1385)$ multiplicity             measured 0.0239 +- 0.0015 | Td 0.0292 (1.22)  Xd 0.0262 (1.10)  Md 0.0298 (1.25)  Dd 0.0230 (0.96)  Pd 0.0247 (1.03)
+Mean $\Sigma^\pm(1385)$ multiplicity           measured 0.0462 +- 0.0028 | Td 0.0546 (1.18)  Xd 0.0490 (1.06)  Md 0.0562 (1.22)  Dd 0.0422 (0.91)  Pd 0.0457 (0.99)
+Mean $\Xi^0(1530)$ multiplicity                measured 0.0055 +- 0.0005 | Td 0.0091 (1.66)  Xd 0.0088 (1.60)  Md 0.0093 (1.69)  Dd 0.0047 (0.86)  Pd 0.0057 (1.04)
+Mean $\Omega^-$ multiplicity                   measured 0.0016 +- 0.0003 | Td 0.0060 (3.72)  Xd 0.0063 (3.96)  Md 0.0054 (3.36)  Dd 0.0013 (0.81)  Pd 0.0010 (0.60)
+Mean $\Lambda_c^+$ multiplicity                measured 0.0780 +- 0.0170 | Td 0.0823 (1.05)  Xd 0.0837 (1.07)  Md 0.0807 (1.03)  Dd 0.0908 (1.16)  Pd 0.0364 (0.47)
+Mean $\Lambda_b^0$ multiplicity                measured 0.0310 +- 0.0160 | Td 0.0572 (1.84)  Xd 0.0574 (1.85)  Md 0.0563 (1.82)  Dd 0.0634 (2.05)  Pd 0.0167 (0.54)
+Mean $\Lambda(1520)$ multiplicity              measured 0.0222 +- 0.0027 | Td 0.0015 (0.07)  Xd 0.0016 (0.07)  Md 0.0015 (0.07)  Dd 0.0017 (0.08)  Pd 0.0000 (0.00)
+== PDG_HADRON_MULTIPLICITIES chi2/n: Td 1480.0/50  Xd 884.9/50  Md 1633.8/51  Dd 738.8/50  Pd 567.0/48
+== SLD_1999_S3743934 chi2/n: Td 4151.0/356  Xd 2527.7/361  Md 4416.2/358  Dd 1721.5/357  Pd 2399.0/354
+== SLD_2002_S4869273 chi2/n: Td 74.2/22  Xd 79.9/22  Md 82.6/22  Dd 43.1/22  Pd 232.5/22
+== SLD_2004_S5693039 chi2/n: Td 4786.8/263  Xd 2831.8/271  Md 5204.1/272  Dd 1971.4/268  Pd 3894.2/271
+ALEPH_1996_S3486095
+('   ', u'd01-x01-y01', 'Sphericity, $S$ (charged)', {'Md': 2.16, 'Td': 8.04, 'Pd': 44.81, 'Dd': 1.81, 'Xd': 5.65})
+('   ', u'd02-x01-y01', 'Aplanarity, $A$ (charged)', {'Md': 2.21, 'Td': 17.35, 'Pd': 33.42, 'Dd': 2.42, 'Xd': 15.52})
+('   ', u'd03-x01-y01', '1-Thrust, $1-T$ (charged)', {'Md': 4.1, 'Td': 14.32, 'Pd': 27.8, 'Dd': 6.02, 'Xd': 10.75})
+('   ', u'd04-x01-y01', 'Thrust minor, $m$ (charged)', {'Md': 5.14, 'Td': 28.27, 'Pd': 37.67, 'Dd': 1.74, 'Xd': 21.69})
+('   ', u'd05-x01-y01', 'Two-jet resolution variable, $Y_3$ (charged)', {'Md': 2.94, 'Td': 6.77, 'Pd': 42.23, 'Dd': 2.56, 'Xd': 5.67})
+('   ', u'd06-x01-y01', 'Heavy jet mass (charged)', {'Md': 2.32, 'Td': 9.31, 'Pd': 16.04, 'Dd': 1.09, 'Xd': 8.25})
+('   ', u'd07-x01-y01', '$C$ parameter (charged)', {'Md': 3.62, 'Td': 11.77, 'Pd': 21.95, 'Dd': 3.71, 'Xd': 9.1})
+('   ', u'd08-x01-y01', 'Oblateness, $M - m$ (charged)', {'Md': 4.17, 'Td': 2.02, 'Pd': 40.4, 'Dd': 1.34, 'Xd': 2.24})
+('   ', u'd09-x01-y01', 'Scaled momentum, $x_p = |p|/|p_\\text{beam}|$ (charged)', {'Md': 4.2, 'Td': 3.74, 'Pd': 76.05, 'Dd': 4.35, 'Xd': 4.1})
+('   ', u'd10-x01-y01', 'Rapidity w.r.t. thrust axes, $y_T$ (charged)', {'Md': 6.8, 'Td': 7.15, 'Pd': 78.99, 'Dd': 1.58, 'Xd': 6.43})
+('   ', u'd11-x01-y01', 'In-plane $p_T$ in GeV w.r.t. sphericity axes (charged)', {'Md': 4.65, 'Td': 14.1, 'Pd': 102.29, 'Dd': 8.02, 'Xd': 14.41})
+('   ', u'd12-x01-y01', 'Out-of-plane $p_T$ in GeV w.r.t. sphericity axes (charged)', {'Md': 17.91, 'Td': 111.78, 'Pd': 118.19, 'Dd': 4.15, 'Xd': 96.34})
+('   ', u'd17-x01-y01', 'Log of scaled momentum, $\\log(1/x_p)$ (charged)', {'Md': 4.99, 'Td': 4.08, 'Pd': 81.98, 'Dd': 4.21, 'Xd': 4.73})
+('   ', u'd18-x01-y01', 'Charged multiplicity distribution', {'Md': 0.4, 'Td': 0.55, 'Pd': 5.51, 'Dd': 0.81, 'Xd': 0.55})
+('   ', u'd19-x01-y01', 'Mean charged multiplicity', {'Md': 1.11, 'Td': 2.21, 'Pd': 58.19, 'Dd': 0.22, 'Xd': 2.79})
+('   ', u'd20-x01-y01', 'Mean charged multiplicity for rapidity $|Y| < 0.5$', {'Md': 27.08, 'Td': 33.75, 'Pd': 69.5, 'Dd': 3.54, 'Xd': 32.94})
+('   ', u'd21-x01-y01', 'Mean charged multiplicity for rapidity $|Y| < 1.0$', {'Md': 16.29, 'Td': 24.66, 'Pd': 83.1, 'Dd': 1.03, 'Xd': 24.91})
+('   ', u'd22-x01-y01', 'Mean charged multiplicity for rapidity $|Y| < 1.5$', {'Md': 10.25, 'Td': 19.41, 'Pd': 123.15, 'Dd': 0.79, 'Xd': 21.0})
+('   ', u'd23-x01-y01', 'Mean charged multiplicity for rapidity $|Y| < 2.0$', {'Md': 4.25, 'Td': 13.33, 'Pd': 145.98, 'Dd': 0.53, 'Xd': 14.21})
+('   ', u'd25-x01-y01', '$\\pi^\\pm$ spectrum', {'Md': 30.37, 'Td': 26.78, 'Pd': 117.96, 'Dd': 4.65, 'Xd': 21.99})
+('   ', u'd26-x01-y01', '$K^\\pm$ spectrum', {'Md': 27.76, 'Td': 33.9, 'Pd': 1.63, 'Dd': 5.25, 'Xd': 18.07})
+('   ', u'd27-x01-y01', '$p$ spectrum', {'Md': 23.14, 'Td': 19.19, 'Pd': 2.07, 'Dd': 25.99, 'Xd': 15.38})
+('   ', u'd28-x01-y01', '$\\gamma$ spectrum', {'Md': 1.48, 'Td': 1.67, 'Pd': 2.29, 'Dd': 0.48, 'Xd': 1.15})
+('   ', u'd29-x01-y01', '$\\pi^0$ spectrum', {'Md': 0.43, 'Td': 0.48, 'Pd': 0.38, 'Dd': 0.11, 'Xd': 0.16})
+('   ', u'd30-x01-y01', '$\\eta$ spectrum', {'Md': 5.11, 'Td': 3.16, 'Pd': 2.13, 'Dd': 3.82, 'Xd': 3.0})
+('   ', u'd31-x01-y01', "$\\eta'$ spectrum", {'Md': 0.88, 'Td': 1.55, 'Pd': 1.58, 'Dd': 3.81, 'Xd': 1.15})
+('   ', u'd32-x01-y01', '$K^0$ spectrum', {'Md': 111.88, 'Td': 110.3, 'Pd': 3.34, 'Dd': 17.43, 'Xd': 59.1})
+('   ', u'd33-x01-y01', '$\\Lambda^0$ spectrum', {'Md': 10.37, 'Td': 4.73, 'Pd': 5.66, 'Dd': 45.01, 'Xd': 12.79})
+('   ', u'd34-x01-y01', '$\\Xi^-$ spectrum', {'Md': 0.94, 'Td': 3.63, 'Pd': 0.76, 'Dd': 32.7, 'Xd': 3.92})
+('   ', u'd37-x01-y01', '$\\rho$ spectrum', {'Md': 4.92, 'Td': 4.56, 'Pd': 1.9, 'Dd': 2.7, 'Xd': 4.4})
+('   ', u'd38-x01-y01', '$\\omega(782)$ spectrum', {'Md': 1.02, 'Td': 1.73, 'Pd': 4.21, 'Dd': 1.87, 'Xd': 0.97})
+('   ', u'd39-x01-y01', '$K^{*0}(892)$ spectrum', {'Md': 2.26, 'Td': 2.48, 'Pd': 2.82, 'Dd': 1.06, 'Xd': 1.42})
+('   ', u'd40-x01-y01', '$\\phi$ spectrum', {'Md': 1.96, 'Td': 1.45, 'Pd': 5.67, 'Dd': 14.9, 'Xd': 1.63})
+('   ', u'd44-x01-y02', 'Mean $\\pi^0$ multiplicity', {'Md': 0.4, 'Td': 0.48, 'Pd': 1.35, 'Dd': 0.06, 'Xd': 0.24})
+('   ', u'd44-x01-y03', 'Mean $\\eta$ multiplicity', {'Md': 1.57, 'Td': 1.19, 'Pd': 0.04, 'Dd': 1.02, 'Xd': 0.88})
+('   ', u'd44-x01-y04', "Mean $\\eta'$ multiplicity", {'Md': 0.12, 'Td': 0.16, 'Pd': 0.48, 'Dd': 2.03, 'Xd': 0.22})
+('   ', u'd44-x01-y05', 'Mean $K_S + K_L$ multiplicity', {'Md': 223.14, 'Td': 196.5, 'Pd': 0.49, 'Dd': 13.04, 'Xd': 89.68})
+('   ', u'd44-x01-y06', 'Mean $\\rho^0$ multiplicity', {'Md': 2.15, 'Td': 2.18, 'Pd': 2.2, 'Dd': 0.12, 'Xd': 1.51})
+('   ', u'd44-x01-y07', 'Mean $\\omega(782)$ multiplicity', {'Md': 1.11, 'Td': 1.22, 'Pd': 0.02, 'Dd': 0.09, 'Xd': 0.43})
+('   ', u'd44-x01-y08', 'Mean $\\phi$ multiplicity', {'Md': 1.03, 'Td': 0.06, 'Pd': 1.93, 'Dd': 41.19, 'Xd': 0.49})
+('   ', u'd44-x01-y09', 'Mean $K^{*\\pm}$ multiplicity', {'Md': 10.02, 'Td': 8.61, 'Pd': 0.39, 'Dd': 1.24, 'Xd': 4.2})
+('   ', u'd44-x01-y10', 'Mean $K^{*0}$ multiplicity', {'Md': 2.03, 'Td': 1.69, 'Pd': 2.99, 'Dd': 0.18, 'Xd': 0.16})
+('   ', u'd44-x01-y11', 'Mean $\\Lambda$ multiplicity', {'Md': 5.95, 'Td': 6.71, 'Pd': 9.94, 'Dd': 29.47, 'Xd': 1.02})
+('   ', u'd44-x01-y12', 'Mean $\\Sigma$ multiplicity', {'Md': 7.38, 'Td': 7.53, 'Pd': 1.03, 'Dd': 0.52, 'Xd': 5.31})
+('   ', u'd44-x01-y13', 'Mean $\\Xi$ multiplicity', {'Md': 6.59, 'Td': 3.07, 'Pd': 0.8, 'Dd': 44.27, 'Xd': 3.36})
+('   ', u'd44-x01-y14', 'Mean $\\Sigma(1385)$ multiplicity', {'Md': 0.96, 'Td': 1.33, 'Pd': 4.58, 'Dd': 6.43, 'Xd': 3.15})
+('   ', u'd44-x01-y15', 'Mean $\\Xi(1530)$ multiplicity', {'Md': 6.36, 'Td': 5.25, 'Pd': 3.55, 'Dd': 9.84, 'Xd': 3.59})
+('   ', u'd44-x01-y16', 'Mean $\\Omega^\\mp$ multiplicity', {'Md': 121.73, 'Td': 145.4, 'Pd': 0.02, 'Dd': 1.18, 'Xd': 161.29})
+OPAL_1997_S3396100
+('   ', u'd01-x01-y01', '$\\Lambda^0$ scaled momentum', {'Md': 20.46, 'Td': 18.12, 'Pd': 23.16, 'Dd': 41.27, 'Xd': 24.27})
+('   ', u'd02-x01-y01', '$\\Lambda^0$ scaled momentum', {'Md': 24.24, 'Td': 21.6, 'Pd': 3.37, 'Dd': 15.7, 'Xd': 19.65})
+('   ', u'd03-x01-y01', '$\\Xi^-$ scaled momentum', {'Md': 3.61, 'Td': 6.94, 'Pd': 9.04, 'Dd': 46.73, 'Xd': 11.12})
+('   ', u'd04-x01-y01', '$\\Xi^-$ scaled momentum', {'Md': 17.96, 'Td': 15.83, 'Pd': 2.15, 'Dd': 15.92, 'Xd': 17.42})
+('   ', u'd06-x01-y01', '$\\Sigma^+(1385)$ scaled momentum', {'Md': 12.86, 'Td': 9.97, 'Pd': 3.51, 'Dd': 4.99, 'Xd': 9.2})
+('   ', u'd08-x01-y01', '$\\Sigma^-(1385)$ scaled momentum', {'Md': 0.19, 'Td': 1.71, 'Pd': 0.49, 'Dd': 0.04, 'Xd': 0.01})
+('   ', u'd10-x01-y01', '$\\Xi^0(1530)$ scaled momentum', {'Md': 4.95, 'Td': 3.89, 'Pd': 0.42, 'Dd': 0.76, 'Xd': 2.1})
+('   ', u'd11-x01-y01', '$\\Lambda^0(1520)$ scaled momentum', {'Md': 13.16, 'Td': 11.28, 'Pd': 0.0, 'Dd': 8.06, 'Xd': 0.0})
+('   ', u'd12-x01-y01', '$\\Lambda^0(1520)$ scaled momentum', {'Md': 0.0, 'Td': 14.47, 'Pd': 0.0, 'Dd': 8.38, 'Xd': 8.38})
+ALEPH_1995_I382179
+('   ', u'd01-x01-y01', '$\\pi^\\pm$ momentum', {'Md': 60.46, 'Td': 53.01, 'Pd': 243.38, 'Dd': 9.52, 'Xd': 44.73})
+('   ', u'd02-x01-y01', '$K^\\pm$ momentum', {'Md': 125.11, 'Td': 109.48, 'Pd': 0.72, 'Dd': 14.35, 'Xd': 52.18})
+('   ', u'd03-x01-y01', '$p,\\bar{p}$ momentum', {'Md': 33.37, 'Td': 21.44, 'Pd': 0.99, 'Dd': 45.26, 'Xd': 15.21})
+DELPHI_1996_S3430090
+('   ', u'd01-x01-y01', 'In-plane $p_\\perp$ in GeV w.r.t. thrust axes', {'Md': 2.24, 'Td': 6.35, 'Pd': 35.7, 'Dd': 2.91, 'Xd': 5.88})
+('   ', u'd02-x01-y01', 'Out-of-plane $p_\\perp$ in GeV w.r.t. thrust axes', {'Md': 7.5, 'Td': 31.93, 'Pd': 46.14, 'Dd': 3.18, 'Xd': 28.47})
+('   ', u'd03-x01-y01', 'In-plane $p_\\perp$ in GeV w.r.t. sphericity axes', {'Md': 2.71, 'Td': 5.61, 'Pd': 31.15, 'Dd': 4.83, 'Xd': 4.83})
+('   ', u'd04-x01-y01', 'Out-of-plane $p_\\perp$ in GeV w.r.t. sphericity axes', {'Md': 7.23, 'Td': 29.63, 'Pd': 41.41, 'Dd': 2.48, 'Xd': 27.25})
+('   ', u'd05-x01-y01', 'Rapidity w.r.t. thrust axes, $y_T$', {'Md': 4.75, 'Td': 3.3, 'Pd': 65.22, 'Dd': 1.14, 'Xd': 1.82})
+('   ', u'd06-x01-y01', 'Rapidity w.r.t. sphericity axes, $y_S$', {'Md': 4.15, 'Td': 1.17, 'Pd': 45.69, 'Dd': 0.93, 'Xd': 0.98})
+('   ', u'd07-x01-y01', 'Scaled momentum, $x_p = |p|/|p_\\text{beam}|$', {'Md': 2.5, 'Td': 2.24, 'Pd': 27.21, 'Dd': 2.55, 'Xd': 3.17})
+('   ', u'd08-x01-y01', 'Log of scaled momentum, $\\log(1/x_p)$', {'Md': 2.46, 'Td': 2.61, 'Pd': 31.32, 'Dd': 1.85, 'Xd': 3.15})
+('   ', u'd09-x01-y01', 'Mean out-of-plane $p_\\perp$ in GeV w.r.t. thrust axes vs. $x', {'Md': 11.77, 'Td': 62.73, 'Pd': 64.42, 'Dd': 5.96, 'Xd': 53.65})
+('   ', u'd10-x01-y01', 'Mean $p_\\perp$ in GeV vs. $x_p$', {'Md': 2.99, 'Td': 23.98, 'Pd': 74.78, 'Dd': 8.27, 'Xd': 18.04})
+('   ', u'd11-x01-y01', '$1-\\text{Thrust}$', {'Md': 4.28, 'Td': 17.55, 'Pd': 32.46, 'Dd': 4.12, 'Xd': 13.88})
+('   ', u'd12-x01-y01', 'Thrust major, $M$', {'Md': 3.03, 'Td': 12.07, 'Pd': 58.19, 'Dd': 3.16, 'Xd': 9.07})
+('   ', u'd13-x01-y01', 'Thrust minor, $m$', {'Md': 8.09, 'Td': 42.22, 'Pd': 65.87, 'Dd': 3.83, 'Xd': 34.35})
+('   ', u'd14-x01-y01', 'Oblateness = $M - m$', {'Md': 3.55, 'Td': 1.74, 'Pd': 40.61, 'Dd': 1.27, 'Xd': 1.96})
+('   ', u'd15-x01-y01', 'Sphericity, $S$', {'Md': 2.35, 'Td': 10.55, 'Pd': 59.98, 'Dd': 1.85, 'Xd': 7.51})
+('   ', u'd16-x01-y01', 'Aplanarity, $A$', {'Md': 2.32, 'Td': 22.33, 'Pd': 45.04, 'Dd': 0.94, 'Xd': 18.3})
+('   ', u'd17-x01-y01', 'Planarity, $P$', {'Md': 1.9, 'Td': 5.99, 'Pd': 48.55, 'Dd': 2.1, 'Xd': 4.0})
+('   ', u'd18-x01-y01', '$C$ parameter', {'Md': 3.74, 'Td': 15.12, 'Pd': 32.18, 'Dd': 5.25, 'Xd': 11.27})
+('   ', u'd19-x01-y01', '$D$ parameter', {'Md': 5.51, 'Td': 22.83, 'Pd': 32.16, 'Dd': 3.01, 'Xd': 17.12})
+('   ', u'd20-x01-y01', 'Heavy hemisphere masses, $M_h^2/E_\\text{vis}^2$', {'Md': 2.75, 'Td': 12.08, 'Pd': 34.27, 'Dd': 1.08, 'Xd': 10.34})
+('   ', u'd21-x01-y01', 'Light hemisphere masses, $M_l^2/E_\\text{vis}^2$', {'Md': 4.13, 'Td': 10.98, 'Pd': 14.54, 'Dd': 1.2, 'Xd': 8.54})
+('   ', u'd22-x01-y01', 'Difference in hemisphere masses, $M_d^2/E_\\text{vis}^2$', {'Md': 2.15, 'Td': 8.07, 'Pd': 20.78, 'Dd': 0.88, 'Xd': 7.07})
+('   ', u'd23-x01-y01', 'Wide hemisphere broadening, $B_\\text{max}$', {'Md': 4.26, 'Td': 16.0, 'Pd': 58.95, 'Dd': 4.55, 'Xd': 13.73})
+('   ', u'd24-x01-y01', 'Narrow hemisphere broadening, $B_\\text{min}$', {'Md': 12.23, 'Td': 38.07, 'Pd': 80.47, 'Dd': 9.94, 'Xd': 31.12})
+('   ', u'd25-x01-y01', 'Total hemisphere broadening, $B_\\text{sum}$', {'Md': 4.03, 'Td': 17.19, 'Pd': 70.28, 'Dd': 4.4, 'Xd': 13.92})
+('   ', u'd26-x01-y01', 'Difference in hemisphere broadening, $B_\\text{diff}$', {'Md': 1.12, 'Td': 4.76, 'Pd': 19.07, 'Dd': 2.5, 'Xd': 4.31})
+('   ', u'd27-x01-y01', 'Differential 3-jet rate with Durham algorithm, $D_2^\\text{Du', {'Md': 1.83, 'Td': 9.39, 'Pd': 29.23, 'Dd': 0.89, 'Xd': 7.18})
+('   ', u'd28-x01-y01', 'Differential 3-jet rate with Jade algorithm, $D_2^\\text{Jade', {'Md': 6.4, 'Td': 26.35, 'Pd': 53.3, 'Dd': 0.94, 'Xd': 22.44})
+('   ', u'd29-x01-y01', 'Differential 4-jet rate with Durham algorithm, $D_3^\\text{Du', {'Md': 1.56, 'Td': 16.98, 'Pd': 40.28, 'Dd': 1.92, 'Xd': 11.18})
+('   ', u'd30-x01-y01', 'Differential 4-jet rate with Jade algorithm, $D_3^\\text{Jade', {'Md': 6.99, 'Td': 26.66, 'Pd': 62.31, 'Dd': 1.63, 'Xd': 23.99})
+('   ', u'd31-x01-y01', 'Differential 5-jet rate with Durham algorithm, $D_4^\\text{Du', {'Md': 4.56, 'Td': 22.86, 'Pd': 30.25, 'Dd': 3.17, 'Xd': 16.75})
+('   ', u'd32-x01-y01', 'Differential 5-jet rate with Jade algorithm, $D_4^\\text{Jade', {'Md': 8.49, 'Td': 33.04, 'Pd': 36.62, 'Dd': 2.61, 'Xd': 25.35})
+('   ', u'd33-x01-y01', 'Energy-energy correlation, EEC', {'Md': 2.89, 'Td': 11.41, 'Pd': 34.94, 'Dd': 1.01, 'Xd': 8.46})
+('   ', u'd34-x01-y01', 'Asymmetry of the energy-energy correlation, AEEC', {'Md': 1.11, 'Td': 2.4, 'Pd': 21.82, 'Dd': 3.96, 'Xd': 3.27})
+('   ', u'd35-x01-y01', 'Mean charged multiplicity', {'Md': 1.05, 'Td': 2.05, 'Pd': 51.39, 'Dd': 0.16, 'Xd': 2.57})
+('   ', u'd36-x01-y01', 'Mean $\\pi^+/\\pi^-$ multiplicity', {'Md': 3.06, 'Td': 3.71, 'Pd': 16.5, 'Dd': 0.62, 'Xd': 2.25})
+('   ', u'd36-x01-y02', 'Mean $\\pi^0$ multiplicity', {'Md': 70.23, 'Td': 77.63, 'Pd': 158.22, 'Dd': 1.79, 'Xd': 51.78})
+('   ', u'd36-x01-y03', 'Mean $K^+/K^-$ multiplicity', {'Md': 13.01, 'Td': 10.54, 'Pd': 4.92, 'Dd': 1.38, 'Xd': 2.25})
+('   ', u'd36-x01-y04', 'Mean $K^0$ multiplicity', {'Md': 132.21, 'Td': 115.09, 'Pd': 0.17, 'Dd': 4.09, 'Xd': 47.92})
+('   ', u'd36-x01-y05', 'Mean $\\eta$ multiplicity', {'Md': 4.47, 'Td': 4.31, 'Pd': 11.63, 'Dd': 7.58, 'Xd': 5.39})
+('   ', u'd36-x01-y06', "Mean $\\eta'$ multiplicity", {'Md': 1.58, 'Td': 1.58, 'Pd': 0.2, 'Dd': 3.32, 'Xd': 1.81})
+('   ', u'd36-x01-y07', 'Mean $D^+$ multiplicity', {'Md': 0.24, 'Td': 0.1, 'Pd': 2.09, 'Dd': 1.25, 'Xd': 0.11})
+('   ', u'd36-x01-y08', 'Mean $D^0$ multiplicity', {'Md': 0.78, 'Td': 0.68, 'Pd': 2.79, 'Dd': 1.51, 'Xd': 0.71})
+('   ', u'd36-x01-y09', 'Mean $B^+/B^-/B^0$ multiplicity', {'Md': 0.09, 'Td': 0.03, 'Pd': 1.96, 'Dd': 0.12, 'Xd': 0.03})
+('   ', u'd37-x01-y01', 'Mean $f_0(980)$ multiplicity', {'Md': 1.24, 'Td': 1.29, 'Pd': 5.32, 'Dd': 1.27, 'Xd': 1.32})
+('   ', u'd38-x01-y01', 'Mean $\\rho$ multiplicity', {'Md': 6.59, 'Td': 6.68, 'Pd': 6.76, 'Dd': 0.04, 'Xd': 4.27})
+('   ', u'd38-x01-y02', 'Mean $K^*(892)^+/K^*(892)^-$ multiplicity', {'Md': 6.17, 'Td': 5.01, 'Pd': 2.37, 'Dd': 0.09, 'Xd': 1.69})
+('   ', u'd38-x01-y03', 'Mean $K^*(892)^0$ multiplicity', {'Md': 4.32, 'Td': 3.83, 'Pd': 1.1, 'Dd': 0.06, 'Xd': 1.14})
+('   ', u'd38-x01-y04', 'Mean $\\phi$ multiplicity', {'Md': 6.26, 'Td': 4.46, 'Pd': 1.68, 'Dd': 1.47, 'Xd': 2.7})
+('   ', u'd38-x01-y05', 'Mean $D^*(2010)^+/D^*(2010)^-$ multiplicity', {'Md': 0.05, 'Td': 0.01, 'Pd': 1.07, 'Dd': 0.05, 'Xd': 0.04})
+('   ', u'd39-x01-y01', 'Mean $f_2(1270)$ multiplicity', {'Md': 0.9, 'Td': 0.88, 'Pd': 6.65, 'Dd': 0.19, 'Xd': 0.78})
+('   ', u'd39-x01-y02', 'Mean $K_2^*(1430)^0$ multiplicity', {'Md': 0.96, 'Td': 0.89, 'Pd': 7.22, 'Dd': 1.2, 'Xd': 1.23})
+('   ', u'd40-x01-y01', 'Mean $p$ multiplicity', {'Md': 0.21, 'Td': 0.13, 'Pd': 0.18, 'Dd': 0.76, 'Xd': 0.05})
+('   ', u'd40-x01-y02', 'Mean $\\Lambda^0$ multiplicity', {'Md': 33.98, 'Td': 36.17, 'Pd': 0.98, 'Dd': 14.21, 'Xd': 16.7})
+('   ', u'd40-x01-y03', 'Mean $\\Xi^-$ multiplicity', {'Md': 21.02, 'Td': 14.99, 'Pd': 2.43, 'Dd': 11.68, 'Xd': 15.54})
+('   ', u'd40-x01-y04', 'Mean $\\Omega^-$ multiplicity', {'Md': 0.04, 'Td': 0.41, 'Pd': 10.03, 'Dd': 8.41, 'Xd': 0.85})
+('   ', u'd40-x01-y05', 'Mean $\\Delta(1232)^{++}$ multiplicity', {'Md': 0.95, 'Td': 0.91, 'Pd': 0.04, 'Dd': 0.56, 'Xd': 0.78})
+('   ', u'd40-x01-y06', 'Mean $\\Sigma(1385)^+/\\Sigma(1385)^-$ multiplicity', {'Md': 3.44, 'Td': 4.08, 'Pd': 7.37, 'Dd': 9.12, 'Xd': 5.92})
+('   ', u'd40-x01-y07', 'Mean $\\Xi(1530)^0$ multiplicity', {'Md': 4.25, 'Td': 3.71, 'Pd': 0.17, 'Dd': 1.18, 'Xd': 2.88})
+('   ', u'd40-x01-y08', 'Mean $\\Lambda_b^0$ multiplicity', {'Md': 2.49, 'Td': 2.67, 'Pd': 0.8, 'Dd': 4.09, 'Xd': 2.72})
+SLD_2002_S4869273
+('   ', u'd01-x01-y01', '$b$ quark fragmentation function $f(x_B^\\text{weak})$', {'Md': 3.76, 'Td': 3.37, 'Pd': 10.57, 'Dd': 1.96, 'Xd': 3.63})
+SLD_2004_S5693039
+('   ', u'd01-x01-y01', 'Charged Particle Momentum', {'Md': 2.38, 'Td': 0.9, 'Pd': 51.78, 'Dd': 1.14, 'Xd': 1.46})
+('   ', u'd02-x01-y02', '$\\pi^\\pm$ scaled Momentum', {'Md': 4.82, 'Td': 7.36, 'Pd': 26.12, 'Dd': 0.95, 'Xd': 4.38})
+('   ', u'd02-x02-y02', '$\\pi^\\pm$ multiplicity', {'Md': 3.77, 'Td': 6.24, 'Pd': 43.62, 'Dd': 13.32, 'Xd': 2.25})
+('   ', u'd03-x01-y02', '$K^\\pm$ scaled Momentum', {'Md': 20.63, 'Td': 13.28, 'Pd': 5.72, 'Dd': 1.65, 'Xd': 3.89})
+('   ', u'd03-x02-y02', '$K^\\pm$  multiplicity', {'Md': 62.38, 'Td': 49.63, 'Pd': 3.66, 'Dd': 0.05, 'Xd': 16.39})
+('   ', u'd04-x01-y02', '$p,\\bar p$ scaled Momentum', {'Md': 9.81, 'Td': 10.13, 'Pd': 1.3, 'Dd': 12.52, 'Xd': 7.87})
+('   ', u'd04-x02-y02', '$p,\\bar p$ multiplicity', {'Md': 17.97, 'Td': 16.56, 'Pd': 3.97, 'Dd': 29.82, 'Xd': 13.91})
+('   ', u'd05-x01-y01', '$\\pi^\\pm$ scaled Momentum, ($uds$) events', {'Md': 8.04, 'Td': 12.92, 'Pd': 36.67, 'Dd': 1.92, 'Xd': 8.47})
+('   ', u'd05-x01-y02', '$\\pi^\\pm$ scaled Momentum, $c$ events', {'Md': 2.1, 'Td': 1.99, 'Pd': 6.88, 'Dd': 3.76, 'Xd': 1.49})
+('   ', u'd05-x01-y03', '$\\pi^\\pm$ scaled Momentum, $b$ events', {'Md': 5.24, 'Td': 11.6, 'Pd': 14.46, 'Dd': 1.87, 'Xd': 5.33})
+('   ', u'd05-x02-y01', '$\\pi^\\pm$ multiplicity, ($uds$) events', {'Md': 4.78, 'Td': 4.53, 'Pd': 1.42, 'Dd': 46.36, 'Xd': 7.35})
+('   ', u'd05-x02-y02', '$\\pi^\\pm$ multiplicity, $c$ events', {'Md': 9.54, 'Td': 9.14, 'Pd': 0.15, 'Dd': 27.8, 'Xd': 10.96})
+('   ', u'd05-x02-y03', '$\\pi^\\pm$ multiplicity, $b$ events', {'Md': 2.71, 'Td': 0.57, 'Pd': 0.26, 'Dd': 14.69, 'Xd': 2.92})
+('   ', u'd06-x01-y01', '$K^\\pm$ scaled Momentum, ($uds$) events', {'Md': 132.42, 'Td': 111.29, 'Pd': 16.69, 'Dd': 20.93, 'Xd': 50.21})
+('   ', u'd06-x01-y02', '$K^\\pm$ scaled Momentum, $c$ events', {'Md': 26.83, 'Td': 20.39, 'Pd': 1.94, 'Dd': 3.17, 'Xd': 10.1})
+('   ', u'd06-x01-y03', '$K^\\pm$ scaled Momentum, $b$ events', {'Md': 38.56, 'Td': 30.3, 'Pd': 0.97, 'Dd': 6.77, 'Xd': 12.23})
+('   ', u'd06-x02-y01', '$K^\\pm$ multiplicity, ($uds$) events', {'Md': 187.68, 'Td': 168.25, 'Pd': 0.89, 'Dd': 8.09, 'Xd': 82.78})
+('   ', u'd06-x02-y02', '$K^\\pm$ multiplicity, $c$ events', {'Md': 101.5, 'Td': 97.29, 'Pd': 0.09, 'Dd': 12.52, 'Xd': 54.47})
+('   ', u'd06-x02-y03', '$K^\\pm$ multiplicity, $b$ events', {'Md': 72.61, 'Td': 59.01, 'Pd': 5.09, 'Dd': 8.66, 'Xd': 30.49})
+('   ', u'd07-x01-y01', '$p,\\bar p$ scaled Momentum, ($uds$) events', {'Md': 35.06, 'Td': 35.13, 'Pd': 2.49, 'Dd': 40.44, 'Xd': 33.06})
+('   ', u'd07-x01-y02', '$p,\\bar p$ scaled Momentum, $c$ events', {'Md': 5.56, 'Td': 4.74, 'Pd': 1.04, 'Dd': 5.84, 'Xd': 4.55})
+('   ', u'd07-x01-y03', '$p,\\bar p$ scaled Momentum, $b$ events', {'Md': 22.06, 'Td': 19.03, 'Pd': 7.53, 'Dd': 21.7, 'Xd': 20.68})
+('   ', u'd07-x02-y01', '$p, \\bar p$ multiplicity, ($uds$) events', {'Md': 13.47, 'Td': 12.09, 'Pd': 0.41, 'Dd': 24.07, 'Xd': 9.87})
+('   ', u'd07-x02-y02', '$p, \\bar p$ multiplicity, $c$ events', {'Md': 13.58, 'Td': 9.89, 'Pd': 0.69, 'Dd': 15.24, 'Xd': 8.59})
+('   ', u'd07-x02-y03', '$p, \\bar p$ multiplicity, $b$ events', {'Md': 4.8, 'Td': 5.61, 'Pd': 2.19, 'Dd': 0.21, 'Xd': 8.34})
+('   ', u'd08-x01-y01', 'Charged particle scaled Momentum, ($uds$) events', {'Md': 2.03, 'Td': 5.42, 'Pd': 45.77, 'Dd': 3.48, 'Xd': 6.02})
+('   ', u'd08-x01-y02', 'Charged particle scaled Momentum, $c$ events', {'Md': 2.68, 'Td': 2.06, 'Pd': 6.09, 'Dd': 2.36, 'Xd': 1.47})
+('   ', u'd08-x01-y03', 'Charged particle scaled Momentum, $b$ events', {'Md': 3.38, 'Td': 8.29, 'Pd': 22.37, 'Dd': 2.95, 'Xd': 5.17})
+('   ', u'd08-x02-y01', 'Charged particle multiplicity, ($uds$) events', {'Md': 1.42, 'Td': 1.87, 'Pd': 34.38, 'Dd': 0.05, 'Xd': 2.64})
+('   ', u'd08-x02-y02', 'Charged particle multiplicity, $c$ events', {'Md': 1.16, 'Td': 1.08, 'Pd': 6.52, 'Dd': 2.87, 'Xd': 0.79})
+('   ', u'd08-x02-y03', 'Charged particle multiplicity, $b$ events', {'Md': 2.56, 'Td': 5.51, 'Pd': 23.31, 'Dd': 1.57, 'Xd': 4.38})
+('   ', u'd08-x03-y02', 'Difference in Charged multiplicity between $c$ and $uds$ eve', {'Md': 2.26, 'Td': 2.4, 'Pd': 0.07, 'Dd': 2.07, 'Xd': 2.32})
+('   ', u'd08-x03-y03', 'Difference in Charged multiplicity between $b$ and $uds$ eve', {'Md': 0.54, 'Td': 2.14, 'Pd': 0.01, 'Dd': 3.1, 'Xd': 0.8})
+('   ', u'd09-x01-y01', '$R^q_{\\pi^+}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}', {'Md': 8.05, 'Td': 9.6, 'Pd': 40.51, 'Dd': 0.86, 'Xd': 7.4})
+('   ', u'd09-x01-y02', '$R^q_{\\pi^-}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}', {'Md': 11.9, 'Td': 14.43, 'Pd': 41.18, 'Dd': 1.32, 'Xd': 9.05})
+('   ', u'd09-x01-y03', '$D^q_{\\pi^-}=(R^q_{\\pi^-}-R^q_{\\pi^+})/(R^q_{\\pi^-}+R^q_{\\pi', {'Md': 1.37, 'Td': 1.52, 'Pd': 0.84, 'Dd': 0.78, 'Xd': 1.22})
+('   ', u'd10-x01-y01', '$R^q_{K^+}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_', {'Md': 42.45, 'Td': 34.43, 'Pd': 5.11, 'Dd': 5.88, 'Xd': 12.14})
+('   ', u'd10-x01-y02', '$R^q_{K^-}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_', {'Md': 41.78, 'Td': 34.46, 'Pd': 6.43, 'Dd': 5.35, 'Xd': 15.82})
+('   ', u'd10-x01-y03', '$D^q_{K^-}=(R^q_{K^-}-R^q_{K^+})/(R^q_{K^-}+R^q_{K^+})$', {'Md': 0.78, 'Td': 0.81, 'Pd': 0.48, 'Dd': 0.44, 'Xd': 0.8})
+('   ', u'd11-x01-y01', '$R^q_{p}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_p}', {'Md': 17.32, 'Td': 17.66, 'Pd': 2.12, 'Dd': 17.8, 'Xd': 15.34})
+('   ', u'd11-x01-y02', '$R^q_{\\bar p}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d', {'Md': 10.12, 'Td': 8.86, 'Pd': 0.99, 'Dd': 9.32, 'Xd': 8.87})
+('   ', u'd11-x01-y03', '$D^q_{p}=(R^q_{p}-R^q_{\\bar p})/(R^q_{p}+R^q_{\\bar p})$', {'Md': 0.41, 'Td': 0.59, 'Pd': 0.89, 'Dd': 0.61, 'Xd': 0.67})
+SLD_1999_S3743934
+('   ', u'd01-x01-y01', 'Ratio $N_{\\pi^+}/N_{\\rm charged}$ ', {'Md': 7.91, 'Td': 7.55, 'Pd': 2.57, 'Dd': 1.38, 'Xd': 4.4})
+('   ', u'd01-x01-y02', '$\\pi^+$ scaled momentum', {'Md': 6.7, 'Td': 7.48, 'Pd': 45.86, 'Dd': 7.44, 'Xd': 4.96})
+('   ', u'd02-x01-y01', 'Ratio $N_{K^+}/N_{\\rm charged}$ ', {'Md': 45.82, 'Td': 45.14, 'Pd': 6.58, 'Dd': 9.87, 'Xd': 23.14})
+('   ', u'd02-x01-y02', '$K^+$ scaled momentum', {'Md': 49.85, 'Td': 44.68, 'Pd': 2.1, 'Dd': 9.46, 'Xd': 21.81})
+('   ', u'd03-x01-y01', 'Ratio $N_{p^+}/N_{\\rm charged}$ ', {'Md': 14.22, 'Td': 11.6, 'Pd': 1.99, 'Dd': 12.65, 'Xd': 10.95})
+('   ', u'd03-x01-y02', '$p^+$ scaled momentum', {'Md': 14.23, 'Td': 13.11, 'Pd': 2.03, 'Dd': 12.61, 'Xd': 12.52})
+('   ', u'd04-x01-y01', 'Charged Particle scaled momentum', {'Md': 1.22, 'Td': 1.07, 'Pd': 18.4, 'Dd': 1.17, 'Xd': 0.92})
+('   ', u'd05-x01-y01', '$K^0$ scaled momentum', {'Md': 150.68, 'Td': 140.12, 'Pd': 6.73, 'Dd': 33.71, 'Xd': 74.92})
+('   ', u'd07-x01-y01', '$\\Lambda^0$ scaled momentum', {'Md': 3.54, 'Td': 1.74, 'Pd': 1.97, 'Dd': 17.05, 'Xd': 5.39})
+('   ', u'd08-x01-y01', '$K^{*0}$ scaled momentum', {'Md': 16.42, 'Td': 13.8, 'Pd': 3.48, 'Dd': 2.16, 'Xd': 6.44})
+('   ', u'd09-x01-y01', '$\\phi^0$ scaled momentum', {'Md': 14.19, 'Td': 6.39, 'Pd': 1.19, 'Dd': 4.56, 'Xd': 3.84})
+('   ', u'd10-x01-y01', '$\\pi^+$ scaled momentum, (uds) events', {'Md': 5.14, 'Td': 4.71, 'Pd': 22.86, 'Dd': 4.31, 'Xd': 3.2})
+('   ', u'd10-x01-y02', '$\\pi^+$ scaled momentum, c events', {'Md': 0.87, 'Td': 0.8, 'Pd': 3.01, 'Dd': 2.05, 'Xd': 1.0})
+('   ', u'd10-x01-y03', '$\\pi^+$ scaled momentum, b events', {'Md': 5.16, 'Td': 9.21, 'Pd': 16.43, 'Dd': 1.54, 'Xd': 5.88})
+('   ', u'd11-x01-y01', '$\\pi^+$ scaled momentum, ratio c to uds events', {'Md': 1.21, 'Td': 1.31, 'Pd': 1.29, 'Dd': 1.12, 'Xd': 1.29})
+('   ', u'd11-x01-y02', '$\\pi^+$ scaled momentum, ratio b to uds events', {'Md': 0.6, 'Td': 1.29, 'Pd': 0.73, 'Dd': 2.67, 'Xd': 0.9})
+('   ', u'd12-x01-y01', '$K^+$ scaled momentum, (uds) events', {'Md': 44.81, 'Td': 42.38, 'Pd': 3.92, 'Dd': 8.61, 'Xd': 18.55})
+('   ', u'd12-x01-y02', '$K^+$ scaled momentum, c events', {'Md': 7.62, 'Td': 7.12, 'Pd': 0.83, 'Dd': 2.16, 'Xd': 4.46})
+('   ', u'd12-x01-y03', '$K^+$ scaled momentum, b events', {'Md': 17.99, 'Td': 13.22, 'Pd': 0.56, 'Dd': 1.64, 'Xd': 5.26})
+('   ', u'd13-x01-y01', '$K^+$ scaled momentum, ratio c to uds events', {'Md': 1.39, 'Td': 1.22, 'Pd': 0.97, 'Dd': 1.33, 'Xd': 1.12})
+('   ', u'd13-x01-y02', '$K^+$ scaled momentum, ratio b to uds events', {'Md': 0.57, 'Td': 0.81, 'Pd': 2.04, 'Dd': 1.53, 'Xd': 1.02})
+('   ', u'd14-x01-y01', '$K^{*0}$ scaled momentum, (uds) events', {'Md': 5.19, 'Td': 4.03, 'Pd': 2.84, 'Dd': 0.77, 'Xd': 2.39})
+('   ', u'd14-x01-y02', '$K^{*0}$ scaled momentum, c events', {'Md': 0.95, 'Td': 1.05, 'Pd': 0.25, 'Dd': 0.55, 'Xd': 0.68})
+('   ', u'd14-x01-y03', '$K^{*0}$ scaled momentum, b events', {'Md': 2.89, 'Td': 2.56, 'Pd': 1.83, 'Dd': 1.61, 'Xd': 1.91})
+('   ', u'd15-x01-y01', '$K^{*0}$ scaled momentum, ratio c to uds events', {'Md': 0.64, 'Td': 0.77, 'Pd': 0.63, 'Dd': 0.73, 'Xd': 0.68})
+('   ', u'd15-x01-y02', '$K^{*0}$ scaled momentum, ratio b to uds events', {'Md': 1.46, 'Td': 1.33, 'Pd': 1.69, 'Dd': 1.13, 'Xd': 1.21})
+('   ', u'd16-x01-y01', '$p^+$ scaled momentum, (uds) events', {'Md': 13.02, 'Td': 13.05, 'Pd': 3.36, 'Dd': 12.21, 'Xd': 12.25})
+('   ', u'd16-x01-y02', '$p^+$ scaled momentum, c events', {'Md': 3.76, 'Td': 3.52, 'Pd': 0.95, 'Dd': 3.49, 'Xd': 3.55})
+('   ', u'd16-x01-y03', '$p^+$ scaled momentum, b events', {'Md': 7.5, 'Td': 7.7, 'Pd': 5.19, 'Dd': 7.64, 'Xd': 8.27})
+('   ', u'd17-x01-y01', '$p^+$ scaled momentum, ratio c to uds events', {'Md': 1.78, 'Td': 1.5, 'Pd': 1.31, 'Dd': 1.46, 'Xd': 1.57})
+('   ', u'd17-x01-y02', '$p^+$ scaled momentum, ratio b to uds events', {'Md': 1.36, 'Td': 0.73, 'Pd': 1.12, 'Dd': 0.91, 'Xd': 0.79})
+('   ', u'd18-x01-y01', '$\\Lambda^0$ scaled momentum, (uds) events', {'Md': 2.0, 'Td': 2.04, 'Pd': 0.71, 'Dd': 10.25, 'Xd': 3.52})
+('   ', u'd18-x01-y02', '$\\Lambda^0$ scaled momentum, c events', {'Md': 1.34, 'Td': 1.03, 'Pd': 1.28, 'Dd': 2.19, 'Xd': 1.49})
+('   ', u'd18-x01-y03', '$\\Lambda^0$ scaled momentum, b events', {'Md': 2.59, 'Td': 2.32, 'Pd': 2.11, 'Dd': 1.68, 'Xd': 1.43})
+('   ', u'd19-x01-y01', '$\\Lambda^0$ scaled momentum, ratio c to uds events', {'Md': 1.34, 'Td': 1.0, 'Pd': 1.28, 'Dd': 1.03, 'Xd': 1.08})
+('   ', u'd19-x01-y02', '$\\Lambda^0$ scaled momentum, ratio b to uds events', {'Md': 2.39, 'Td': 3.48, 'Pd': 0.78, 'Dd': 1.47, 'Xd': 2.74})
+('   ', u'd20-x01-y01', '$K^0$ scaled momentum, (uds) events', {'Md': 41.09, 'Td': 38.28, 'Pd': 1.63, 'Dd': 8.56, 'Xd': 20.77})
+('   ', u'd20-x01-y02', '$K^0$ scaled momentum, c events', {'Md': 5.03, 'Td': 4.98, 'Pd': 0.65, 'Dd': 1.79, 'Xd': 3.16})
+('   ', u'd20-x01-y03', '$K^0$ scaled momentum, b events', {'Md': 21.82, 'Td': 19.94, 'Pd': 7.91, 'Dd': 7.68, 'Xd': 14.3})
+('   ', u'd21-x01-y01', '$K^0$ scaled momentum, ratio c to uds events', {'Md': 0.46, 'Td': 0.45, 'Pd': 0.35, 'Dd': 0.44, 'Xd': 0.45})
+('   ', u'd21-x01-y02', '$K^0$ scaled momentum, ratio b to uds events', {'Md': 3.14, 'Td': 2.7, 'Pd': 4.33, 'Dd': 2.4, 'Xd': 2.95})
+('   ', u'd22-x01-y01', '$\\phi^0$ scaled momentum, (uds) events', {'Md': 0.5, 'Td': 0.1, 'Pd': 0.32, 'Dd': 2.86, 'Xd': 0.04})
+('   ', u'd22-x01-y02', '$\\phi^0$ scaled momentum, c events', {'Md': 0.38, 'Td': 0.22, 'Pd': 0.07, 'Dd': 0.03, 'Xd': 0.21})
+('   ', u'd22-x01-y03', '$\\phi^0$ scaled momentum, b events', {'Md': 5.09, 'Td': 2.44, 'Pd': 1.77, 'Dd': 0.2, 'Xd': 2.82})
+('   ', u'd23-x01-y01', '$\\phi^0$ scaled momentum, ratio c to uds events', {'Md': 0.19, 'Td': 0.14, 'Pd': 0.1, 'Dd': 0.46, 'Xd': 0.2})
+('   ', u'd23-x01-y02', '$\\phi^0$ scaled momentum, ratio b to uds events', {'Md': 1.04, 'Td': 0.68, 'Pd': 1.67, 'Dd': 9.11, 'Xd': 1.37})
+('   ', u'd24-x01-y01', 'Multiplicity of $\\pi^\\pm$', {'Md': 1.41, 'Td': 1.91, 'Pd': 13.64, 'Dd': 2.43, 'Xd': 0.84})
+('   ', u'd24-x01-y02', 'Multiplicity of $\\pi^\\pm$ in ($uds$) events', {'Md': 1.73, 'Td': 1.81, 'Pd': 9.71, 'Dd': 1.34, 'Xd': 1.07})
+('   ', u'd24-x01-y03', 'Multiplicity of $\\pi^\\pm$ in $c$ events', {'Md': 0.84, 'Td': 0.79, 'Pd': 0.48, 'Dd': 3.72, 'Xd': 1.04})
+('   ', u'd24-x01-y04', 'Multiplicity of $\\pi^\\pm$ in $b$ events', {'Md': 4.13, 'Td': 6.32, 'Pd': 10.23, 'Dd': 0.72, 'Xd': 4.0})
+('   ', u'd24-x02-y01', 'Multiplicity of $K^\\pm$', {'Md': 17.52, 'Td': 15.15, 'Pd': 0.31, 'Dd': 0.09, 'Xd': 6.1})
+('   ', u'd24-x02-y02', 'Multiplicity of $K^\\pm$ in ($uds$) events', {'Md': 21.05, 'Td': 18.34, 'Pd': 0.56, 'Dd': 0.0, 'Xd': 7.07})
+('   ', u'd24-x02-y03', 'Multiplicity of $K^\\pm$ in $c$ events', {'Md': 7.37, 'Td': 6.98, 'Pd': 0.37, 'Dd': 0.24, 'Xd': 3.23})
+('   ', u'd24-x02-y04', 'Multiplicity of $K^\\pm$ in $b$ events', {'Md': 12.56, 'Td': 10.13, 'Pd': 0.72, 'Dd': 1.3, 'Xd': 5.07})
+('   ', u'd24-x03-y01', 'Multiplicity of $K^0,\\bar K^0$', {'Md': 101.32, 'Td': 89.92, 'Pd': 1.14, 'Dd': 8.42, 'Xd': 43.61})
+('   ', u'd24-x03-y02', 'Multiplicity of $K^0,\\bar K^0$ in ($uds$) events', {'Md': 81.59, 'Td': 73.59, 'Pd': 0.24, 'Dd': 3.64, 'Xd': 33.01})
+('   ', u'd24-x03-y03', 'Multiplicity of $K^0,\\bar K^0$ in $c$ events', {'Md': 37.11, 'Td': 34.12, 'Pd': 3.54, 'Dd': 10.89, 'Xd': 22.73})
+('   ', u'd24-x03-y04', 'Multiplicity of $K^0,\\bar K^0$ in $b$ events', {'Md': 59.49, 'Td': 51.85, 'Pd': 12.49, 'Dd': 18.85, 'Xd': 32.42})
+('   ', u'd24-x04-y01', 'Multiplicity of $K^{*0},\\bar K^{*0}$', {'Md': 37.29, 'Td': 34.08, 'Pd': 0.59, 'Dd': 4.29, 'Xd': 15.06})
+('   ', u'd24-x04-y02', 'Multiplicity of $K^{*0},\\bar K^{*0}$ in ($uds$) events', {'Md': 6.6, 'Td': 5.79, 'Pd': 1.3, 'Dd': 0.09, 'Xd': 1.93})
+('   ', u'd24-x04-y03', 'Multiplicity of $K^{*0},\\bar K^{*0}$ in $c$ events', {'Md': 2.24, 'Td': 2.39, 'Pd': 0.21, 'Dd': 0.94, 'Xd': 1.48})
+('   ', u'd24-x04-y04', 'Multiplicity of $K^{*0},\\bar K^{*0}$ in $b$ events', {'Md': 2.39, 'Td': 1.79, 'Pd': 0.0, 'Dd': 0.41, 'Xd': 0.79})
+('   ', u'd24-x05-y01', 'Multiplicity of $\\phi$', {'Md': 10.74, 'Td': 5.72, 'Pd': 0.31, 'Dd': 26.09, 'Xd': 1.78})
+('   ', u'd24-x05-y02', 'Multiplicity of $\\phi$ in ($uds$) events', {'Md': 0.55, 'Td': 0.2, 'Pd': 0.04, 'Dd': 5.86, 'Xd': 0.0})
+('   ', u'd24-x05-y03', 'Multiplicity of $\\phi$ in $c$ events', {'Md': 0.08, 'Td': 0.08, 'Pd': 0.02, 'Dd': 0.28, 'Xd': 0.03})
+('   ', u'd24-x05-y04', 'Multiplicity of $\\phi$ in $b$ events', {'Md': 5.0, 'Td': 2.9, 'Pd': 2.92, 'Dd': 0.03, 'Xd': 2.7})
+('   ', u'd24-x06-y01', 'Multiplicity of $p,\\bar p$', {'Md': 1.52, 'Td': 1.32, 'Pd': 0.23, 'Dd': 2.51, 'Xd': 1.08})
+('   ', u'd24-x06-y02', 'Multiplicity of $p,\\bar p$ in ($uds$) events', {'Md': 1.9, 'Td': 1.75, 'Pd': 0.04, 'Dd': 2.94, 'Xd': 1.52})
+('   ', u'd24-x06-y03', 'Multiplicity of $p,\\bar p$ in $c$ events', {'Md': 2.61, 'Td': 2.16, 'Pd': 0.71, 'Dd': 2.8, 'Xd': 1.99})
+('   ', u'd24-x06-y04', 'Multiplicity of $p,\\bar p$ in $b$ events', {'Md': 0.41, 'Td': 0.47, 'Pd': 0.19, 'Dd': 0.02, 'Xd': 0.71})
+('   ', u'd24-x07-y01', 'Multiplicity of $\\Lambda^0, \\bar \\Lambda^0$', {'Md': 1.94, 'Td': 2.27, 'Pd': 7.46, 'Dd': 19.38, 'Xd': 0.11})
+('   ', u'd24-x07-y02', 'Multiplicity of $\\Lambda^0, \\bar \\Lambda^0$ in ($uds$) event', {'Md': 1.1, 'Td': 1.27, 'Pd': 5.04, 'Dd': 26.57, 'Xd': 4.31})
+('   ', u'd24-x07-y03', 'Multiplicity of $\\Lambda^0, \\bar \\Lambda^0$ in $c$ events', {'Md': 0.0, 'Td': 0.01, 'Pd': 0.08, 'Dd': 0.94, 'Xd': 0.07})
+('   ', u'd24-x07-y04', 'Multiplicity of $\\Lambda^0, \\bar \\Lambda^0$ in $b$ events', {'Md': 44.05, 'Td': 48.46, 'Pd': 7.2, 'Dd': 1.4, 'Xd': 42.01})
+('   ', u'd25-x01-y01', 'Multiplicity difference $c$-$uds$ for $\\pi^\\pm$', {'Md': 2.55, 'Td': 2.5, 'Pd': 0.62, 'Dd': 2.11, 'Xd': 2.46})
+('   ', u'd25-x01-y02', 'Multiplicity difference $b$-$uds$ for $\\pi^\\pm$', {'Md': 1.55, 'Td': 3.63, 'Pd': 0.33, 'Dd': 7.65, 'Xd': 2.45})
+('   ', u'd25-x02-y01', 'Multiplicity difference $c$-$uds$ for $K^\\pm$', {'Md': 0.1, 'Td': 0.18, 'Pd': 0.06, 'Dd': 0.32, 'Xd': 0.21})
+('   ', u'd25-x02-y02', 'Multiplicity difference $b$-$uds$ for $K^\\pm$', {'Md': 0.02, 'Td': 0.14, 'Pd': 7.45, 'Dd': 4.41, 'Xd': 0.08})
+('   ', u'd25-x03-y01', 'Multiplicity difference $c$-$uds$ for $K^0,\\bar K^0$', {'Md': 4.72, 'Td': 4.48, 'Pd': 2.63, 'Dd': 5.93, 'Xd': 5.1})
+('   ', u'd25-x03-y02', 'Multiplicity difference $b$-$uds$ for $K^0,\\bar K^0$', {'Md': 0.16, 'Td': 0.05, 'Pd': 14.63, 'Dd': 11.55, 'Xd': 1.47})
+('   ', u'd25-x04-y01', 'Multiplicity difference $c$-$uds$ for $K^{*0},\\bar K^{*0}$', {'Md': 0.68, 'Td': 0.84, 'Pd': 0.55, 'Dd': 0.77, 'Xd': 0.72})
+('   ', u'd25-x04-y02', 'Multiplicity difference $b$-$uds$ for $K^{*0},\\bar K^{*0}$', {'Md': 0.02, 'Td': 0.05, 'Pd': 0.45, 'Dd': 0.18, 'Xd': 0.0})
+('   ', u'd25-x05-y01', 'Multiplicity difference $c$-$uds$ for $\\phi$', {'Md': 0.01, 'Td': 0.03, 'Pd': 0.01, 'Dd': 0.0, 'Xd': 0.03})
+('   ', u'd25-x05-y02', 'Multiplicity difference $b$-$uds$ for $\\phi$', {'Md': 1.88, 'Td': 1.26, 'Pd': 2.46, 'Dd': 2.26, 'Xd': 1.97})
+('   ', u'd25-x06-y02', 'Multiplicity difference $b$-$uds$ for $p,\\bar p$', {'Md': 15.5, 'Td': 15.43, 'Pd': 0.0, 'Dd': 13.43, 'Xd': 16.23})
+('   ', u'd25-x07-y02', 'Multiplicity difference $b$-$uds$ for $\\Lambda^0, \\bar \\Lamb', {'Md': 39.09, 'Td': 43.26, 'Pd': 0.0, 'Dd': 24.36, 'Xd': 47.81})
+('   ', u'd26-x01-y01', '$R^q_{\\pi^+}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}', {'Md': 3.36, 'Td': 5.07, 'Pd': 11.2, 'Dd': 0.94, 'Xd': 2.86})
+('   ', u'd26-x01-y02', '$R^q_{\\pi^-}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}', {'Md': 2.13, 'Td': 3.12, 'Pd': 6.1, 'Dd': 1.2, 'Xd': 2.51})
+('   ', u'd27-x01-y01', '$D^q_{\\pi^-}=(R^q_{\\pi^-}-R^q_{\\pi^+})/(R^q_{\\pi^-}+R^q_{\\pi', {'Md': 0.01, 'Td': 0.22, 'Pd': 0.34, 'Dd': 0.03, 'Xd': 0.08})
+('   ', u'd28-x01-y01', '$R^q_{K^{*0}}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d', {'Md': 5.78, 'Td': 4.73, 'Pd': 0.14, 'Dd': 1.03, 'Xd': 2.27})
+('   ', u'd28-x01-y02', '$R^q_{\\bar K^{*0}}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\t', {'Md': 1.45, 'Td': 1.04, 'Pd': 2.62, 'Dd': 0.78, 'Xd': 1.01})
+('   ', u'd29-x01-y01', '$D^q_{\\bar K^{*0}}=(R^q_{\\bar K^{*0}}-R^q_{K^{*0}})/(R^q_{\\b', {'Md': 0.7, 'Td': 1.49, 'Pd': 0.02, 'Dd': 0.55, 'Xd': 0.46})
+('   ', u'd30-x01-y01', '$R^q_{K^+}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_', {'Md': 31.67, 'Td': 29.49, 'Pd': 6.68, 'Dd': 11.2, 'Xd': 17.57})
+('   ', u'd30-x01-y02', '$R^q_{K^-}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_', {'Md': 6.26, 'Td': 4.81, 'Pd': 1.22, 'Dd': 0.71, 'Xd': 2.63})
+('   ', u'd31-x01-y01', '$D^q_{K^-}=(R^q_{K^-}-R^q_{K^+})/(R^q_{K^-}+R^q_{K^+})$', {'Md': 4.93, 'Td': 0.22, 'Pd': 0.58, 'Dd': 0.36, 'Xd': 2.88})
+('   ', u'd32-x01-y01', '$R^q_{p}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d}x_p}', {'Md': 7.75, 'Td': 9.17, 'Pd': 1.85, 'Dd': 12.32, 'Xd': 8.41})
+('   ', u'd32-x01-y02', '$R^q_{\\bar p}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\text{d', {'Md': 2.17, 'Td': 2.62, 'Pd': 0.09, 'Dd': 4.1, 'Xd': 2.19})
+('   ', u'd34-x01-y01', '$R^q_{\\Lambda^0}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}{\\tex', {'Md': 17.21, 'Td': 16.16, 'Pd': 19.23, 'Dd': 1.82, 'Xd': 8.29})
+('   ', u'd34-x01-y02', '$R^q_{\\bar \\Lambda^0}=\\frac1{2N_{\\rm events}}\\frac{\\text{d}}', {'Md': 13.65, 'Td': 16.89, 'Pd': 18.0, 'Dd': 2.37, 'Xd': 8.12})
+DELPHI_2011_I890503
+('   ', u'd01-x01-y01', '$b$ quark fragmentation function $f(x_B^\\text{weak})$', {'Md': 8.55, 'Td': 13.31, 'Pd': 30.92, 'Dd': 7.49, 'Xd': 12.26})
+('   ', u'd02-x01-y01', 'Mean of $b$ quark fragmentation function $f(x_B^\\text{weak})', {'Md': 0.06, 'Td': 0.59, 'Pd': 18.31, 'Dd': 0.87, 'Xd': 0.36})
+@@ Td
+{
+ "b_baryon_fraction": 0.1995, 
+ "b_events": 10941, 
+ "energy_per_event": 91.2, 
+ "energy_share_percent": {
+  "K+-": 13.065, 
+  "K0_L": 6.308, 
+  "n": 4.885, 
+  "p": 5.252, 
+  "photon": 25.038, 
+  "pi+-": 41.94
+ }, 
+ "events": 50000, 
+ "number": {
+  "K+-": 2.8428, 
+  "K0_L": 1.3758, 
+  "n": 0.8355, 
+  "p": 0.8807, 
+  "photon": 20.9689, 
+  "pi+-": 16.3285
+ }, 
+ "weak": {
+  "511": 7851, 
+  "521": 8141, 
+  "531": 1557, 
+  "541": 2, 
+  "5122": 2859, 
+  "5132": 609, 
+  "5232": 640, 
+  "5332": 265
+ }, 
+ "weak_per_b_event": 2.004
+}@@ Xd
+{
+ "b_baryon_fraction": 0.2033, 
+ "b_events": 10985, 
+ "energy_per_event": 91.2, 
+ "energy_share_percent": {
+  "K+-": 12.412, 
+  "K0_L": 6.016, 
+  "n": 5.021, 
+  "p": 5.341, 
+  "photon": 25.464, 
+  "pi+-": 42.272
+ }, 
+ "events": 50000, 
+ "number": {
+  "K+-": 2.6151, 
+  "K0_L": 1.2623, 
+  "n": 0.8496, 
+  "p": 0.8951, 
+  "photon": 21.2472, 
+  "pi+-": 16.5
+ }, 
+ "weak": {
+  "511": 7933, 
+  "521": 8033, 
+  "531": 1558, 
+  "5122": 2872, 
+  "5132": 658, 
+  "5232": 659, 
+  "5332": 283
+ }, 
+ "weak_per_b_event": 2.002
+}@@ Md
+{
+ "b_baryon_fraction": 0.1933, 
+ "b_events": 11078, 
+ "energy_per_event": 91.2, 
+ "energy_share_percent": {
+  "K+-": 13.047, 
+  "K0_L": 6.422, 
+  "n": 4.884, 
+  "p": 5.239, 
+  "photon": 25.079, 
+  "pi+-": 41.829
+ }, 
+ "events": 50000, 
+ "number": {
+  "K+-": 2.8898, 
+  "K0_L": 1.4023, 
+  "n": 0.8226, 
+  "p": 0.8699, 
+  "photon": 21.0613, 
+  "pi+-": 16.4
+ }, 
+ "weak": {
+  "511": 8271, 
+  "521": 8097, 
+  "531": 1538, 
+  "541": 1, 
+  "5122": 2815, 
+  "5132": 634, 
+  "5232": 580, 
+  "5332": 261
+ }, 
+ "weak_per_b_event": 2.004
+}@@ Dd
+{
+ "b_baryon_fraction": 0.1767, 
+ "b_events": 10936, 
+ "energy_per_event": 91.2, 
+ "energy_share_percent": {
+  "K+-": 10.925, 
+  "K0_L": 5.37, 
+  "n": 4.568, 
+  "p": 4.923, 
+  "photon": 26.289, 
+  "pi+-": 44.385
+ }, 
+ "events": 50000, 
+ "number": {
+  "K+-": 2.2673, 
+  "K0_L": 1.12, 
+  "n": 0.782, 
+  "p": 0.8239, 
+  "photon": 22.1621, 
+  "pi+-": 17.4163
+ }, 
+ "weak": {
+  "511": 8599, 
+  "521": 8635, 
+  "531": 786, 
+  "5122": 3171, 
+  "5132": 317, 
+  "5232": 326, 
+  "5332": 54
+ }, 
+ "weak_per_b_event": 2.001
+}@@ Pd
+{
+ "b_baryon_fraction": 0.0485, 
+ "b_events": 11118, 
+ "energy_per_event": 91.2, 
+ "energy_share_percent": {
+  "K+-": 11.671, 
+  "K0_L": 5.839, 
+  "n": 4.753, 
+  "p": 4.881, 
+  "photon": 25.953, 
+  "pi+-": 42.973
+ }, 
+ "events": 50000, 
+ "number": {
+  "K+-": 2.1312, 
+  "K0_L": 1.0467, 
+  "n": 0.9433, 
+  "p": 0.9673, 
+  "photon": 19.1727, 
+  "pi+-": 15.4735
+ }, 
+ "weak": {
+  "511": 9439, 
+  "521": 9660, 
+  "531": 2103, 
+  "541": 3, 
+  "5122": 834, 
+  "5132": 123, 
+  "5232": 119, 
+  "5332": 4
+ }, 
+ "weak_per_b_event": 2.004
+}

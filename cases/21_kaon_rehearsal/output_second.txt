@@ -1,0 +1,36 @@
+a. efficiency at the same kaon momentum, steps [1.0, 1.5, 2.0, 3.0, 4.0, 6.0, 9.0, 13.0, 20.0]
+  herwig: all jets [0.132, 0.159, 0.157, 0.143, 0.117, 0.091, 0.064, 0.042]
+  herwig: gluon over u/d/s jets, average at the same spectrum        1.008 +- 0.049
+  herwig: top pairs over multijet, average at the same spectrum      1.035 +- 0.022
+  pythia: all jets [0.174, 0.182, 0.176, 0.151, 0.123, 0.088, 0.061, 0.042]
+  pythia: gluon over u/d/s jets, average at the same spectrum        0.836 +- 0.018
+  pythia: top pairs over multijet, average at the same spectrum      1.086 +- 0.034
+  Herwig over Pythia, average at the same spectrum                   0.923 +- 0.012
+b. true ratio G over Q
+  herwig: kaons of 1 to 20 GeV                                       1.231 +- 0.012
+  herwig: all K0_S                                                   1.004 +- 0.009
+  herwig: step from 1 to 20 GeV to all K0_S                          0.816 +- 0.009
+  herwig: part of the K0_S momentum between 1 and 20 GeV: G 0.61, u/d/s 0.45
+  pythia: kaons of 1 to 20 GeV                                       1.232 +- 0.021
+  pythia: all K0_S                                                   0.908 +- 0.013
+  pythia: step from 1 to 20 GeV to all K0_S                          0.737 +- 0.010
+  pythia: part of the K0_S momentum between 1 and 20 GeV: G 0.55, u/d/s 0.35
+  distance between the programs -0.001, a third -0.000
+c. rehearsal: found ratio with the efficiency of the other program, minus truth
+  quark-rich jets from top pairs, herwig as data                     0.005 +- 0.052
+  quark-rich jets from top pairs, pythia as data                     -0.068 +- 0.081
+  quark-rich jets from multijet events, herwig as data               0.065 +- 0.048
+  quark-rich jets from multijet events, pythia as data               -0.032 +- 0.025
+  closes within 2 errors everywhere: True; the better one: mj, both directions together +- 0.022
+d. wrong efficiency that the correction does not know: relative shift of the found ratio
+  20% lower everywhere                       herwig -0.00%  pythia +0.00%
+  30% lower at 20 cm                         herwig +0.10%  pythia +1.26%
+  momentum tilt +0.1                         herwig +0.12%  pythia -0.13%
+  momentum tilt -0.1                         herwig -0.13%  pythia +0.11%
+  1% lower per charged particle above 25     herwig -0.02%  pythia -0.00%
+  tracking 0.016, events 0.046, rehearsal 0.022, together 0.053 (4.3%); distance over error -0.0
+e. pure jets and the gluon row
+  herwig: gluon fraction of G 0.674, of Q 0.227; pure ratio 1.586 +- 0.209 (events 0.136, tracking 0.045, rehearsal 0.065, gluon fraction of G 0.085, gluon fraction of Q 0.108); on the gluon row 0.45%
+  pythia: gluon fraction of G 0.661, of Q 0.227; pure ratio 1.608 +- 0.221 (events 0.141, tracking 0.047, rehearsal 0.067, gluon fraction of G 0.092, gluon fraction of Q 0.117); on the gluon row 0.48%
+  one unit of the pure ratio moves the gluon row by -2.18%; the two programs are -0.05% apart by this observable
+RULE 1: DOES NOT DECIDE | RULE 2: DOES NOT SHRINK (0.48% against 0.25%)

@@ -1,0 +1,27 @@
+jet opposite a Z boson, 100 to 200 GeV, no b: gluon, u or d, s, c: [0.223, 0.541, 0.133, 0.103]
+columns K(G), K(Q), K(G) - K(Q) in percent of the jet momentum, K0_S
+  herwig: true, 1 to 20 GeV                           +3.712 +- 0.015  +2.983 +- 0.027  +0.729 +- 0.031
+  herwig: true, above 20 GeV                          +2.373 +- 0.020  +2.829 +- 0.047  -0.457 +- 0.052
+  herwig: true, all                                   +6.131 +- 0.027  +5.855 +- 0.048  +0.276 +- 0.055
+  herwig: ratio G over Q, all K0_S 1.047 +- 0.010
+  pythia: true, 1 to 20 GeV                           +2.526 +- 0.010  +2.023 +- 0.033  +0.503 +- 0.035
+  pythia: true, above 20 GeV                          +2.064 +- 0.014  +2.708 +- 0.051  -0.644 +- 0.053
+  pythia: true, all                                   +4.619 +- 0.016  +4.762 +- 0.067  -0.143 +- 0.069
+  pythia: ratio G over Q, all K0_S 0.970 +- 0.014
+  distance between the programs, 1 to 20 GeV: [1.187, 0.96, 0.226] relative to Pythia: [0.47, 0.475, 0.45]
+rehearsal: found with the efficiency of the other program, over truth, minus 1
+  herwig as data                                      -0.021 +- 0.025  -0.022 +- 0.041
+  herwig as data, in percent of the jet momentum      -0.076 +- 0.093  -0.066 +- 0.121  -0.011 +- 0.133
+  pythia as data                                      +0.000 +- 0.024  +0.057 +- 0.077
+  pythia as data, in percent of the jet momentum      +0.001 +- 0.060  +0.116 +- 0.155  -0.115 +- 0.154
+wrong efficiency that the correction does not know: relative shift of K(G), K(Q); shift of the difference
+  20% lower everywhere                       [[-0.2, -0.2, -0.1415], [-0.2, -0.2, -0.0777]]
+  30% lower at 20 cm                         [[-0.1058, -0.1064, -0.0731], [-0.1017, -0.1126, -0.0166]]
+  momentum tilt +0.1                         [[0.0739, 0.0731, 0.0544], [0.075, 0.0763, 0.0263]]
+  momentum tilt -0.1                         [[-0.0647, -0.064, -0.048], [-0.0657, -0.0666, -0.0235]]
+  1% lower per charged particle above 25     [[-0.0002, -0.0001, -0.0007], [-0.0001, -0.0001, -0.0001]]
+RULE K(G): rehearsal 2.1%, tracking 16.4%, events 2.4%, together 16.7%; distance 47%, a third 15.7%: DOES NOT DECIDE
+RULE K(Q): rehearsal 5.7%, tracking 16.9%, events 3.8%, together 18.2%; distance 47%, a third 15.8%: DOES NOT DECIDE
+the gluon row (relative to a Z boson), neutral kaons, K0_L taken equal to K0_S
+  slope -0.58; 1 to 20 GeV: programs -0.13% apart; above 20 GeV: -0.11% apart
+  error of the first part when measured: rehearsal 0.07%, tracking 0.07%, events 0.07%, together 0.11%

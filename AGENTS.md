@@ -1,0 +1,93 @@
+# For an AI that reviews this project
+
+Everything needed for the checks below is in this folder. No network, no CMSSW and no account. Python with numpy is enough for 1 to 8.
+
+## Check it in ten minutes
+1. `python -m jetscope check` recomputes the claims in `claims.json` from `tables/`, compares the page and the CSV files, looks up every number of the form "a ± b" in the texts with its sign, and checks the evidence list of the proposal (`evidence.json`): each quote is in `PROPOSAL.md`, no sentence is left out, each number equals its claim. It ends with exit status 1 if anything is off.
+2. `python verify/second_implementation.py` calculates the table of causes again. It shares no code with `jetscope/causes.py`. Both start from the same sums.
+3. `python -m unittest discover tests` uses made-up jets with known answers and planted faults.
+4. `python verify/calibration.py` compares each program with itself. Every part must be zero within its error.
+5. `python -m jetscope.handover` compares the model of the CMSSW loops with a line-by-line transcription and with outcomes of real CMSSW.
+6. `python benchmark/small_test/marks.py` gives the marks of the small blind test again, from the stored answers and the truth.
+7. `python verify/from_nanoaod.py` compares eleven numbers with the same from other files (NanoAOD), read by a program that shares no code with `jetscope`. `python verify/from_nanoaod.py read OUT 68047 3000000` reads them again from the network.
+8. `python -m jetscope.kaons` and `python -m jetscope.comparisons` calculate the rehearsal of the kaon measurement and the comparison of old and new programs.
+9. `cd formal && lake build JetFormal JetFormal.Axioms` checks the proofs (Lean 4 and Mathlib, about 12 GB; the output of the last build is in `formal/BUILD.txt`). [formal/README.md](formal/README.md) says what each theorem means and what it does not show.
+
+**Then break something and see whether it is noticed.** A number in `README.md` or in the page (1), a value in one of the tables (1), a sign in a number of `PROPOSAL.md` (1), a sign in `own()` in `jetscope/causes.py` (1 and 3), one of the trees in `formal/JetFormal/Cases.lean` (9). **What nobody notices:** a number without "±" in any text except the proposal, and a wrong statement about a paper.
+
+## Are the numbers calculated or put in?
+Put in by hand, with their origin:
+
+| Constant | Where | Origin |
+|---|---|---|
+| numbers in use at CMS | `causes.IN_USE`, `gluons.IN_USE` | public CMS uncertainty files, `cases/9_cms_quantity/PREREG.md` |
+| rates of DELPHI | `gluons.DELPHI`, `settings.DELPHI_UDS` | hep-ex/0106063, Table 3, `cases/11_lep_gluon_jets/PREREG.md` |
+| kaon rates at the Z | `stored.Z_RATIO` | `cases/4_kaon_rates/RESULT_Z.md` |
+| b baryons 0.084 ± 0.011 | `worth.B_BARYONS` | HFLAV, `cases/3_b_baryons/PREREG.md` |
+| curves of the thesis | `tables/thesis_curves.json` | vector graphics of its Figure 6.17 |
+| numbers in use for the older programs | `older.IN_USE` | the same CMS files, `cases/18_older_programs/PREREG.md` |
+| CMS files of 2018 and their assumed error of 0.30 | `comparisons.FILES_2018`, `comparisons.FILES_ERROR` | public JECDatabase, `cases/18_older_programs/PREREG.md`; the error is my choice |
+| b jets of Herwig++ | `comparisons.HERWIGPP_B` | `cases/18_older_programs/RESULT.md` |
+| kaon rehearsal: assumed tracking errors, number of jets, share of gluons | constants at the top of `kaons.py` | `cases/21_kaon_rehearsal/PREREG.md`; the tracking errors are my choice, fixed before the result |
+| systematic errors | `causes.SHARE_ERROR`, `causes.LABEL_ERROR`, `causes.SYSTEMATIC` | my choice, `cases/19_table_of_causes/RESULT.md` |
+
+Everything else is calculated from sums over events in 40 blocks. The sums were made from public files with the programs in [how_tables_were_made](how_tables_were_made/README.md). They need the network and hours, so they are not part of the ten minutes.
+
+## Where I would attack
+- **The rules.** For each case compare `PREREG*.md` with `RESULT*.md`. Was the rule followed? Was an amendment made after a result was seen? Each amendment says what was known at that time.
+- **b jets.** The size of the fault in the public samples is calculated, not simulated. The mechanism was tested in other events. Is the size right for a second copy? Leave out blocks, exchange the samples, change the content terms.
+- **Gluon jets.** The cancellation was found by looking. Is the later prediction in jets made from scratch (`cases/10_gluon_jets/PREREG_PURE.md`) a real test of it? How much do the parts change with another zero point (`python -m jetscope.identify`)?
+- **Kaons in gluon jets.** With one Herwig line corrected both programs agree with LEP, and the kaon part of the gluon row stays (`python -m jetscope.worth`). So LEP does not decide it. Can LHC data? In my rehearsal none of four designs reaches three errors with the public events of 2016 ([case 21](cases/21_kaon_rehearsal/RESULT.md)). Are the assumed tracking errors too large or too small? Is there a better design?
+- **The files of 2018.** They fit Herwig++ and not Herwig 7 ([COMPARISONS.md](COMPARISONS.md)). All numbers were known before I calculated this. Does another pair of programs fit as well?
+- **LEP.** How much of the comparison depends on my simplified copy of the DELPHI selection? May a rate from 24 GeV jets be used at 100 to 200 GeV? I do not know, and the project says so.
+- **The small AI test.** The agent could compare 13 samples of the same program with each other. How much of its 13 of 13 is left with one pair alone?
+- **The weakest claims.** My candidates: the kaon rate in collision data (tracking not corrected, one check missed), what the CMS files of 2018 contain (they do not name their samples), and the 17% expected for the kaon measurement (it rests on assumed errors).
+
+## Take the test yourself
+`python try_it/plant.py surprise` hides one fault, or none, in public jets. Then follow `try_it/PROMPT.md`. Do not open `plant.py` or `answer.txt` before you have answered. Compare with `python try_it/plant.py answer`.
+
+## What AI agents did, and how each result was checked
+| Work | Done by | Checked by |
+|---|---|---|
+| Search for a property on which the programs respond differently (found the kaons that are simulated twice) | **a fixed program,** written with Claude | same events with one setting changed (case 2) |
+| Repeat of the kaon result | agent that got the question, not the answer (`cases/2_kaon/BLIND_REPEAT.md`). It knew the CMSSW limit of 2.9 cm | 0.96 ± 0.03 against 0.93 ± 0.02 |
+| Settings that differ under one label | two agents, each alone (`cases/7_cold_read/`). I knew the answer, and my question mentioned the order of the settings | the program printed its own settings |
+| Cause of a real difference, names withheld | one agent (`cases/6_blind_case/`) | public settings file of the sample |
+| Repair of the parton list in the Herwig multijet files | one agent | same method on Pythia files damaged on purpose: 0.2% wrong pairs; later the true labels of top pairs (case 17) |
+| Why a small rest is left in b jets | one agent, 31 tests, a prediction before each (`cases/12_open_question/`) | main prediction failed; I repeated the central numbers and corrected one of my own (`CHECK.md`) |
+| Where the extra kaons come from | one agent read the version history of Herwig (`cases/14_strange_setting/AGENT_REPORT.md`) | new events with one group of settings changed at a time, against LEP. Its own proposal removed a third, a second change removed nearly all |
+| Faults planted in pairs of samples | program, one reading, agent (`benchmark/`) | known truth. In the last test ([small_test](benchmark/small_test/RESULT.md)) drawn by a random generator and marked by a program: agent 13 of 13, program 11, one reading 6 |
+| Attack on the first version | two agents, one on the physics, one on the software | led to the second version of the table (`HOW_IT_WAS_CHECKED.md`) |
+| Core of the second implementation | written by the auditing agent from the definitions | same numbers as the first |
+
+All agents are Claude models started from one account. That is not an independent laboratory.
+
+## Where the AI was wrong
+- **It planned a measurement that would have shown nothing.** The ratio of kaons in gluon and quark jets was to decide between the programs. Where a tracker finds kaons, both programs give the same ratio. It also expected that the tracking efficiency cancels in the ratio; it does not. And it forgot that 28% of the light quarks from W decays are strange. The rehearsal showed all three ([case 21](cases/21_kaon_rehearsal/RESULT.md)), after a reader from outside had asked for a design.
+- It called a fresh folder a clean environment. The checks now ran in a container without network.
+- **It let LEP decide a question that LEP cannot decide.** The proposal put the 0.50% of neutral kaons in gluon jets next to "Herwig makes 1.41 times the kaons of LEP" and promised 0.07%. Its own tables say that the 0.50% stays when Herwig is corrected. The second of the two last checks found it.
+- It wrote "27 of 28 within 2.3 errors" where the value was 2.32, and a round "24 of 28 within 2" looked less good. Corrected.
+- It wrote that the second program would notice a flipped sign in `causes.py`. It did not: it read a stored file. There is a test for it now, and check 1 notices it.
+- In an earlier version of the proposal 32 of 95 statements were too strong, unclear or could not be checked. The first of the two last checks found them ([section 6](HOW_IT_WAS_CHECKED.md)).
+- It wrote that the kaon fault "is the cause" of the rise in a CMS thesis, although its own test had said "part of it", and left that test out of the text. A reviewing agent found the omission. The follow-up test found the next part (`cases/15_thesis_question/`).
+- It took only the kaons out when it wrote "without the fault". Other hadrons are copied as well.
+- It wrote "kaons −0.5%" without saying what takes their place. With another zero point the same data give another number, even another sign. Found by an audit, then proved (`formal/`).
+- It gave the gluon number an error that was too small (0.14, now 0.21).
+- It did not say that its numbers are means. With the median the b-jet number is half as large.
+- It claimed that straight lines are good enough and predicted that the test would say so. The test said no, below 100 GeV (`cases/16_curved_response/`).
+- It claimed that an agent with tools was needed for the blind case. One reading of the general comparison was enough (`cases/6_blind_case/RESULT_ONE_READING.md`).
+- It compared the agent with a weak script and wrote "8 against 0". A reviewing agent objected. A stronger baseline found 7 of 8.
+- Its test data gave part of the answer away, twice. The tested agent reported the first case, an audit the second.
+- It gave a total and its parts relative to different zero points, and concluded that LEP rates bring the gluon difference close to 0.1%. Two reviewing agents found it (`cases/10_gluon_jets/RESULT_FORMULA.md`).
+- It predicted twice that another Herwig setting would change gluon jets against quark jets (`cases/14_strange_setting/`). The second time the first failure already held the reason.
+- It predicted that lost tracks explain the rest in b jets. They do not. It also noted a difference in lost tracks from a fifth of the data that all the data do not show.
+- It compared top pairs with all W decays in one program with one-lepton top pairs in the other. An agent that looked for the cause of the rest noticed it. Repaired in `cases/8_b_minus_light/`.
+- It claimed that particle content explains b jets in top pairs completely. Unlike baryons had been put in one group.
+- It expected that Lambda baryons would tell how many neutrons are in a jet. The test failed.
+- Its answer key for the blind case was incomplete. The blind agent was right and the key was not.
+- An analysis script dropped decayed kaons without a warning. Found because a count did not match.
+- Without tools (one-shot), its first guess in the blind case was wrong (55% sure of "another generator").
+- Clock times in its notes were wrong. The order of rules and results was taken from the commit history instead.
+
+## Reading the raw data again
+`jetscope/read.py` and `jetscope/collide.py` read public CMS files over the network (needs uproot, awkward and fsspec-xrootd). A full pass over one sample takes from minutes to an hour. `jetscope/table.py` loads what they wrote.

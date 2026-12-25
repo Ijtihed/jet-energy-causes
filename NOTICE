@@ -1,0 +1,16 @@
+jet-energy-causes. Own code and texts: MIT License (LICENSE), except for the parts below.
+
+1. CMSSW, copyright CERN for the benefit of the CMS Collaboration, Apache License 2.0 (LICENSES/Apache-2.0.txt).
+   jetscope/handover.py holds a transcription into Python of two loops of SimG4Core/Generators/src/Generator.cc
+   (Generator::HepMC2G4 and Generator::particleAssignDaughters). Changed: language, reduced to the logic of the
+   hand-over, momentum counted instead of handed to Geant4. formal/JetFormal/HandOver.lean is a model of the same loops.
+   https://github.com/cms-sw/cmssw
+
+2. The configuration scripts in cases/ and how_tables_were_made/ run official CMSSW modules and use published
+   generator settings of the CMS Collaboration. cases/7_cold_read/final_settings.log is output of Herwig 7 run with such settings.
+
+3. The sums in tables/ and the jets in try_it/ and benchmark/ are made from CMS Open Data, released under CC0 on
+   https://opendata.cern.ch (records and DOIs in DATA.md). The CMS Collaboration has not reviewed this work.
+
+4. tables/thesis_curves.json holds numbers read from Figure 6.17 of the PhD thesis of A. Potrebko (Riga 2025, CMS TS-2026/008),
+   used for comparison. LEP numbers are from the DELPHI Collaboration, hep-ex/0106063.

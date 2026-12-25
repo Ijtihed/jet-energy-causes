@@ -1,0 +1,143 @@
+1 [DotProduct]
+0
+0 [No]
+1 [Yes]
+*** NULL Reference ***
+*** NULL Reference ***
+1 [Yes]
+2 [Q2]
+2.2
+1 [Yes]
+1 [Yes]
+/Herwig/Partons/PDFSet_lo
+/Herwig/Partons/PDFSet_lo
+1 [Yes]
+0.1244
+0 [General]
+0 [Rapidity]
+1 [uds]
+0.737
+Error: No such file or directory: cmsgrid_final.lhe
+24-Dec-2026 17:29:37 UTC  Initiating request to open LHE file cmsgrid_final.lhe
+24-Dec-2026 17:29:37 UTC  Successfully opened LHE file cmsgrid_final.lhe
+1 [DotProduct]
+0
+0 [No]
+1 [Yes]
+*** NULL Reference ***
+*** NULL Reference ***
+1 [Yes]
+2 [Q2]
+2.2
+1 [Yes]
+1 [Yes]
+/Herwig/Partons/PDFSet_lo
+/Herwig/Partons/PDFSet_lo
+1 [Yes]
+0.1244
+0 [General]
+0 [Rapidity]
+1 [uds]
+0.737
+Error: The object '/Herwig/Partons/PDFSet_nnlo' was not created as another object with that name already exists.
+Error: The object '/Herwig/Partons/PDFSet_lo' was not created as another object with that name already exists.
+Error: The object '/Herwig/EventHandlers/LesHouchesHandler' was not created as another object with that name already exists.
+Error: The object '/Herwig/Cuts/NoCuts' was not created as another object with that name already exists.
+Error: The object '/Herwig/EventHandlers/FxFxLHReader' was not created as another object with that name already exists.
+Error: The object '/Herwig/Shower/FxFxHandler' was not created as another object with that name already exists.
+Error: The object '/Herwig/EventHandlers/Luminosity' was not created as another object with that name already exists.
+1 [DotProduct]
+0
+0 [No]
+1 [Yes]
+*** NULL Reference ***
+*** NULL Reference ***
+1 [Yes]
+2 [Q2]
+2.2
+1 [Yes]
+1 [Yes]
+/Herwig/Partons/PDFSet_lo
+/Herwig/Partons/PDFSet_lo
+1 [Yes]
+0.1244
+0 [General]
+0 [Rapidity]
+1 [uds]
+0.737
+Merging mode is Tree level, using MadGraph Les Houches information.
+Begin processing the 1st record. Run 1, Event 1, LumiSection 77 on stream 0 at 24-Dec-2026 17:31:44.188 UTC
+  10458.200000     45.368600     14.126390             2
+   3064.310000     27.321500     14.126390             1
+    469.733000      6.942360     14.126390             0
+ 
+----- Begin Fatal Exception 24-Dec-2026 17:31:48 UTC-----------------------
+An exception of category 'EventGenerationFailure' occurred while
+   [0] Processing global end Run run: 1
+   [1] Calling method for module ExternalLHEProducer/'externalLHEProducer'
+Exception Message:
+Error in ExternalLHEProducer::endRunProduce().  Event loop is over, but there are still lhe events to process.This could happen if lhe file contains more events than requested.  This is never expected to happen.
+----- End Fatal Exception -------------------------------------------------
+Another exception was caught while trying to clean up files after the primary fatal exception.
+
+------------------------------------
+GenXsecAnalyzer:
+------------------------------------
+Before Filter: total cross section = 8.812e-01 +- 2.776e+00 pb
+Filter efficiency (taking into account weights)= (2.49525) / (2.49525) = 1.000e+00 +- 0.000e+00
+Filter efficiency (event-level)= (5) / (5) = 1.000e+00 +- 0.000e+00    [TO BE USED IN MCM]
+
+After filter: final cross section = 8.812e-01 +- 2.776e+00 pb
+After filter: final fraction of events with negative weights = 0.000e+00 +- 0.000e+00
+After filter: final equivalent lumi for 1M events (1/fb) = 1.135e+03 +- 3.575e+03
+TimeReport> Time report complete in 209.903 seconds
+ Time Summary: 
+ - Min event:   0.307844
+ - Max event:   1.3196
+ - Avg event:   0.812586
+ - Total loop:  156.019
+ - Total init:  53.8828
+ - Total job:   209.903
+ - EventSetup Lock:   5.00679e-06
+ - EventSetup Get:   0.00243306
+ Event Throughput: 0.0320474 ev/s
+ CPU Summary: 
+ - Total loop:  111.687
+ - Total init:  2.6439
+ - Total extra: 0
+ - Total job:   114.332
+ Processing Summary: 
+ - Number of Events:  5
+ - Number of Global Begin Lumi Calls:  1
+ - Number of Global Begin Run Calls: 1
+
+
+=============================================
+
+MessageLogger Summary
+
+ type     category        sev    module        subroutine        count    total
+ ---- -------------------- -- ---------------- ----------------  -----    -----
+    1 GenXSecAnalyzer      -w GenXSecAnalyzer:                       7        7
+    2 TimeReport           -e AfterModEndJob                         1        1
+    3 Additional Exception -s PostGlobalEndRun                       1        1
+    4 Fatal Exception      -s AfterModGlobalEn                       1        1
+    5 fileAction           -s ExternalLHEProdu                       2        2
+
+ type    category    Examples: run/evt        run/evt          run/evt
+ ---- -------------------- ---------------- ---------------- ----------------
+    1 GenXSecAnalyzer      PostGlobalEndRun PostGlobalEndRun PostGlobalEndRun
+    2 TimeReport           PostGlobalEndRun                  
+    3 Additional Exceptions PostGlobalEndRun                  
+    4 Fatal Exception      End Run: 1                        
+    5 fileAction           Run: 1           Run: 1           
+
+Severity    # Occurrences   Total Occurrences
+--------    -------------   -----------------
+Warning                 7                   7
+Error                   1                   1
+System                  4                   4
+
+dropped waiting message count 0
+
+BasicConsistency: maximum 4-momentum violation: 0.119766 MeV

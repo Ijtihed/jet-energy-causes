@@ -1,0 +1,37 @@
+name: checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  numbers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Claims, page, texts and evidence list
+        run: python -m jetscope check
+      - name: Tests
+        run: python -m unittest discover tests
+      - name: The table with a second program
+        run: python verify/second_implementation.py
+      - name: Other files, another program
+        run: python verify/from_nanoaod.py
+      - name: Model of the CMSSW loops
+        run: python -m jetscope.handover
+      - name: Marks of the blind test
+        run: python benchmark/small_test/marks.py
+  proofs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: formal
+          build-args: "JetFormal JetFormal.Axioms"
+          use-github-cache: false

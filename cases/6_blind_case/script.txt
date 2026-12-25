@@ -1,0 +1,16 @@
+# gluon
+jets: 8783 and 30009; 6 provenance features tested
+difference of the mean response in %: total +1.10 +- 0.18 = content +0.77 +- 0.08 + unexplained +0.33 +- 0.15
+split in %, slopes of B (slopes of A)
+  total                      +1.10 +- 0.18   (+1.10)
+  content                    +0.77 +- 0.08   (+0.76)
+  unexplained                +0.33 +- 0.15   (+0.34)
+  A part named by species and distance is a suspect, not a cause: a fault and a hidden difference of content look the same here.
+# uds
+jets: 19451 and 67326; 6 provenance features tested
+difference of the mean response in %: total +0.28 +- 0.12 = content +0.23 +- 0.05 + unexplained +0.05 +- 0.10
+split in %, slopes of B (slopes of A)
+  total                      +0.28 +- 0.12   (+0.28)
+  content                    +0.23 +- 0.05   (+0.22)
+  unexplained                +0.05 +- 0.10   (+0.06)
+  A part named by species and distance is a suspect, not a cause: a fault and a hidden difference of content look the same here.

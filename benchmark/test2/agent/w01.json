@@ -1,0 +1,28 @@
+{
+ "faults": [
+  {
+   "species": 3122,
+   "final": true,
+   "beyond_cm": 0.0,
+   "size": 0.68,
+   "error": 0.04
+  }
+ ],
+ "content": {
+  "size": 0.0,
+  "error": 0.05
+ },
+ "hidden_content": "Lambda",
+ "other": null,
+ "unexplained": {
+  "size": 0.02,
+  "error": 0.1
+ },
+ "cannot_tell": false,
+ "cost": 8,
+ "why": "Lambda is missing in the tables of both samples and five times rarer in A (hidden content, about +0.34), and the few Lambdas left in A get far too much response (+0.68 from a rerun of 3122).",
+ "hidden_size": {
+  "size": 0.34,
+  "error": 0.05
+ }
+}

@@ -1,0 +1,198 @@
+[
+ {
+  "pair": "q01",
+  "causes": [
+   {
+    "object": "resolution",
+    "where": {
+     "column": "gen_eta",
+     "from": -0.08561100409581111,
+     "to": 0.8404866365286027
+    },
+    "form": "smear",
+    "size": 0.08687934333283336,
+    "error": 0.01
+   },
+   {
+    "object": "species",
+    "where": {
+     "column": "species",
+     "species": "K*",
+     "beyond_cm": 0.0
+    },
+    "form": "per share",
+    "size": -0.09631930664795701,
+    "error": 0.00960482584174752
+   }
+  ]
+ },
+ {
+  "pair": "q02",
+  "causes": [
+   {
+    "object": "photon energy",
+    "where": {
+     "column": "small values",
+     "from": 0.0,
+     "to": 3.5331313610076904
+    },
+    "form": "set to zero",
+    "size": 0.0,
+    "error": 0.1
+   }
+  ]
+ },
+ {
+  "pair": "q03",
+  "causes": [
+   {
+    "object": "neutral energy",
+    "where": {
+     "column": "gen_eta",
+     "from": 0.27376043796539307,
+     "to": 0.9563642740249634
+    },
+    "form": "factor",
+    "size": 0.8100281624291242,
+    "error": 0.023742717125327144
+   }
+  ]
+ },
+ {
+  "pair": "q04",
+  "causes": [
+   {
+    "object": "species",
+    "where": {
+     "column": "species",
+     "species": "protons",
+     "beyond_cm": 0.0
+    },
+    "form": "per share",
+    "size": -0.11600810165511177,
+    "error": 0.014597931910600846
+   }
+  ]
+ },
+ {
+  "pair": "q05",
+  "causes": [
+   {
+    "object": "repeated jets",
+    "where": {
+     "column": "all"
+    },
+    "form": "fraction",
+    "size": 0.054052631578947366,
+    "error": 0.005
+   }
+  ]
+ },
+ {
+  "pair": "q06",
+  "causes": [
+   {
+    "object": "species",
+    "where": {
+     "column": "species",
+     "species": "charm hadrons",
+     "beyond_cm": 1.0
+    },
+    "form": "per share",
+    "size": -0.06429652710465361,
+    "error": 0.008798696137085244
+   },
+   {
+    "object": "jet momentum",
+    "where": {
+     "column": "gen_isolation",
+     "from": 0.37952229380607605,
+     "to": 0.951510061820348
+    },
+    "form": "factor",
+    "size": 0.9811093334892652,
+    "error": 0.0026470038674701207
+   }
+  ]
+ },
+ {
+  "pair": "q07",
+  "causes": [
+   {
+    "object": "species",
+    "where": {
+     "column": "species",
+     "species": "K*",
+     "beyond_cm": 0.0
+    },
+    "form": "per share",
+    "size": -0.07915862031130022,
+    "error": 0.009558473426211559
+   },
+   {
+    "object": "jet momentum",
+    "where": {
+     "column": "gen_eta",
+     "from": -1.0550044775009155,
+     "to": -0.44360533356666565
+    },
+    "form": "factor",
+    "size": 1.02292389706242,
+    "error": 0.0030531638180715526
+   }
+  ]
+ },
+ {
+  "pair": "q08",
+  "causes": []
+ },
+ {
+  "pair": "q09",
+  "causes": []
+ },
+ {
+  "pair": "q10",
+  "causes": [
+   {
+    "object": "jet momentum",
+    "where": {
+     "column": "gen_eta",
+     "from": -0.2665674388408661,
+     "to": 0.3578089326620102
+    },
+    "form": "factor",
+    "size": 0.9762651366814388,
+    "error": 0.0028738182989662417
+   },
+   {
+    "object": "jet momentum",
+    "where": {
+     "column": "all"
+    },
+    "form": "GeV",
+    "size": 0.8120314250890549,
+    "error": 0.10449356605928332
+   }
+  ]
+ },
+ {
+  "pair": "q11",
+  "causes": [
+   {
+    "object": "photon energy",
+    "where": {
+     "column": "row",
+     "from": 0.12499342105263157,
+     "to": 0.32498289473684216
+    },
+    "form": "factor",
+    "size": 1.1067399958922506,
+    "error": 0.009882575823831055
+   }
+  ]
+ },
+ {
+  "pair": "q12",
+  "causes": []
+ }
+]
