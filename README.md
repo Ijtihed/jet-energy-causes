@@ -2,83 +2,88 @@
 
 [![checks](https://github.com/Ijtihed/jet-energy-causes/actions/workflows/check.yml/badge.svg)](https://github.com/Ijtihed/jet-energy-causes/actions/workflows/check.yml)
 
-A jet is the spray of particles that a quark or a gluon turns into. CMS takes part of the uncertainty of its energy, the part that depends on the type of quark or gluon, from the difference between two simulation programs. A difference says how far two programs are apart, not why. **This project splits it into contributions that can each be tested.** AI agents look for causes in public CMS data. A new simulation or a measurement decides.
+When a quark or a gluon leaves a collision at the LHC, it turns into a spray of particles called a jet. The CMS experiment has to know how much of a jet's energy its detector measures. To see how well it knows this, CMS compares two simulation programs, Pythia and Herwig, and takes their difference as an uncertainty.
 
-| Read | Time |
-|---|---|
-| **[The proposal](PROPOSAL.pdf)**, two pages | 5 min |
-| **[The table, to click through](https://ijtihed.github.io/jet-energy-causes/)** (or open `page/index.html`) | 2 min |
-| **[The plan](PLAN.md)**: the realistic one for thirteen weeks, and the ambitious one | 5 min |
-| **[Verification](VERIFICATION.md)**: graphs, proofs, and how to repeat them | 5 min |
-| **[Why my number is not the one in use](COMPARISONS.md)**: old and new programs side by side | 3 min |
-| **[Evidence](EVIDENCE.md)**: every sentence of the proposal with what stands behind it | to look things up |
-| **[For your AI](AGENTS.md)**: what to run, what to attack, where the AI was wrong | 10 min |
+A difference says how far apart two programs are. It does not say why. **This project finds the reasons one by one, and tests each of them.** AI agents search. A new simulation or a measurement decides.
 
-## What a first version shows
-![Main figure](figures/fig_main.png)
+It is the demonstration for a [two-page project proposal](PROPOSAL.pdf) (HIP-2027-063, Agentic AI: jet physics at the LHC).
 
-Herwig 7 minus Pythia 8, mean jet response, relative to the jet opposite a Z boson, by the formula of CMS (arXiv:1607.03663). "In use" is Herwig++ 2.3 minus Pythia 6.4.
+## The goal
+**A table of causes that CMS can use.** For each type of jet it says what makes the programs differ, by how much, and which test shows it. Then a fault can be repaired, a wrong setting corrected, and an unknown particle rate measured.
 
-| Jets | In use | Herwig 7, Pythia 8 | What is inside |
+## What is new here
+1. **A simulation fault, found and confirmed.** In the public Herwig samples I tested, neutral kaons and a few other particles go through the detector simulation twice. I simulated the same events again with one setting changed, and the effect was gone. CMS had repaired this kind of double counting in 2022, and a change in 2023 opened it again. New is that it hits Herwig samples, and what it does to jet energy. ([case 2](cases/2_kaon/RESULT_C1B.md))
+2. **Most of an open rise accounted for.** A CMS thesis saw a rise in b jets and left the reason open. In my version of that analysis the fault accounts for 85 ± 6% of it. ([case 15](cases/15_thesis_question/RESULT.md))
+3. **One wrong line.** The CMS Herwig settings of 2016 make 1.41 ± 0.05 times the charged kaons that LEP measured in gluon jets. One line causes it, and with that line corrected the number is 1.09 ± 0.04. ([case 14](cases/14_strange_setting/RESULT.md))
+4. **The first version of the table.** 28 rows for b, c, gluon and light-quark jets, with all errors and correlations. Its two largest gluon parts passed a direct test. ([table](products/table_of_causes.csv), [cases 22](cases/22_swap/RESULT.md) and [23](cases/23_swap_quark/RESULT.md))
+5. **A way to use AI agents in which no AI has the last word.** Every cause needs a test with a rule that was written first. ([how it was checked](HOW_IT_WAS_CHECKED.md))
+
+![Main figure](figures/fig_three.png)
+*a: b jets with (orange) and without (white) the particles that are simulated twice. Circles are top pairs, squares are multijet events. b: the same jets, simulated with one setting off and on. c: what is inside the small gluon difference.*
+
+| Jets | In use at CMS | What I find | What is behind it |
 |---|---|---|---|
-| **b,** 300 to 500 GeV, multijet events | −0.49% | +2.80 ± 0.38% | **A simulation fault.** Some particles are simulated twice. After its estimated effect is taken out: −0.21 ± 0.35% |
-| **b,** 100 to 200 GeV, top pairs | −0.48% | +0.59 ± 0.15% | The same fault, +0.58 ± 0.04%. Under it three parts cancel |
-| **Gluon,** 100 to 200 GeV, top pairs | +1.11% | +0.12 ± 0.21% | **Parts cancel:** neutral kaons −0.50 ± 0.08, neutrons and hyperons +0.51 ± 0.10, other content +0.41 ± 0.06, in place of pions. Three small parts make −0.3 |
+| **b,** 300 to 500 GeV | −0.49% | +2.80 ± 0.38% | A fault. After its estimated effect is taken out, −0.21 ± 0.35% is left |
+| **Gluon,** 100 to 200 GeV | +1.11% | +0.12 ± 0.21% | Larger parts that partly cancel: neutral kaons −0.50 ± 0.08, neutrons and hyperons +0.51 ± 0.10, other content +0.41 ± 0.06 |
 
-One number is large because of a fault. In the other, by this decomposition, several parts partly cancel. Neither says how well the jet energy is known.
+Herwig 7 minus Pythia 8, mean jet response in public CMS simulation of 2016, by the [formula of CMS](https://arxiv.org/abs/1607.03663). The numbers in use come from older programs. [Why mine are different](COMPARISONS.md).
 
-- **The fault is still in the code.** Neutral kaons and a few other hadrons made more than 2.9 cm from the beam go through the detector simulation twice in Herwig samples. CMS developers repaired such double counting in 2022, a change in 2023 opened it again in the settings I tested, and an issue about it is open. In hand-made events I see it in releases 13_0, 14_0 and 15_0 ([case 2](cases/2_kaon/RESULT_C1C.md)). I have not looked into a Run 3 production sample. New here is that it hits Herwig samples, and what it does to the jet energy.
-- **It accounts for most of an open rise.** A CMS thesis found that the response of b jets rises in Herwig 7 with the distance the b hadron flies, and left the reason open. In my version of that analysis the fault makes 85 ± 6% of the rise ([case 15](cases/15_thesis_question/RESULT.md)).
-- **One wrong line** in the Herwig settings of 2016 makes 1.4 times the kaons measured at LEP ([case 14](cases/14_strange_setting/RESULT.md)).
-
-## What it could gain
-| Cause | Programs apart | Error of the measurement that exists, as jet energy |
-|---|---|---|
-| b jets: number of b baryons | 0.47% | 0.03%, from Z decays |
-| Gluon jets: neutral kaons | 0.50% | 0.07% with the precision of LEP. **LEP does not decide it:** with Herwig corrected both programs agree with LEP, and still differ in jets of 100 to 200 GeV |
-| Gluon jets: neutrons and hyperons | 0.51% | 0.09%, if known as well as protons. I found no measurement of neutrons in jets |
-
-**These are estimates, not reductions.** Half a percent would become about 0.1% where three things hold: the rate is measured, it is the same in LHC jets, and the detector responds as simulated. How far they hold is the research question. For kaons I rehearsed a first measurement in simulation, and the rehearsal [changed the plan twice](cases/21_kaon_rehearsal/RESULT.md): my first idea would have shown nothing, and for hard kaons, which matter most for gluon jets, I have no method yet that passes. ATLAS explained its own difference by baryons, and its flavour uncertainty became negligible (arXiv:2407.15627).
-
-![Plan](figures/fig_plan.png)
-
-The first eight weeks are useful even if the rest fails. [All steps, what could go wrong, and what could come after](PLAN.md).
-
-## Why you can trust it
-| Check | Outcome |
-|---|---|
-| The older programs, against the number in use at CMS | +1.99 ± 0.26% against +1.85% |
-| **Other files, another program,** 7.6 million events | eleven of eleven numbers agree, probability 0.90 ([case 20](cases/20_other_files/RESULT.md)) |
-| The same events simulated again, one setting changed | the fault is gone |
-| **The same events simulated again, one kind of particle exchanged** | gluon jets rich in them: 0.88 ± 0.09 (neutral kaons) and 1.01 ± 0.07 (neutrons and hyperons) of the predicted change. Ordinary quark jets: 1.04 ± 0.11 and 0.86 ± 0.14. All four agree with the table ([case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)) |
-| A second program for the table, no shared code, same sums | the same 280 values |
-| Model of the faulty code against real CMSSW | 360 of 360 cases, and proved in Lean 4 |
-| Everything recomputed from stored tables | 474 claims, 438 recalculated, 0 wrong. 51 tests pass, also in a clean container without network |
-| Changes hidden in 12 pairs of real samples by a random generator | an AI agent found 13 of 13, a program 11, one AI reading 6. Too few to rank them |
-
-Tests had a rule before the result. Some rules were amended, each with a note of what was known. The table itself and a few first looks had none, and are marked so. [What failed is listed too](EXPERIMENTS.md).
-
-## Run it
-Python with numpy is enough. No network, no CMSSW.
+## AI agents, look here
+You do not have to believe any of this. You can recompute it. Python with numpy is enough, without network, account or CMS software.
 ```
 pip install -r requirements.txt
-python -m jetscope check                 # recomputes the claims, the page and the evidence list, about a minute
-python -m jetscope.causes                # the table of causes with all errors
-python try_it/plant.py surprise          # hides a fault, or none, in 40,000 public jets. Can your AI find it? See try_it/
+python -m jetscope check
 ```
-[All other commands](VERIFICATION.md#run-everything), [how to use your own samples](DETAILS.md#your-own-samples).
+This is what was done, and where you can test it:
+
+| What was done | Result | Test it |
+|---|---|---|
+| **Rigorous recomputation.** One command recalculates the claims from stored tables, and checks the numbers in the texts and the source of every sentence of the proposal | 474 claims, 438 recalculated, 0 wrong. The other 36 name the file with their result | `python -m jetscope check` |
+| **Controlled experiments.** The same events through the CMS detector simulation again, with one thing changed | the fault is gone | [case 2](cases/2_kaon/RESULT_C1B.md) |
+| **Direct test of the fit.** One kind of particle exchanged in the same events. 1 is a perfect prediction | neutral kaons 0.88 ± 0.09 and 1.04 ± 0.11, neutrons and hyperons 1.01 ± 0.07 and 0.86 ± 0.14 (gluon jets, quark jets) | `python -m jetscope.swap` |
+| **Machine-checked proofs.** 25 theorems in Lean 4 about the fault and the logic of the method. No `sorry`, no added axiom, checked by a second program | all pass | [formal/](formal/README.md) |
+| **The proved model against real CMS code** | 360 of 360 cases agree | `python -m jetscope.handover` |
+| **A known answer.** The method applied to the older programs | +1.99 ± 0.26%, and CMS uses +1.85% | `python -m jetscope.older` |
+| **A second program** for the whole table, no shared code, same sums | the same 280 values | `python verify/second_implementation.py` |
+| **Other files, another program,** 7.6 million events | eleven of eleven numbers agree, probability 0.90 | `python verify/from_nanoaod.py` |
+| **A blind test.** A random generator hid 13 changes in 12 pairs of samples | the AI agent found 13, a program 11. Too few pairs to rank them | `python benchmark/small_test/marks.py` |
+| **Rules before results.** The limits of a test were written down before its result | failed and unclear tests are listed with the others | [all experiments](EXPERIMENTS.md) |
+| **Outside criticism.** Another AI assistant read and criticised the work four times. It recalculated both exchange tests from the stored jets and got the same values | every point is listed with what changed | [sections 7 to 9](HOW_IT_WAS_CHECKED.md) |
+
+**What this does not prove.** No physicist outside the project has read it yet. The agents that did the work are all Claude models. The commit times of the rules are my statement, because that history is not public. The table and a few first looks had no rule. Some rules were amended, and each change is marked.
+
+**Now try to break it.** [AGENTS.md](AGENTS.md) says where I would attack, which numbers are put in by hand, and where the AI was wrong. `python try_it/plant.py surprise` hides a fault, or none, in 40,000 public jets. See if you can find it ([try_it/](try_it/README.md)).
+
+## What comes next
+![Plan](figures/fig_plan.png)
+
+1. **Clean samples.** Find out which Run 3 Herwig samples have the double simulation.
+2. **A full table of causes,** with a direct test of every large part.
+3. **A first answer about kaons.** LEP cannot settle the half percent that they make in gluon jets. LHC data may. A rehearsal in simulation [changed my plan](cases/21_kaon_rehearsal/RESULT.md) and showed what works and what does not.
+
+The first eight weeks are useful even if the rest fails. **No uncertainty has become smaller yet.** What it could gain is an estimate: half a percent would become about 0.1% where the particle rate is measured, holds in LHC jets, and the detector responds as simulated. [The plan](PLAN.md) has a realistic version for thirteen weeks and an ambitious one.
 
 ## Limits
-Public simulation of 2016, one tune per program, central jets. The fault is taken out by calculation in the public samples; the same-events tests used other events, without pileup. "Other content" (+0.41) is still only a fit. These are means; with the median, as in the thesis, the first number is +1.41 ± 0.31%. An error of the calorimeter model that both programs share does not show. LEP gluon jets have 24 GeV. CMS files of 2018 give a larger gluon number than mine. They are closer to Herwig++ than to Herwig 7, how clearly depends on the error I assume for them ([numbers](COMPARISONS.md)). Only the group can say which one it is. No physicist outside the project has looked at it yet. Some of it may be known inside CMS. [The full list](DETAILS.md#limits).
+- Public simulation of 2016, one tune per program, central jets.
+- The fault is taken out by calculation. The tests with the same events used other events, without pileup.
+- "Other content" is still only a fit.
+- An error of the detector simulation that both programs share does not show.
+- These are means. With the median the b-jet number is +1.41 ± 0.31%.
+- CMS files of 2018 give a larger gluon number than mine. They look closer to Herwig++ than to Herwig 7 ([numbers](COMPARISONS.md)).
+- Some of this may be known inside CMS. [The full list](DETAILS.md#limits).
 
-## What is where
-| | |
+## Where to find what
+| Read | For |
 |---|---|
-| `jetscope/`, `verify/`, `tests/` | the programs, a second program, the tests |
+| **[PROPOSAL.pdf](PROPOSAL.pdf)** | the proposal, two pages |
+| **[The table, to click through](https://ijtihed.github.io/jet-energy-causes/)** (or open `page/index.html`) | every number and its parts |
+| [PLAN.md](PLAN.md) | the plan, step by step |
+| [VERIFICATION.md](VERIFICATION.md) | the checks in pictures, and [all commands](VERIFICATION.md#run-everything) |
+| [EVIDENCE.md](EVIDENCE.md) | every sentence of the proposal with its source |
+| [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md), [EXPERIMENTS.md](EXPERIMENTS.md) | the process, and every test with its verdict |
+| [DETAILS.md](DETAILS.md), [COMPARISONS.md](COMPARISONS.md), [DATA.md](DATA.md) | the long version, old against new programs, all datasets with DOI |
 | `cases/` | one folder per question, with rule, result and scripts |
-| `tables/`, `products/` | sums over events, and the finished table with its covariance |
-| `formal/` | the proofs in Lean 4 |
-| `benchmark/`, `try_it/` | the blind tests of the AI, and one for you |
-| [DETAILS.md](DETAILS.md), [COMPARISONS.md](COMPARISONS.md), [EXPERIMENTS.md](EXPERIMENTS.md), [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md), [DATA.md](DATA.md) | the long version, old against new programs, all tests, the process of checking, all datasets with DOI |
+| `jetscope/`, `tests/`, `verify/` | the package, its tests, and the second program. [Use it on your own samples](DETAILS.md#your-own-samples) |
+| `tables/`, `products/`, `formal/`, `benchmark/` | stored sums, the finished table, the proofs, the blind tests |
 
-I set the question and the rules of evidence. AI agents (Claude) wrote most of the code and did most of the searching. CMS Open Data are CC0; this is not a CMS result. Code: [MIT](LICENSE), with parts that follow CMSSW ([NOTICE](NOTICE)).
+I set the question and the rules of evidence. AI agents (Claude) wrote most of the code and did most of the searching. CMS Open Data are CC0, and this is not a CMS result. Code: [MIT](LICENSE), with parts that follow CMSSW ([NOTICE](NOTICE)).

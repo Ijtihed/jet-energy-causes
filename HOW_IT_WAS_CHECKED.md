@@ -32,7 +32,7 @@ The table of causes itself had no rule. It puts these results together, and its 
 | Check | Outcome |
 |---|---|
 | `python -m jetscope check`: recomputes the claims, compares the page and the CSV files with the tables, and looks up every "a ± b" in the texts | 474 claims, 438 recomputed, 0 wrong. The other 36 name the file with their result |
-| The evidence list of the proposal ([EVIDENCE.md](EVIDENCE.md)), part of the same command | every sentence of the proposal has an entry, 40 numbers compared with their claims |
+| The evidence list of the proposal ([EVIDENCE.md](EVIDENCE.md)), part of the same command | every sentence of the proposal has an entry, 17 numbers compared with their claims |
 | A second program for the whole table, written from the definitions, no shared code (`verify/second_implementation.py`) | 280 values, largest difference 0.00005%. Same sums as the first program |
 | A third program for the step before the sums: other files (NanoAOD), 7.6 million events (`verify/from_nanoaod.py`) | eleven of eleven numbers agree, chi-square 5.5, probability 0.90 |
 | Error bars: one program against itself, 240 random splits (`verify/calibration.py`) | value over error scatters with width 0.96 to 1.04, 4.3% beyond two errors (5% expected) |
@@ -134,7 +134,7 @@ The same AI assistant read the repository again. This time it took the stored nu
 | Nine sentences of the proposal were still too strong or unclear | Rewritten, among them "after its estimated effect is taken out" and "u, d, s together" |
 | A test that gives the truth back with a large error must not pass | The rule in the plan now asks that difference and error together stay below 5% ([PLAN.md](PLAN.md)) |
 
-**A fourth reading** followed the new test. The same AI assistant calculated the quark jets again from the stored numbers: 1.041 and 0.858, with errors of 0.114 and 0.140 (mine: 0.113 and 0.138). It proposed the plain average as one more check. It agrees: measured minus predicted −0.21 ± 0.56% and +0.17 ± 0.57%. Eight more sentences of the proposal were made exact, among them which particles are simulated twice, and that the first look at LHC data does not choose between the programs. Its advice was to stop here: a physicist's reading is worth more now than another simulation.
+**A fourth reading** followed the new test. The same AI assistant calculated the quark jets again from the stored numbers: 1.041 and 0.858, with errors of 0.114 and 0.140 (mine: 0.113 and 0.138). It proposed the plain average as one more check. It agrees: measured minus predicted −0.21 ± 0.56% and +0.17 ± 0.57%. Eight more sentences of the proposal were made exact, among them which particles are simulated twice, and that the first look at LHC data does not choose between the programs. Its advice was to stop here: a physicist's reading is worth more now than another simulation. After that the proposal was rewritten to be simpler and shorter. The sentences quoted in sections 6 to 9 are from earlier versions.
 
 ## 10. What nobody has checked
 - No physicist outside the project has looked at it. All agents are Claude models started from one account, so their agreement is not independent.
