@@ -1,4 +1,4 @@
-# H4. Result of the swap test: both parts are real effects of the predicted size
+# H4. Result of the swap test: both simulated response changes are consistent with the predicted sensitivities
 
 25 December 2026. Rule: [PREREG.md](PREREG.md), written before any event of this test existed. The analysis program was committed before any reconstructed jet existed. A note on two particles that were not exchanged was committed before the result was looked at ([NOTE_BEFORE_RESULT.md](NOTE_BEFORE_RESULT.md)).
 
@@ -28,11 +28,26 @@ The same 480 generated events went through the CMS detector simulation three tim
 - K0_L alone is 1.8 errors below 1, hyperons 1.5 errors above 1. Not enough to say that a slope is wrong.
 
 ## What it means
-The parts "neutral kaons in the place of pions" and "neutrons and hyperons" of the table are now more than a fit: if these particles are exchanged, the simulated response changes, by the predicted amount within about 10%. If the kaon part of the gluon row (-0.50%) were scaled by 0.88 it would be -0.44%. That is within the errors of the table, so I leave the table as it is.
+The parts "neutral kaons in the place of pions" and "neutrons and hyperons" of the table are now more than a fit: if these particles are exchanged, the simulated response changes, and the change agrees with the prediction within its errors of 7 to 9%. **That is not the same as "right within 10%":** the 95% intervals are 0.70 to 1.07 (K) and 0.86 to 1.16 (N). It is a test of how sensitive the response is to a kind of particle. It does not confirm the whole table. If the kaon part of the gluon row (-0.50%) were scaled by 0.88 it would be -0.44%. That is within the errors of the table, so I leave the table as it is.
 
 ## What it does not show
 - **Other content (+0.41% in the gluon row) was not exchanged.** It is a sum of many small terms and stays a fit.
-- **Only gluon jets of 100 to 200 GeV, from Pythia, without pileup.** Quark jets and Herwig jets were not tested.
+- **Only gluon jets of 100 to 200 GeV, from Pythia, without pileup.** Quark jets came later ([H5](../23_swap_quark/RESULT.md)). Herwig jets were not tested.
 - **The test uses the detector simulation of CMS, as the table does.** Whether Geant4 treats kaons and neutrons as nature does is another question.
 - **It says nothing about the amounts.** That Herwig has too many kaons is shown by LEP, not by this test.
-- Events were chosen for a large share of these particles, so it is a test of the slope, not a measurement in typical jets.
+- Events were chosen for a large share of these particles. What this means for ordinary gluon jets is calculated below.
+- **The exchange is artificial.** The momentum stays, so the energy changes a little with the mass. Neutral particles become charged, the total charge of the event is not kept, tracks bend and shower differently, and particles outside the jet are exchanged too. No change of the hadronisation in nature looks like this. It is a controlled change at the entrance of the detector.
+
+## Added after a reader had recalculated the result (25 December 2026, evening)
+The reader took the stored numbers of the jets, wrote a separate calculation and got the same values (0.881 ± 0.093 and 1.014 ± 0.074). Its further points, calculated here with `python -m jetscope.swap`. No rule, the result was known.
+
+| | K | N |
+|---|---|---|
+| Line that need not go through zero: A | 0.79 ± 0.13 | 0.88 ± 0.10 |
+| its value at zero share | +0.78 ± 0.68% | +1.36 ± 0.62% |
+| Weight of the jets with a share above 15% in A | 95% | 97% |
+| **Weighted back to ordinary gluon jets** | **0.85 ± 0.10** | **1.03 ± 0.08** |
+| Error of A from the errors of the slopes in the table, not included above | 0.02 | 0.02 |
+
+- **Free line.** Both values go down by about 0.1 and both agree with 1 within 1.7 errors. The value at zero share is 1.1 and 2.2 errors above zero. Without exchanged particles nothing should change, so the line through zero is the right one if particles outside the jet do not matter. Both arms are compared with the same base simulation, so a chance fluctuation there moves both in the same direction.
+- **Enriched jets.** 21% of all gluon jets of 100 to 200 GeV have a share of kaons above 15%, 24% for neutrons and hyperons (1,615 generated jets, before the choice of events). So these jets are not rare, the choice made them two times as frequent. All jets above 15% were in chosen events; the others count 7.7 times to make up for the events that were left out. In ordinary jets, too, about 90% of the weight comes from jets above 15%.

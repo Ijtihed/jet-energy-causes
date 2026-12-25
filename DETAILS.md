@@ -52,6 +52,7 @@ The tests that carry the result. **All of them, with those that failed or stayed
 | [20 Other files](cases/20_other_files/RESULT.md) | Is there a mistake between the public files and my sums? | No sign of one. Another format, another program: eleven of eleven numbers agree |
 | [21 Rehearsal](cases/21_kaon_rehearsal/RESULT.md) | Can LHC data decide the kaon question? | **Not with my first plan.** Four designs tried. The amount of kaons should be measurable; for the sharing the method itself is not shown to work |
 | [22 Particles exchanged](cases/22_swap/RESULT.md) | Are the parts "neutral kaons" and "neutrons and hyperons" real, or only a fit? | Real, in gluon jets from Pythia: 0.88 ± 0.09 and 1.01 ± 0.07 of the predicted change when the same events are simulated with these particles as pions. Other content was not tested |
+| [23 The same in quark jets](cases/23_swap_quark/RESULT.md) | Does it also hold in quark jets that nobody chose by content? | Yes, with larger errors: 1.04 ± 0.11 and 0.86 ± 0.14. These jets alone do not show agreement within 25% |
 | [19 Table of causes](cases/19_table_of_causes/RESULT.md) | All of it together | 28 rows, seven columns, one covariance |
 
 The others: [1 first budget](cases/1_budget/RESULT.md) (replaced), [6 a real difference without names](cases/6_blind_case/RESULT.md), [7 two settings files](cases/7_cold_read/RESULT.md), [8 b against light jets](cases/8_b_minus_light/RESULT.md).
@@ -61,7 +62,7 @@ I set the question and the rules of evidence. AI agents (Claude) wrote most of t
 
 | Found by an agent | What decided |
 |---|---|
-| The public Herwig multijet files store the parton list of the wrong event. An agent worked out the pattern and restored part of the events | Pythia files damaged in the same way: 0.2% wrong. For the real files I expect 3 to 4%. Later the true labels of top pairs |
+| The public Herwig multijet files store the parton list of the wrong event. An agent worked out the pattern and restored part of the events | Pythia files damaged in the same way: 0.2% wrong. For the real files I expect 3 to 4%. Later the stored partons of the hard process in top pairs ("true labels") |
 | Two samples with one label run different physics: a file read late changes the strong coupling. Two agents, each alone, in about six minutes | The program itself: 0.1244 instead of 0.118 |
 | Where the extra kaons come from: two settings in the history of Herwig that were changed apart | New events. The agent's own repair removed a third, correcting the other setting nearly all |
 | Not only kaons are copied. Seen by an agent that repeated the kaon test and was not told the result | The same events, one setting changed |
@@ -101,8 +102,9 @@ python -m jetscope.compare OUT/A OUT/B           # the split
 - **"About 810,000 quark-rich jets are enough for hard kaons."** This left out the error of the method itself, 69% in the rehearsal, and took the distance between the programs from pure jets (18%) instead of real mixtures (14%). A reader from outside found it. Withdrawn.
 
 ## Limits
-- Public simulation of 2016, one tune per program, |eta| < 1.3. The fault is taken out by calculation in these samples; the same-events tests used other events (the fault: b and c jets of 100 to 740 GeV; the exchange of particles: gluon jets of 100 to 200 GeV; both without pileup).
+- Public simulation of 2016, one tune per program, |eta| < 1.3. The fault is taken out by calculation in these samples; the same-events tests used other events (the fault: b and c jets of 100 to 740 GeV; the exchange of particles: gluon and u, d, s quark jets of 100 to 200 GeV; both without pileup).
 - "Other content" is a sum of small terms from a fit. No direct test covers it.
+- The test with exchanged particles shows that the simulated response is as sensitive to these particles as the table says, with errors of 7 to 9% in gluon jets and 11 to 14% in quark jets. It does not test the number of these particles, nor the table as a whole.
 - Mean response, as in the CMS formula. With the median, as in the thesis, the b-jet number is about half as large: +1.41 ± 0.31% instead of +2.80 ± 0.38%.
 - The multijet samples of Herwig run with a strong coupling of 0.1244, top pairs and Z + jet with 0.118. In a separate generation the higher value lowers gluon jets by 0.14 ± 0.07% and light jets by 0.18 ± 0.04%, and leaves b jets as they are ([test](cases/10_gluon_jets/RESULT_COUPLING.md)). This is not corrected in the multijet rows.
 - In multijet events the b jets include gluons that split into two b quarks. The number in use counts those as gluon jets; the definition CMS uses since Run 2, and the thesis, count them as b jets. Top pairs do not have this problem.

@@ -21,11 +21,11 @@ Herwig 7 minus Pythia 8, mean jet response, relative to the jet opposite a Z bos
 
 | Jets | In use | Herwig 7, Pythia 8 | What is inside |
 |---|---|---|---|
-| **b,** 300 to 500 GeV, multijet events | −0.49% | +2.80 ± 0.38% | **A simulation fault.** Some particles are simulated twice. Without it −0.21 ± 0.35% |
+| **b,** 300 to 500 GeV, multijet events | −0.49% | +2.80 ± 0.38% | **A simulation fault.** Some particles are simulated twice. After its estimated effect is taken out: −0.21 ± 0.35% |
 | **b,** 100 to 200 GeV, top pairs | −0.48% | +0.59 ± 0.15% | The same fault, +0.58 ± 0.04%. Under it three parts cancel |
 | **Gluon,** 100 to 200 GeV, top pairs | +1.11% | +0.12 ± 0.21% | **Parts cancel:** neutral kaons −0.50 ± 0.08, neutrons and hyperons +0.51 ± 0.10, other content +0.41 ± 0.06, in place of pions. Three small parts make −0.3 |
 
-One number is large because of a fault. One is small because differences cancel. Neither says how well the jet energy is known.
+One number is large because of a fault. In the other, by this decomposition, several parts partly cancel. Neither says how well the jet energy is known.
 
 - **The fault is still in the code.** Neutral kaons and a few other hadrons made more than 2.9 cm from the beam go through the detector simulation twice in Herwig samples. CMS developers repaired such double counting in 2022, a change in 2023 opened it again in the settings I tested, and an issue about it is open. In hand-made events I see it in releases 13_0, 14_0 and 15_0 ([case 2](cases/2_kaon/RESULT_C1C.md)). I have not looked into a Run 3 production sample. New here is that it hits Herwig samples, and what it does to the jet energy.
 - **It accounts for most of an open rise.** A CMS thesis found that the response of b jets rises in Herwig 7 with the distance the b hadron flies, and left the reason open. In my version of that analysis the fault makes 85 ± 6% of the rise ([case 15](cases/15_thesis_question/RESULT.md)).
@@ -50,10 +50,10 @@ The first eight weeks are useful even if the rest fails. [All steps, what could 
 | The older programs, against the number in use at CMS | +1.99 ± 0.26% against +1.85% |
 | **Other files, another program,** 7.6 million events | eleven of eleven numbers agree, probability 0.90 ([case 20](cases/20_other_files/RESULT.md)) |
 | The same events simulated again, one setting changed | the fault is gone |
-| **The same events simulated again, one kind of particle exchanged** | neutral kaons: 0.88 ± 0.09 of the predicted change. Neutrons and hyperons: 1.01 ± 0.07. So these two parts are effects, not only a fit ([case 22](cases/22_swap/RESULT.md)) |
+| **The same events simulated again, one kind of particle exchanged** | gluon jets rich in them: 0.88 ± 0.09 (neutral kaons) and 1.01 ± 0.07 (neutrons and hyperons) of the predicted change. Ordinary quark jets: 1.04 ± 0.11 and 0.86 ± 0.14. All four agree with the table ([case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)) |
 | A second program for the table, no shared code, same sums | the same 280 values |
 | Model of the faulty code against real CMSSW | 360 of 360 cases, and proved in Lean 4 |
-| Everything recomputed from stored tables | 447 claims, 411 recalculated, 0 wrong. 49 tests pass, also in a clean container without network |
+| Everything recomputed from stored tables | 470 claims, 434 recalculated, 0 wrong. 51 tests pass, also in a clean container without network |
 | Changes hidden in 12 pairs of real samples by a random generator | an AI agent found 13 of 13, a program 11, one AI reading 6. Too few to rank them |
 
 Tests had a rule before the result. Some rules were amended, each with a note of what was known. The table itself and a few first looks had none, and are marked so. [What failed is listed too](EXPERIMENTS.md).

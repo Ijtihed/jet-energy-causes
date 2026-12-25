@@ -1,0 +1,12 @@
+base   120 events, primary neutral kaons 2544, neutrons and hyperons 1858, charged pions 19003; generator, central and above 0.3 GeV: 872 and 589
+K      120 events, primary neutral kaons 1, neutrons and hyperons 1858, charged pions 21546; generator, central and above 0.3 GeV: 872 and 589
+N      120 events, primary neutral kaons 2544, neutrons and hyperons 0, charged pions 20861; generator, central and above 0.3 GeV: 872 and 589
+base   120 events, primary neutral kaons 2567, neutrons and hyperons 1863, charged pions 18748; generator, central and above 0.3 GeV: 840 and 576
+K      120 events, primary neutral kaons 0, neutrons and hyperons 1863, charged pions 21315; generator, central and above 0.3 GeV: 840 and 576
+N      120 events, primary neutral kaons 2567, neutrons and hyperons 0, charged pions 20611; generator, central and above 0.3 GeV: 840 and 576
+base   120 events, primary neutral kaons 2251, neutrons and hyperons 1669, charged pions 17567; generator, central and above 0.3 GeV: 756 and 501
+K      120 events, primary neutral kaons 0, neutrons and hyperons 1669, charged pions 19818; generator, central and above 0.3 GeV: 756 and 501
+N      120 events, primary neutral kaons 2251, neutrons and hyperons 0, charged pions 19236; generator, central and above 0.3 GeV: 756 and 501
+base   120 events, primary neutral kaons 2384, neutrons and hyperons 1749, charged pions 17978; generator, central and above 0.3 GeV: 821 and 502
+K      120 events, primary neutral kaons 0, neutrons and hyperons 1749, charged pions 20362; generator, central and above 0.3 GeV: 821 and 502
+N      120 events, primary neutral kaons 2384, neutrons and hyperons 0, charged pions 19727; generator, central and above 0.3 GeV: 821 and 502

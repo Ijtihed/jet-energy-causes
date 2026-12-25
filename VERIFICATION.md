@@ -30,16 +30,20 @@ A new program read 7.6 million events from files in another CMS format, NanoAOD.
 ## Are the parts right?
 ![Particles exchanged in the same events](figures/fig_swap.png)
 
-The parts of the table come from a fit: jets with more kaons have a lower response. A fit shows what goes together, not what causes what. So the same 480 events went through the CMS detector simulation three times: unchanged, with neutral kaons handed over as charged pions, and with neutrons and hyperons handed over as charged pions. The rule was written before the events existed.
+The parts of the table come from a fit: jets with more kaons have a lower response. A fit shows what goes together, not what causes what. So the same events went through the CMS detector simulation three times: unchanged, with neutral kaons handed over as charged pions, and with neutrons and hyperons handed over as charged pions. First 480 events with gluon jets rich in these particles, then 480 events with quark jets (u, d, s) that were not chosen by content. Each rule was written before its events existed.
 
-| Exchanged | Measured change over predicted change | Verdict |
-|---|---|---|
-| Neutral kaons | 0.88 ± 0.09 | confirmed |
-| Neutrons and hyperons | 1.01 ± 0.07 | confirmed |
+| Measured change over predicted change | Neutral kaons | Neutrons and hyperons | Verdict by the rule |
+|---|---|---|---|
+| **Gluon jets,** chosen for a large share | 0.88 ± 0.09 | 1.01 ± 0.07 | both confirmed |
+| **Quark jets,** not chosen by content | 1.04 ± 0.11 | 0.86 ± 0.14 | both confirmed |
+| Both together, calculated afterwards | 0.94 ± 0.07 | 0.98 ± 0.07 | no rule |
+| Gluon jets, line that need not go through zero | 0.79 ± 0.13 | 0.88 ± 0.10 | no rule |
+| Quark jets, line that need not go through zero | 1.08 ± 0.14 | 0.81 ± 0.16 | no rule |
+| Gluon jets, weighted back to ordinary ones | 0.85 ± 0.10 | 1.03 ± 0.08 | no rule |
 
-1 means that the table is right, 0 that the fit has nothing to do with these particles. Where the exchanged particles carry less than 1% of the jet, nothing changes: +0.53 ± 0.93% and +1.34 ± 0.83%. Most of the information comes from jets with a large share. Jets with a small share of kaons alone would not show it (0.30 ± 0.36).
+1 means that the table is right, 0 that the fit has nothing to do with these particles. **Agreement is not accuracy:** a second question, whether the 95% interval lies within 25% of 1, is not met by the quark jets alone (0.81 to 1.27 and 0.59 to 1.15). Where the exchanged particles carry less than 1% of the jet, nothing should change. Measured: +0.53 ± 0.93% and +1.34 ± 0.83% in gluon jets, −1.74 ± 0.88% and −0.27 ± 0.73% in quark jets. Nearly all of the information comes from jets with a share above 15%, also in ordinary jets.
 
-**Not tested:** other content (+0.41% in the gluon row), quark jets, Herwig jets, pileup, and whether Geant4 itself treats these particles as nature does. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md)
+**Not tested:** other content (+0.41% in the gluon row), b and c jets, Herwig jets, pileup, and whether Geant4 itself treats these particles as nature does. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)
 
 ## What is proved
 25 theorems in Lean 4 with Mathlib. The computer checks every step, none is left open (no `sorry`), and no axiom was added. A second checker, `leanchecker`, went through the compiled proofs again.

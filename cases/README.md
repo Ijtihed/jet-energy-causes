@@ -44,3 +44,4 @@ Taken from the commit history of the working project, 24 and 25 December 2026, w
 | H1_from_nanoaod | 25, 15:31 (560da35), changed 15:44 | 25, 16:09 (0fd4dfa) | [20_other_files](20_other_files/RESULT.md) |
 | H2_kaon_design | 25, 15:31 (560da35), changed 15:47, 15:52, 15:53 | 25, 16:09 (0fd4dfa) | [21_kaon_rehearsal](21_kaon_rehearsal/RESULT.md) |
 | H4_swap | 25, 17:03 (bd94d2a) | 25, 19:31 (cb1b3c4) | [22_swap](22_swap/RESULT.md) |
+| H5_swap_quark | 25, 19:48 (82177c1) | 25, 22:32 (5a8bb96) | [23_swap_quark](23_swap_quark/RESULT.md) |

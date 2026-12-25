@@ -226,16 +226,21 @@ def question():
 
 
 def exchanged():
-    figure, axes = plt.subplots(1, 2, figsize=(7.0, 2.7), sharey=True)
-    for x, (s, (name, _, _)), letter in zip(axes, swap.SWAPS.items(), "ab"):
+    kinds = [k for k in swap.PARTON if k in stored.table("swap")]
+    figure, axes = plt.subplots(len(kinds), 2, figsize=(7.0, .3 + 2.4 * len(kinds)), sharey=True, sharex=True, squeeze=False)
+    for x, (jets, (s, (name, _, _))), letter in zip(axes.flat, [(k, w) for k in kinds for w in swap.SWAPS.items()], "abcd"):
         x.spines[["top", "right"]].set_visible(False), x.tick_params(length=0, pad=3.5)
-        share, p, d, e, _ = np.array(swap.steps(s)).T
+        share, p, d, e, _ = np.array(swap.steps(s, jets)).T
         x.plot(share, p, color=ORANGE, lw=1.6, label="predicted by the table"), x.axhline(0, color=AXIS, lw=.8, zorder=0)
         x.errorbar(share, d, yerr=e, fmt="o", ms=5, color=BLUE, lw=1.2, label="measured, same events")
-        x.set_title(f"{letter}  {name.capitalize()} as pions"), x.set_xlabel("Their share of the jet momentum (%)")
-        x.text(.03, .77, "measured / predicted\n%.2f ± %.2f" % swap.result(s), transform=x.transAxes, va="top")
-    axes[0].set_ylabel("Change of the response (%)"), axes[1].legend(loc="lower right", frameon=False)
-    figure.tight_layout(w_pad=1.5)
+        x.set_title(f"{letter}  {jets.capitalize()} jets: {name}")
+        x.text(.03, .95, "measured / predicted\n%.2f ± %.2f" % swap.result(s, jets=jets), transform=x.transAxes, va="top")
+    for x in axes[-1]:
+        x.set_xlabel("Their share of the jet momentum (%)")
+    for x in axes[:, 0]:
+        x.set_ylabel("Change of the response (%)")
+    figure.legend(*axes[0, 1].get_legend_handles_labels(), loc="lower center", ncol=2, frameon=False)
+    figure.tight_layout(w_pad=1.5, rect=(0, .05, 1, 1))
     save(figure, "fig_swap")
 
 

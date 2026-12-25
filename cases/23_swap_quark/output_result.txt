@@ -1,0 +1,23 @@
+548 of 549 quark jets of 100 to 200 GeV in 479 events have a partner in all three arms
+
+K: A = 1.041 +- 0.113   CONFIRMED      mean share 10.3%, mean change of the response +2.50 +- 0.61%, predicted +2.71%, scatter of D 0.142
+   95% interval 0.81 to 1.27   not shown within 25%
+   with H4 (0.88 +- 0.09): 0.942 +- 0.070, 95% interval 0.80 to 1.08, chi-square of the two 1.2
+   check c, share below 1%: mean change -1.74 +- 0.88% (253 jets)
+   free intercept: A = 1.085 +- 0.140, intercept -0.44 +- 0.68%
+   error of A from the slopes of the table: 0.011
+   share below 15%: A = 1.716 +- 0.462 (426 jets, 5% of the weight)
+   share above 15%: A = 1.002 +- 0.115 (122 jets, 95% of the weight)
+   slopes of multijet events: A = 1.262 +- 0.136
+
+N: A = 0.858 +- 0.138   CONFIRMED      mean share 7.0%, mean change of the response +2.17 +- 0.60%, predicted +2.00%, scatter of D 0.140
+   95% interval 0.59 to 1.15   not shown within 25%
+   with H4 (1.01 +- 0.07): 0.979 +- 0.066, 95% interval 0.85 to 1.11, chi-square of the two 1.0
+   check c, share below 1%: mean change -0.27 +- 0.73% (356 jets)
+   free intercept: A = 0.810 +- 0.155, intercept +0.55 +- 0.62%
+   error of A from the slopes of the table: 0.009
+   share below 15%: A = 1.814 +- 0.594 (458 jets, 3% of the weight)
+   share above 15%: A = 0.825 +- 0.140 (90 jets, 97% of the weight)
+   slopes of multijet events: A = 1.070 +- 0.172
+K, kinds apart: K0_L 1.05 +- 0.21, K0_S 1.03 +- 0.14
+N, kinds apart: neutrons 0.83 +- 0.17, hyperons 0.94 +- 0.33

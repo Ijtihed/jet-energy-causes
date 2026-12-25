@@ -25,7 +25,7 @@ A goes with B, C goes with D, and E goes with F. **The change from Herwig++ to H
 | Simulated year | 2012, 8 TeV | 2015, 13 TeV | 2016, 13 TeV | 2016, 13 TeV, final version | 2016 to 2018, 13 TeV, final version |
 | Jets | R = 0.5 | R = 0.4 | R = 0.4 | R = 0.4 | R = 0.4 |
 | Quantity | mean response; the paper defines it relative to the jet opposite a Z boson | mean | fitted corrections; not stated in the files | mean | **median,** fitted curves |
-| What counts as a gluon jet | older parton label of CMS ("physics definition") | nearest parton of the hard event | parton label of CMS, by the thesis | true label from the hard event, top pairs. E2: repaired label, multijet | parton label of CMS |
+| What counts as a gluon jet | older parton label of CMS ("physics definition") | nearest parton of the hard event | parton label of CMS, by the thesis | parton of the hard process, as stored by the program (called "true label" here), top pairs. E2: repaired label, multijet | parton label of CMS |
 | Events | multijet, Z + jet | multijet | not stated in the files | top pairs | multijet, top pairs, Z + jet |
 | Errors | not public | statistical | not public; V10 and V15 differ by up to 0.4 | statistical | bands in the figure, not read |
 

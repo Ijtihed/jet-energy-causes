@@ -33,6 +33,23 @@ class Swap(unittest.TestCase):
 
     def test_prediction_is_the_table(self):
         np.testing.assert_allclose(swap.predicted(), [.337, .264, .377, .242])
+        np.testing.assert_allclose(swap.predicted(jets="quark"), [.292, .236, .337, .219])
+
+    def test_free_line_is_the_textbook_one(self):
+        for s in swap.SWAPS:
+            for jets in swap.PARTON:
+                p, d, _ = swap.columns(s, jets=jets)
+                slope, zero = np.polyfit(p, d, 1)
+                self.assertAlmostEqual(swap.free(s, jets)[0][0], slope)
+                self.assertAlmostEqual(swap.free(s, jets)[1][0], 100 * zero)
+
+    def test_both_kinds_of_jets_together(self):
+        for s in swap.SWAPS:
+            (a, ea), (b, eb), (m, e, c) = swap.result(s), swap.result(s, jets="quark"), swap.both(s)
+            x = np.linalg.lstsq(np.array([[1 / ea], [1 / eb]]), np.array([a / ea, b / eb]), rcond=None)[0][0]
+            self.assertAlmostEqual(m, x)
+            self.assertAlmostEqual(c, ((a - m) / ea) ** 2 + ((b - m) / eb) ** 2)
+            self.assertLess(e, min(ea, eb))
 
 
 if __name__ == "__main__":

@@ -104,10 +104,8 @@ def value(path):
         if a[1:2] == ["error"]:          # 'files2018 herwig7 error 1.0': the chi-square with another assumed error of the files
             return comparisons.chi2(a[0], float(a[2]))[0], 0.0
         return comparisons.pairs()[a[0]][int(a[1])] if a[1:] else (comparisons.chi2(a[0])[0], 0.0)
-    if name == "swap":                   # 'swap K', 'swap K high', 'swap N all gl', 'swap untouched K', 'swap jets'
-        if a[0] == "jets":
-            return len(stored.table("swap")["jets"]), 0.0
-        return swap.untouched(a[1]) if a[0] == "untouched" else swap.result(*a)
+    if name == "swap":                   # 'swap K', 'swap K high', 'swap free K', 'swap quark N', 'swap jets'
+        return swap.value(a)
     if name == "slope":
         return stored.far_kaon_slope(a[0])
     if name == "b_baryons":
