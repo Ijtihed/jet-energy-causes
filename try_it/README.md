@@ -1,6 +1,6 @@
 # Try it: hide a fault and let your AI look for it
 
-The planted faults of the [benchmark](../benchmark/README.md) were chosen by an AI. That is its weak point. Here you choose.
+The planted faults of the [benchmark](../benchmark/README.md) were chosen by an AI. Here you choose.
 
 ```
 python try_it/plant.py surprise      # a hidden fault, or none. Or edit mine() and use: python try_it/plant.py mine

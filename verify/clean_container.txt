@@ -1,4 +1,4 @@
-The checks of this repository in a clean container, 2026-12-25 23:41 EET
+The checks of this repository in a clean container, 2026-12-26 08:06 EET
 Image: library/python:3.13-slim, linux/amd64, sha256:493c6c74ffc9a9c235ac232846b1fef2820e08dcdf3ac3218b31a9ca074ff66d
 Started with bubblewrap in place of Docker: own file system, no network, numpy from a wheel file. Last lines of each output.
 
@@ -8,26 +8,24 @@ numpy 2.5.5
 $ python -m jetscope check
   ok   SWAPQ_N_AVERAGE        stated +0.174 +- 0.571   recomputed +0.174 +- 0.571   same events, neutrons and hyperons handed to the detector simulation as charged pions, u, d, s quark jets of 100 to 200 GeV: mean change of the response, me
   ok   table of causes: 28 rows recomputed and compared with the page and with products/table_of_causes.csv, 0 wrong
-  ok   README.md: 5 numbers of the form a ± b, 0 that are not a number of this project
-  ok   AGENTS.md: 15 numbers of the form a ± b, 0 that are not a number of this project
-  ok   PROPOSAL.md: 10 numbers of the form a ± b, 0 that are not a number of this project
+  ok   README.md: 7 numbers of the form a ± b, 0 that are not a number of this project
+  ok   AGENTS.md: 11 numbers of the form a ± b, 0 that are not a number of this project
+  ok   REVIEW_LOG.md: 16 numbers of the form a ± b, 0 that are not a number of this project
+  ok   PROPOSAL.md: 12 numbers of the form a ± b, 0 that are not a number of this project
   ok   PLAN.md: 4 numbers of the form a ± b, 0 that are not a number of this project
   ok   VERIFICATION.md: 21 numbers of the form a ± b, 0 that are not a number of this project
   ok   DETAILS.md: 38 numbers of the form a ± b, 0 that are not a number of this project
   ok   COMPARISONS.md: 11 numbers of the form a ± b, 0 that are not a number of this project
-  ok   HOW_IT_WAS_CHECKED.md: 16 numbers of the form a ± b, 0 that are not a number of this project
+  ok   HOW_IT_WAS_CHECKED.md: 1 numbers of the form a ± b, 0 that are not a number of this project
   ok   page/index.html: 4 numbers of the form a ± b, 0 that are not a number of this project
-  ok   evidence for PROPOSAL.md: 53 entries for 76 sentences and table cells, 11 numbers compared with the claims, 0 problems
+  ok   evidence for PROPOSAL.md: 53 entries for 87 sentences and table cells, 12 numbers compared with the claims, 0 problems
 
 474 claims, 438 recomputed, 0 wrong
 exit status 0
 
 $ python -m unittest discover tests
-Ran 51 tests in 92.281s
-
+Ran 51 tests in 11 files, run at the same time
 OK
-361 decay trees: transcription, model and theorems disagree in 0
-360 outcomes of real CMSSW (9 versions of the code): model wrong in 0
 exit status 0
 
 $ python verify/second_implementation.py

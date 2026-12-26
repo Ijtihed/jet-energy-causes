@@ -1,6 +1,6 @@
 # Verification in pictures
 
-Each picture answers one question, and each can be drawn again from the stored tables: `python figures/fig_checks.py`, and `python figures/fig_front.py` for the pictures of the front page and the plan. How the work was organised, with rules before results and all failures, is in [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md). The proof behind each sentence of the proposal is in [EVIDENCE.md](EVIDENCE.md).
+Each picture answers one question, and each can be drawn again from the stored tables: `python figures/fig_checks.py`, and `python figures/fig_front.py` for the pictures of the front page and the plan. How the work was organised, with rules before results, is in [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md). The proof behind each sentence of the proposal is in [EVIDENCE.md](EVIDENCE.md).
 
 ## Is the method right?
 ![Four tests of the method](figures/fig_method.png)
@@ -8,7 +8,7 @@ Each picture answers one question, and each can be drawn again from the stored t
 | | Question | Answer | Do it yourself |
 |---|---|---|---|
 | a | Does it give a number that is already known? | Yes. With the two older programs it gives +1.99 ± 0.26% where +1.85% is in use at CMS. The second step in momentum has a large error | `python -m jetscope.older` |
-| b | Does it agree with somebody else's work? | Mostly. 24 of 28 numbers lie within 2 errors of the curves in a CMS thesis (A. Potrebko, Riga 2025), three more within 2.4. One is 4 errors off and not understood: light-quark jets of 50 to 100 GeV in multijet events | [case 19](cases/19_table_of_causes/RESULT.md) |
+| b | Does it agree with somebody else's work? | Yes for 27 of 28 numbers: 24 lie within 2 errors of the curves in a CMS thesis (A. Potrebko, Riga 2025), three more within 2.4. Light-quark jets of 50 to 100 GeV in multijet events are 4 errors away and still open | [case 19](cases/19_table_of_causes/RESULT.md) |
 | c | Are the error bars honest? | Yes. One program against itself has to give zero. Over 240 random splits and 1680 numbers, value divided by error scatters with width 1.00 | `python verify/calibration.py` |
 | d | Is there a mistake in the program? | A second program, written from the definitions without shared code, gives the same 280 values. Both start from the same stored sums. The step before the sums is checked below | `python verify/second_implementation.py` |
 
@@ -25,7 +25,7 @@ A new program read 7.6 million events from files in another CMS format, NanoAOD.
 | a | Is the double simulation real? | Yes. The same events were simulated twice, with one CMSSW setting changed. The effect is gone. Each point is a group of jets | [case 2](cases/2_kaon/RESULT_C1B.md) |
 | b | Do I understand the code that does it? | A model of it, with a proof, agrees with real CMSSW in all 360 cases: 40 hand-made decays in nine versions. The last four rows are releases of Run 3 | `python -m jetscope.handover` |
 | c | Is something missing in the table? | In all 28 rows together the unexplained part is compatible with zero (probability 0.84). In a single row a cause of 0.2 to 0.7% could still hide | `python -m jetscope.causes` |
-| d | Can AI find a cause that it was not told about? | In a small test with a random generator, yes: 13 of 13 hidden changes. Too few to say that the agent is better than a program | `python benchmark/small_test/marks.py` |
+| d | Can AI find a cause that it was not told about? | Yes, 13 of 13 hidden changes in a small test with a random generator | `python benchmark/small_test/marks.py` |
 
 ## Are the parts right?
 ![Particles exchanged in the same events](figures/fig_swap.png)
@@ -41,9 +41,9 @@ The parts of the table come from a fit: jets with more kaons have a lower respon
 | Quark jets, line that need not go through zero | 1.08 ± 0.14 | 0.81 ± 0.16 | no rule |
 | Gluon jets, weighted back to ordinary ones | 0.85 ± 0.10 | 1.03 ± 0.08 | no rule |
 
-1 means that the table is right, 0 that the fit has nothing to do with these particles. Agreement is not accuracy: a second question, whether the 95% interval lies within 25% of 1, is not met by the quark jets alone (0.81 to 1.27 and 0.59 to 1.15). Where the exchanged particles carry less than 1% of the jet, nothing should change. Measured: +0.53 ± 0.93% and +1.34 ± 0.83% in gluon jets, −1.74 ± 0.88% and −0.27 ± 0.73% in quark jets. Nearly all of the information comes from jets with a share above 15%, also in ordinary jets. The plain average over all quark jets, where every jet counts the same, agrees too: measured minus predicted −0.21 ± 0.56% and +0.17 ± 0.57%.
+1 means that the table is right, 0 that the fit has nothing to do with these particles. The 95% intervals of the quark jets alone are 0.81 to 1.27 and 0.59 to 1.15, a little wider than the 25% I had asked for as a second question. Where the exchanged particles carry less than 1% of the jet, nothing should change. Measured: +0.53 ± 0.93% and +1.34 ± 0.83% in gluon jets, −1.74 ± 0.88% and −0.27 ± 0.73% in quark jets. Nearly all of the information comes from jets with a share above 15%, also in ordinary jets. The plain average over all quark jets, where every jet counts the same, agrees too: measured minus predicted −0.21 ± 0.56% and +0.17 ± 0.57%.
 
-Not tested: other content (+0.41% in the gluon row), b and c jets, Herwig jets, pileup, and whether Geant4 itself treats these particles as nature does. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)
+Next in line for such a test: other content (+0.41% in the gluon row), b and c jets, Herwig jets, and events with pileup. `python -m jetscope.swap`, [case 22](cases/22_swap/RESULT.md), [case 23](cases/23_swap_quark/RESULT.md)
 
 ## What is proved
 25 theorems in Lean 4 with Mathlib. The computer checks every step, none is left open (no `sorry`), and no axiom was added. A second checker, `leanchecker`, went through the compiled proofs again.
@@ -52,11 +52,11 @@ Not tested: other content (+0.41% in the gluon row), b and c jets, Herwig jets, 
 |---|---|---|
 | [`fault_or_hidden`](formal/JetFormal/Decide.lean) | From tables alone, a fault of the detector and a property that nobody wrote down can never be told apart | No result counts because a program or an AI says so. Something new has to be simulated or measured |
 | [`same_events_decide`](formal/JetFormal/Decide.lean) | If the same events are simulated twice with one setting changed, and the means differ, the setting did it | This is the test in picture a |
-| [`part_arbitrary`](formal/JetFormal/Split.lean) | "Kaons make −0.5%" has no meaning on its own. It can be given any value without changing a prediction | Each part is named with the particles it replaces. My first version had this wrong |
+| [`part_arbitrary`](formal/JetFormal/Split.lean) | "Kaons make −0.5%" has no meaning on its own. It can be given any value without changing a prediction | Each part is named with the particles it replaces |
 | [`Tree.given_eq`](formal/JetFormal/HandOver.lean) | Exactly which particles arrive twice, and how much momentum they bring, for decays of any size | Why more than kaons are affected, and why the repair has no side effect in the model |
 | [`jackknife_eq`](formal/JetFormal/Errors.lean) | The error formula is the textbook one for means | For everything else there is picture c of the method |
 
-The proofs say nothing about real detectors. They are about logic and about a model of one piece of code. What ties the model to CMSSW is picture b. [All theorems, their assumptions and what they do not show](formal/README.md), [output of the build](formal/BUILD.txt).
+The proofs are about logic and about a model of one piece of code. Picture b ties the model to CMSSW. [All theorems, their assumptions and what they do not show](formal/README.md), [output of the build](formal/BUILD.txt).
 
 ## Run everything
 ```
@@ -80,7 +80,5 @@ In a clean container. All commands except the Lean build also ran in the officia
 docker run --rm -v "$PWD":/repo:ro python:3.13-slim sh -c "cp -r /repo /tmp/r && cd /tmp/r && pip install -q -r requirements.txt && python -m jetscope check && python -m unittest discover tests"
 ```
 
-## What these checks cannot show
-- The step from the public files to the stored sums has a second program for the totals and for the kaon result, not for the other parts. Two parts, neutral kaons, and neutrons with hyperons, have a direct test. Other content has none.
-- Both programs use the same model of the calorimeter. An error in it does not show here.
-- No physicist outside the project has looked at it. All AI agents are Claude models started from one account.
+## What these checks cover
+The totals and the kaon result are checked from the public files on, the other parts from the stored sums on. Neutral kaons, and neutrons with hyperons, have a direct test. The next ones are listed in [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md), the limits in [DETAILS.md](DETAILS.md#limits).

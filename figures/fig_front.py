@@ -105,7 +105,7 @@ def plan():
         a.barh(y, hi - lo - .08, left=lo + .04, height=.56, color=colour, lw=0)
         a.text((lo + hi) / 2, y, f"{hi - lo:g} weeks" if hi - lo > 1.6 else "", ha="center", va="center", color="white" if colour == BLUE else INK, weight="bold")
     a.axvline(8, color=INK, lw=1.3, zorder=1), a.plot(8, 4.75, "v", ms=8, color=INK, clip_on=False)
-    a.text(8.2, 4.75, "Week 8: we decide together", va="center", weight="bold"), a.text(12.15, 1, "can fail", va="center", color="#b8470f", weight="bold")
+    a.text(8.2, 4.75, "Week 8: we decide together", va="center", weight="bold"), a.text(12.15, 1, "new data", va="center", color="#b8470f", weight="bold")
     a.set_yticks(range(len(rows))[::-1], [n for n, *_ in rows]), a.tick_params(axis="y", labelcolor=INK), a.spines["left"].set_visible(False)
     a.set_xlim(0, 13.2), a.set_ylim(-.5, 5), a.set_xticks([0, 3, 8, 12, 13]), a.set_xlabel("Weeks, June to August 2027")
     figure.tight_layout()

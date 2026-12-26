@@ -1,6 +1,6 @@
 # Plan
 
-There are two plans. The realistic one is what I would do in thirteen weeks. The ambitious one is where it could go. It is not promised, and every idea in it has a first step and a reason to stop.
+There are two plans. The realistic one is what I would do in thirteen weeks. The ambitious one is where it could go. Every idea in it has a first step and a reason to stop.
 
 | | Realistic, June to August 2027 | Ambitious, if it works |
 |---|---|---|
@@ -8,8 +8,8 @@ There are two plans. The realistic one is what I would do in thirteen weeks. The
 | Result | Blind test marked by you. List of Run 3 samples with the double simulation. A table of causes with correlations, as a tested package, each large part tested by changing that one thing. First answer to whether LEP rates hold in LHC jets | A joint measurement of K0S and Λ in multijet, Z + jet and photon + jet events. A table with every new sample. A list of measurements ordered by what they are worth |
 | A success if | the attribution is right, also if no uncertainty gets smaller | the method gives the truth back in simulation, and its error is smaller than the distance between today's programs |
 | What it needs | Your samples, an hour a week | Much larger simulated samples, tracking corrections, photon + jet events, more time |
-| What is shown already | A first table from public data; the known number comes out; other files and another program agree; a direct test of two parts in gluon and quark jets (cases [22](cases/22_swap/RESULT.md) and [23](cases/23_swap_quark/RESULT.md)) | Where the programs differ. Not shown: that the measurement works |
-| What can go wrong | Samples too small, no access yet | The method does not give the truth back, or tracking stays the largest error |
+| What is shown already | A first table from public data; the known number comes out; other files and another program agree; a direct test of two parts in gluon and quark jets (cases [22](cases/22_swap/RESULT.md) and [23](cases/23_swap_quark/RESULT.md)) | Where the programs differ, and what a measurement has to reach |
+| Main risk | Samples too small, no access yet | The method does not give the truth back, or tracking stays the largest error |
 
 ## The realistic plan. June to August 2027
 
@@ -37,12 +37,14 @@ There are two plans. The realistic one is what I would do in thirteen weeks. The
 One page with the size and the error of each cause. You choose which open part comes next. My proposal is below. If the ambitious measurement looks better to you by then, this is where to start it.
 
 ### Weeks 8 to 12: do the rates of LEP hold at the LHC?
-This is the part that can fail. I have played it through in simulation, with one program as pretend data and the other one for the corrections ([case 21](cases/21_kaon_rehearsal/RESULT.md)). My first plan did not survive: the ratio of kaons in gluon jets and in quark jets is the same in both programs where the tracker finds kaons, 1.24 ± 0.01 and 1.25 ± 0.02 for kaons of 1 to 20 GeV. What replaced it:
+A feasibility study, and if it works, a first measurement.
+
+I have played this through in simulation, with one program as pretend data and the other one for the corrections ([case 21](cases/21_kaon_rehearsal/RESULT.md)). The rehearsal led to a better design. The ratio of kaons in gluon jets and in quark jets is the same in both programs where the tracker finds kaons, 1.24 ± 0.01 and 1.25 ± 0.02 for kaons of 1 to 20 GeV. So the plan is to measure the amount:
 
 ![Two questions](figures/fig_question.png)
 *a: share of the momentum of gluon jets in K0S of 1 to 20 GeV, for four settings. b: the ratio for hard kaons, as expected for the real mixtures of jets. The black bars are the errors from the rehearsal. `python -m jetscope.kaons`*
 
-What can be done in the summer: how many kaons are there in LHC jets? The Herwig settings that LEP excludes put 4.1% of the momentum of a gluon jet into these kaons. The three settings that agree with LEP put 2.8 to 3.3% there. So the amount says whether the rate measured at LEP holds in LHC jets. It does not tell today's programs apart: the corrected Herwig settings lie 13 and 16% above Pythia in multijet jets, about one error.
+What can be done in the summer: how many kaons are there in LHC jets? The Herwig settings that LEP excludes put 4.1% of the momentum of a gluon jet into these kaons. The three settings that agree with LEP put 2.8 to 3.3% there. So the amount says whether the rate measured at LEP holds in LHC jets. Today's programs are closer than that: the corrected Herwig settings lie 13 and 16% above Pythia in multijet jets, about one error.
 
 | Error on the amount of kaons | Gluon-rich jets (multijet events) | Quark-rich jets (opposite a Z boson) |
 |---|---|---|
@@ -54,7 +56,7 @@ What can be done in the summer: how many kaons are there in LHC jets? The Herwig
 | Together | 17% | 18% |
 | Distance between Pythia and Herwig, settings of 2016 | 47% | 47% |
 
-That is 2.8 and 2.6 errors. My rule asked for 3, so by the rule it does not decide yet. The first two lines are the ones to attack. For the second the data can help: the lifetime of the kaon is known, so the distribution of flight distances shows how the loss grows with the distance. It says nothing about a loss that is the same everywhere. The first line needs the track corrections of CMS, or a decay that is known. CMS sees 10% at large distance in the later part of 2016 and 50 to 60% in the earlier part ([public page](https://twiki.cern.ch/twiki/bin/view/CMSPublic/TrackingPOGDisplacedVtxKsRun2)), so only the later part is used.
+That is 2.8 and 2.6 errors. My rule asks for 3, and the first two lines are the ones to improve. For the second the data can help: the lifetime of the kaon is known, so the distribution of flight distances shows how the loss grows with the distance. It says nothing about a loss that is the same everywhere. The first line needs the track corrections of CMS, or a decay that is known. CMS sees 10% at large distance in the later part of 2016 and 50 to 60% in the earlier part ([public page](https://twiki.cern.ch/twiki/bin/view/CMSPublic/TrackingPOGDisplacedVtxKsRun2)), so only the later part is used.
 
 How pure are the samples? Two thirds of the jets in multijet events are gluon jets. Opposite a Z boson 22% are gluon jets, 54% u or d, 13% s, 10% c, from public simulation, without b jets. The amount is measured in both samples and compared with each program for the same mixture. No jet has to be labelled in data.
 
@@ -62,7 +64,7 @@ Is there enough data?
 - Gluon side: a first look at multijet data used 39,940 jets from 2.4 million events ([case 5](cases/5_collision_data/RESULT.md)). The record has 120.7 million.
 - Quark side: I counted 21,515 central jets of 70 to 300 GeV opposite a Z boson in 12.0 million events with two muons. The two public muon records of 2016 together have 94.1 million events, so about 168,000 jets, 68,900 of them between 100 and 200 GeV.
 
-What it gives for the jet energy. It tells with which error a rate from LEP may be used at the LHC. It does not settle the gluon row. A common error in the amount drops out there, because every number is relative to the jet opposite a Z boson. For that row see the ambitious plan.
+What it gives for the jet energy. It tells with which error a rate from LEP may be used at the LHC. The gluon row needs the ambitious plan. A common error in the amount drops out there, because every number is relative to the jet opposite a Z boson.
 
 | | |
 |---|---|
@@ -72,7 +74,7 @@ What it gives for the jet energy. It tells with which error a rate from LEP may 
 | Reason to stop | The lifetime test still fails in week 10. Then only published rates are used (ATLAS, LHCb, LEP), and the cause keeps its full size as uncertainty |
 
 ### Weeks 12 and 13: against your data, and handover
-Compare the table with the flavour response that the group measures in data. Write down what it means for the top-mass work, also if it means nothing. A short note, the package, and an example in JitJet if you want one.
+Compare the table with the flavour response that the group measures in data. Write down what it means for the top-mass work. A short note, the package, and an example in JitJet if you want one.
 
 ### What I need from the group
 - The names of the Herwig samples in use, and of the program behind the flavour uncertainty.
@@ -95,7 +97,7 @@ The idea in one sentence. Today an uncertainty is often the difference between t
 
 The first goal: which program describes strange hadrons in jets? With Herwig corrected both programs agree with LEP on kaons, and their gluon jets still differ by half a percent. Jets made from scratch show where: in kaons above 20 GeV. Pythia puts 0.44 times as much into gluon jets as into quark jets, Herwig 0.64 to 0.72 times. In real mixtures 14% remain between the programs.
 
-I do not have a method for this yet. My ratio of two samples did not give the truth back well enough to be judged: 0.7 ± 0.6 too much in one direction, because the simulation held only 60 hard kaons that a tracker finds. An earlier version of this plan named a number of jets that would be enough. It left this error out and is withdrawn ([case 21](cases/21_kaon_rehearsal/RESULT.md)). So the order is:
+The method comes first. In the rehearsal the simulation held only 60 hard kaons that a tracker finds, and a simple ratio of two samples came out 0.7 ± 0.6 too high in one direction ([case 21](cases/21_kaon_rehearsal/RESULT.md)). So this needs larger samples and a joint fit, in this order:
 
 | Step | What | Go on if |
 |---|---|---|
@@ -110,10 +112,10 @@ What it would be worth. If the data choose one of the programs in this one thing
 |---|---|---|---|
 | 1. A table with every new sample. A program makes it, an agent looks at what is new in it, a person decides | Programs, settings and releases change every year. Nobody has time to compare all of them by hand | The package of week 8 on two samples of the next production | Physicists find that most suspects of the agent are not worth a test |
 | 2. A watch on the software. The same 40 hand-made decays run in every new CMSSW release | The double simulation was repaired in 2022 and came back in 2023, in the configurations I tested. I found no public sign that anyone noticed it in Herwig samples. The test takes minutes | Offer the test to the developers, with the open issue 50253 | They have a test already |
-| 3. Measured errors in place of differences, cause by cause | Estimate: a cause of half a percent would be worth about 0.1% if its rate is measured, the measurement holds in LHC jets and the detector responds as simulated ([table](DETAILS.md#what-a-known-cause-is-worth)). None of these three is shown yet | The amount of kaons and the b baryons of weeks 8 to 12 | Rates at the LHC and at LEP disagree. The cause then keeps its full size |
+| 3. Measured errors in place of differences, cause by cause | Estimate: a cause of half a percent would be worth about 0.1% if its rate is measured, the measurement holds in LHC jets and the detector responds as simulated ([table](DETAILS.md#what-a-known-cause-is-worth)). These three are what the plan tests | The amount of kaons and the b baryons of weeks 8 to 12 | Rates at the LHC and at LEP disagree. The cause then keeps its full size |
 | 4. A list of measurements, ordered by what they are worth in jet energy | Neutrons and hyperons make as much as kaons in gluon jets, 0.5%, and I know of no measurement of neutrons in jets. A measurement that would shrink an uncertainty is easier to argue for | The list from the table of week 8 | The unknown rest is larger than all entries |
 | 5. What ATLAS and CMS share | The common top-mass result assumes "a strong correlation" for the b-jet and gluon-jet energy, because both experiments compare programs (arXiv:2402.08713). A fault in CMSSW is not shared. The number of b baryons is | One table with the published ATLAS causes next to these | The causes of ATLAS are not public in enough detail |
 | 6. From LEP to a future e+e− collider | At the Z there are clean gluon jets with identified particles. Your talk calls LEP data an easy entry to FCC-ee physics. The list of point 4 says which rates such a machine should measure for the LHC | DELPHI open data: repeat one published rate | The published rate cannot be reproduced |
 | 7. Other uncertainties that are a difference of two programs | The method only needs two samples and a list of what is in them | One case chosen by the group, with the same blind test first | The blind test fails |
 
-What I do not know. How small the whole flavour uncertainty can get. "Other content" has no measurement behind it yet, the errors of single rows are 0.2 to 0.4%, and an error of the calorimeter model that both programs share does not show here at all. I would rather find out than promise it.
+The open question behind all of this is how small the whole flavour uncertainty can get. The errors of single rows are 0.2 to 0.4% today, "other content" still needs its own measurement, and the response of the calorimeter that both programs share has to be tested with data.

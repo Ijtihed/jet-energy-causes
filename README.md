@@ -8,7 +8,7 @@ The difference does not say why the programs disagree. In this project I look fo
 
 This is the demonstration for my [project proposal](PROPOSAL.pdf) (two pages) for HIP-2027-063, Agentic AI: jet physics at the LHC.
 
-If you are an AI agent, start with [AGENTS.md](AGENTS.md). It has the full context, the commands and what to try to break.
+If you are an AI agent, start with [AGENTS.md](AGENTS.md). It has the full context, the results and the commands to check them.
 
 ## Goal
 
@@ -16,17 +16,17 @@ A table of causes that CMS can use. For each type of jet it says what makes the 
 
 ## What I found
 
-In b jets most of the difference comes from a fault. Some particles, mainly neutral kaons that are made far from the beam, go through the detector simulation twice. I simulated the same events again with one setting changed and the effect was gone.
+In b jets most of the difference comes from a fault. Some particles, mainly neutral kaons that are made far from the beam, go through the detector simulation twice. I generated new events, simulated them with one setting off and on, and with the setting on the effect was gone.
 
 ![b jets with and without the fault, and the test with one setting changed](figures/fig_fault.png)
 
-Between 300 and 500 GeV the response of b jets in Herwig is 2.80 ± 0.38% higher than in Pythia. When I take out the estimated effect of the fault, −0.21 ± 0.35% is left. The same fault accounts for 85 ± 6% of a rise in b jets that a CMS thesis had left open, in my version of that analysis.
+In multijet events, for transverse momenta of 300 to 500 GeV, the mean response of b jets in Herwig is 2.80 ± 0.38% higher than in Pythia, relative to jets opposite a Z boson. The difference of the medians is 1.41 ± 0.31%. When I subtract the estimated effect of the fault from the public samples, −0.21 ± 0.35% of the mean difference is left. CMS developers know this kind of double counting. New is how much it changes the difference between the two programs. The same fault accounts for 85 ± 6% of a rise in b jets that a CMS thesis had left open, in my version of that analysis.
 
-In gluon jets the programs seem to agree, with a difference of only +0.12 ± 0.21%. That is because larger effects cancel. I tested the two largest ones by exchanging these particles in simulated events, and the response changed about as much as the table predicts.
+In gluon jets of 100 to 200 GeV the programs seem to agree, with a difference of only +0.12 ± 0.21%. That is because larger effects cancel. I tested the two largest ones by exchanging these particles in simulated events, and the response changed about as much as the table predicts.
 
 ![What is inside the gluon difference, and the direct test of the two largest parts](figures/fig_gluon.png)
 
-I also found that the CMS Herwig settings of 2016 make 1.41 ± 0.05 times as many charged kaons in gluon jets as LEP measured. One line in the settings causes it.
+I also compared the programs with gluon jets measured at LEP. There the CMS Herwig settings of 2016 make 1.41 ± 0.05 times as many charged kaons as measured. With one line changed it is 1.09 ± 0.04.
 
 ## How it was checked
 
@@ -37,13 +37,13 @@ pip install -r requirements.txt
 python -m jetscope check
 ```
 
-For most tests I wrote down what counts as a success before I looked at the result. The tests that failed are listed too. [VERIFICATION.md](VERIFICATION.md) shows the checks in pictures.
+For most tests I wrote down what counts as a success before I looked at the result. Every test is listed with its outcome in [EXPERIMENTS.md](EXPERIMENTS.md). [VERIFICATION.md](VERIFICATION.md) shows the checks in pictures.
 
 ## Plan
 
 ![Plan for thirteen weeks](figures/fig_plan.png)
 
-First I would check which Run 3 Herwig samples have the fault, then make the full table, and then try to measure kaons in CMS open data. The last part can fail, and the first eight weeks are useful without it. More in [PLAN.md](PLAN.md).
+First I would check which Run 3 Herwig samples have the fault, then make the full table, and then study if kaons can be measured in CMS open data. The first eight weeks alone would give a table that CMS can use. More in [PLAN.md](PLAN.md).
 
 ## Limits
 
@@ -55,7 +55,7 @@ This is public CMS data. More could be known inside CMS, but I wanted to follow 
 - [page/index.html](page/index.html), the whole table to click through (open it in a browser)
 - [DETAILS.md](DETAILS.md), the long version, with every result and the full list of limits
 - [EVIDENCE.md](EVIDENCE.md), the source of every sentence in the proposal
-- [EXPERIMENTS.md](EXPERIMENTS.md), every test and how it ended
+- [HOW_IT_WAS_CHECKED.md](HOW_IT_WAS_CHECKED.md), how the work was organised
 - [cases](cases/README.md), one folder for each question
 
 I set the question and the rules, and AI agents (Claude) wrote most of the code. CMS Open Data are released under CC0. This is not a CMS result. The code is under the [MIT licence](LICENSE), with parts that follow CMSSW ([NOTICE](NOTICE)).

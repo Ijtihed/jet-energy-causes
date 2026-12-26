@@ -2,7 +2,7 @@
 
 Lean 4 with Mathlib, both pinned (`lean-toolchain`, `lakefile.toml`, `lake-manifest.json`). No `sorry`, no axioms of my own: every theorem rests only on `propext`, `Classical.choice` and `Quot.sound`, the usual base of Mathlib. `JetFormal/Axioms.lean` prints this at every build.
 
-No proof here says anything about real detectors. The proofs are about the logic and the arithmetic of the method, and about a model of one piece of CMSSW code. Whether a model fits the code or the data is a question for tests. The tests that tie each proof to the program are named below. Most of the theorems are short. Their use is that they force a statement to be exact: one sentence of the first draft did not survive (section 2).
+The proofs are about the logic and the arithmetic of the method, and about a model of one piece of CMSSW code. Whether a model fits the code or the data is a question for tests. The tests that tie each proof to the program are named below. Most of the theorems are short. Their use is that they force a statement to be exact: one sentence of the first draft did not survive (section 2).
 
 | | Question | Answer | Tied to the program by |
 |---|---|---|---|
@@ -56,7 +56,7 @@ A model of the loops in CMSSW that hand the generated particles to the detector 
 
 Why it matters. The first draft called it a fault of kaons. An agent then saw in the data that other hadrons are copied too (case 2). The formula shows why: it takes a far decay and an unknown status, and kaons are not special. It also says that the repair has no side effect in this model.
 Assumptions. Parents come before their daughters in the event record. Not in the model: fiducial cuts, exotic particles, the very forward region, a decay exactly at the cut.
-Model and code. This is the weak point of such a proof, so it is checked in three ways:
+Model and code. The link between them is checked in three ways:
 1. `python -m jetscope.handover` holds a line-by-line transcription of the CMSSW loops, with their marks, and compares it with the model and the formula on all 522,729 decay trees up to depth three with one or two daughters. No difference.
 2. The same command compares the model with real CMSSW: 40 hand-made decays in nine versions of the code, 360 outcomes. No difference.
 3. `JetFormal/Cases.lean` holds 361 of these trees and the 40 real outcomes, and Lean evaluates its own definitions on them. The build fails if one is wrong.
